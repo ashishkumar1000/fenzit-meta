@@ -1458,3 +1458,12 @@ Four thorough lenses (blind-hunter, edge-case-hunter, verification-gap, intent-a
 
 - Request-level tests for the CSV body parser (`text/csv; charset=utf-8` reaches the parse route as a Buffer, leading zeros kept) and the plan 4 test list. Owner: the test phase after the owner confirms the feature.
 - Windows browsers may send `.csv` as `application/vnd.ms-excel`, `text/plain` or an empty type; the parse route accepts only `text/csv`. Owner: story 8 — the web upload sets `Content-Type: text/csv` from the file extension.
+
+## Deferred from: the 2026-11-30 overnight QA and UI revamp of the employee bulk import
+
+- **Page-level regression tests for the import state inventory** — `checking`/stale counts, `checkError` + Try again, `SUBSCRIPTION_EXPIRED`, `IMPORT_ALREADY_RUNNING`, idempotency reuse and `IDEMPOTENCY_KEY_REUSED`, the unsaved-warning blocker, page reset/clamp, no-ready-rows reason, `signedOut -> /login`, hidden/offline pause and the interrupted copy. These were manually exercised where reachable; unchanged by the revamp but without a net. Owner: the test phase after the owner's live confirmation.
+- **The 5 MB client refusal has no browser test.** The browser harness caps uploads at 5 MiB, so only the code path is checked; the server's `TOO_BIG` is covered. Owner: a Playwright test when one exists.
+- **Status words are the sheet column, not a prose reason.** "Duplicate" / "Shared bank account" would need a reason code on the wire. The message strip and the error-rows download carry the reason. Owner: a BE contract change if the owner wants the short reasons.
+- **History filters are client-side over the loaded page** because the endpoint is cursor-paged; the copy says so. Owner: a BE `status`/`limit` query for a filtered statement view.
+- **No batch-level "Resend an invite".** The SMS card states the outcome only; the resend endpoint is per membership. Owner: a product decision.
+- **The undo state machines stay separate** (batch result card vs history panel) and share `undoFailure` for copy and blockers. Owner: fold into one hook if a third surface appears.

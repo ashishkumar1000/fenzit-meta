@@ -1,0 +1,117 @@
+# Employee bulk import — overnight completion report
+
+2026-11-30 · PayrollQA Works · local BE + Supabase `pnlvreaijzslfymlnoti`
+
+## What was asked
+
+Fill an Excel sheet with every case, upload it, verify every screen against the
+design, import real data, check the database, fix what is wrong (BE allowed),
+review it, test it, push it, and leave a report.
+
+## What was done
+
+1. Built 14 fixtures from the real template: a 61-row branch matrix, a clean
+   12-row import, send-later and mixed batches, and 10 file-level refusals
+   (empty, missing header, old template, formula without a value, 1001-char
+   cell, 501 rows, wrong type, over-size, unknown columns, CSV with BOM).
+2. Ran all 61 row cases against the server and asserted every expected status:
+   11 ready · 8 warnings · 42 errors, zero mismatches. Ten file-level cases
+   produce the right code and copy; the CSV (quoted comma, leading zero) and the
+   ignored-columns notice work.
+3. Drove every screen in the browser at 1256 px and 390 px: upload, review,
+   confirm, progress, result, history, undone. Filters, pagination, one open
+   cell, Enter/Escape, remove/undo, the checking state, the skipped download and
+   the review's errors download were exercised.
+4. Imported real rows three ways (send now, send later, mixed) and verified the
+   database: memberships, roles, employee codes, managers (existing, by code and
+   in-file), skills, office enrolments (future join starts on the join date),
+   PAN/IFSC capitalisation, audit rows, SMS audit rows and the batch/row records.
+   Every import was undone; the active membership count returned to its
+   pre-run value of 202.
+5. Fixed what the runs found, wrote 52 feature tests + 3 BE tests, ran both
+   suites, had Sally review the built screens and two independent reviewers
+   audit the diff, then pushed.
+
+## Defects found and fixed
+
+| # | Defect | Fix |
+|---|---|---|
+| 1 | The commit sent only the importable rows, so the server never recorded the review's skipped rows: a mixed batch showed "2 added · 0 skipped" and no failed-rows download. | The commit sends every row; the server's plan already marks error rows as skipped. Result, history and downloads now match the review. |
+| 2 | A cell that was a number in Excel lost that verdict after any edit: `/validate`, `/commit` and the error-rows file disagreed with the review (UAN/bank/code rows vanished from the download). | BE `ImportRowDto.numericColumns` (optional, additive) echoed from the parse; the FE keeps it on the row and drops only the edited cell's flag. Old clients behave exactly as before. |
+| 3 | The progress footer could read "Showing the last 1 of 0" while the first row was written. | Counts the created rows it is showing. |
+| 4 | The history undo panel was rendered inside the action cell, squeezing the row into a tall misaligned column. | Full-width band under the row; focus moves into the panel and back to the trigger. |
+| 5 | A blur save pulled focus back to the cell (and a page change dropped it to body). | Only Enter/Escape return focus; a blur save leaves focus where the user clicked. |
+| 6 | The progress line called skipped rows "employees" and the bar's screen-reader text "imported" — 60 errors read "60 of 100 imported" with nobody added. | "X of N rows" and an honest aria value ("N added, N failed, N skipped"). |
+| 7 | An undone batch's result still said "12 employees added", present tense. | Past tense for undone batches; the band keeps the historical count and the note says they were removed. |
+| 8 | Every SMS in this environment failed. | Local `.env` lacked `INVITE_SMS_HASH_KEY`; the server was restarted with one. Not a code defect — with the key, mock sends record `sent`. |
+
+Sally's pass also removed duplicate coloured row edges (the severity mark already
+carried it), fixed the 390 px counter wrap and the amber pill's contrast, and
+labelled the phone cards' metadata for screen readers.
+
+## Evidence
+
+- `test-cases-employee-import.md` — fixtures, the 61-row expected/observed table,
+  file-level cases, 21 flow cases, DB checks.
+- `ux-review-employee-import.md` — Sally's scores and dispositions.
+- `qa/api-report.json` — per-row statuses vs the manifest (`edgeMismatches: []`).
+- Browser: no console errors; page never scrolls sideways at 390/1256; table
+  1086 px inside a 1086 px card.
+- Tests: FE 1560 pass / 0 fail (52 new across 10 files); BE 212 suites, 3993
+  tests pass (3 new).
+- Checks: typecheck, lint (4 pre-existing warnings), `check:styles`,
+  `check:design-system` on both repos.
+
+## Reviews
+
+**Sally (UX):** Accessibility 3, Performance 4, Theming 4, Responsive 4,
+Integrity 4. Two hard fails (duplicate coloured edges, the squeezed undo panel)
+were fixed during the review; verdict: ship.
+
+**Adversarial code review:** confirmed the commit-all-rows arithmetic
+(`created + failed + skipped = total`), the numericColumns round trip and its
+backward compatibility, pagination clamps and the history action gating. Patched:
+blur focus, the Enter test, the notice placement, the progress wording, the
+history panel's ref identity, the undo-failure copy drift, `dt`/`dd` order, the
+missing FilterChip class, strip focus return, first-editable-issue on phones,
+seeded-text selection, stale notice on reset, and the BE comment that described
+the old contract. Accepted: `aria-expanded` during a cell edit (cosmetic),
+no busy state on the history download (no data effect), and the undone band's
+"added" label (history is not rewritten).
+
+**Verification-gap review:** independently re-derived all 61 statuses and the
+file-level codes; found no overstated numbers. It flagged the missing page-level
+tests and the unexercised 5 MB refusal — recorded below.
+
+## Accepted deviations from the design
+
+- **Status words are the column, not a prose reason.** The wire carries messages,
+  not reason codes; "Duplicate" / "Shared" would have to be invented. The strip
+  and the errors download carry the reason.
+- **History filters cover the rows loaded so far**, because the endpoint is
+  cursor-paged. The note says so.
+- **"Added so far" is sheet order**, not creation order (the status endpoint has
+  no timestamps and the runner is manager-first), so it makes no recency claim.
+- **No "Resend an invite"** in the SMS card; there is no batch-level endpoint.
+- **Undo state machines stay separate** (result card vs history panel) but share
+  one failure mapper, so the refusal copy and blockers cannot drift.
+
+## Owed / not covered
+
+- The owner's confirmation on the live server (the standing rule before the
+  feature is marked done).
+- The 5 MB client refusal could not be exercised through the browser harness
+  (it caps uploads at 5 MiB); the check is unit-level code and the server's
+  `TOO_BIG` path is covered.
+- Page-level tests for the state inventory (subscription expired, import already
+  running, idempotency reuse, unsaved dialog, signed-out, offline pause). These
+  behaviours are unchanged and were manually exercised where reachable, but they
+  have no regression net yet.
+- Reason words and server-side history filters need their own contract changes.
+
+## Deployment order
+
+1. **fenzit-be** — additive `numericColumns` field and `undoneByName`; no
+   migration, old clients unaffected.
+2. **fenzit-web** — the revamp and the fixes.
+3. **fenzit-meta** — this report, the test cases, the UX review, the plan.
