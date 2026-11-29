@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fenzit — Account section revamp</title>
+<style>
+  :root{
+    --blue:#1a56db; --ink:#111827; --muted:#6b7280; --line:#e5e7eb;
+    --page:#f4f6f9; --card:#ffffff; --green:#06956f; --amber:#d97706; --red:#c92a2a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  header{background:var(--blue);color:#fff;padding:42px 28px 34px}
+  header .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.75;font-weight:600}
+  header h1{margin:8px 0 8px;font-size:30px;letter-spacing:-.02em}
+  header p{margin:0;max-width:760px;opacity:.85}
+  main{max-width:1180px;margin:0 auto;padding:28px}
+  h2{font-size:18px;margin:38px 0 6px;letter-spacing:-.01em}
+  h2 small{font-weight:400;color:var(--muted);font-size:13px;margin-left:8px}
+  p.lead{color:var(--muted);margin:0 0 18px;max-width:820px}
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+  .principle{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .principle b{display:block;font-size:14px;margin-bottom:4px}
+  .principle span{font-size:13px;color:var(--muted)}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .shot{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 8px 24px rgba(17,24,39,.05)}
+  .shot img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+  .shot figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 4px 2px;font-size:13px;color:var(--muted)}
+  .shot figcaption b{color:var(--ink);font-size:14px}
+  .tag{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:#fdecec;color:var(--red)}
+  .tag.good{background:#e6f6f1;color:var(--green)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-top:18px}
+  .grid .shot img{aspect-ratio:780/1000;object-fit:cover;object-position:top}
+  .grid .shot.tall img{aspect-ratio:auto;max-height:660px;object-fit:cover;object-position:top}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f9fafb;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  tr:last-child td{border-bottom:0}
+  td.meta{color:var(--muted);white-space:nowrap}
+  .callout{margin-top:18px;border-left:3px solid var(--amber);background:#fffbeb;border-radius:0 12px 12px 0;padding:14px 18px;font-size:14px}
+  .callout b{color:#92400e}
+  footer{max-width:1180px;margin:20px auto 60px;padding:0 28px;color:var(--muted);font-size:12px}
+  @media (max-width:760px){.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Fenzit mobile · design exploration</div>
+  <h1>Account &amp; settings — compact revamp</h1>
+  <p>Same destinations, a quarter of the scroll. Grouped entry points, live state on every row, destructive actions demoted, and the sub-pages restructured around the job each screen is for.</p>
+</header>
+
+<main>
+  <h2>UX principles used <small>from Android Material settings guidance, NN/g-style settings research, and a Sally review of the shipped screen</small></h2>
+  <div class="principles">
+    <div class="principle"><b>Group by user goal</b><span>People, work, app — not one flat list ordered by build history.</span></div>
+    <div class="principle"><b>Show the current value</b><span>A row carries its state (200, 2 to review, 42 unread) so opening it is optional.</span></div>
+    <div class="principle"><b>One card per group</b><span>56px divider rows instead of a card per row. Ten destinations fit one screen.</span></div>
+    <div class="principle"><b>Protect consequences</b><span>Log out is quiet; Delete account is a small text link. Both keep their confirm dialogs.</span></div>
+  </div>
+
+  <h2>Before / after</h2>
+  <p class="lead">The shipped screen needs roughly four viewports and gives every row the same weight. The revamp fits the whole owner surface above the tab bar.</p>
+  <div class="compare">
+    <figure class="shot">
+      <img src="screens/00-current.png" alt="Current Account screen" />
+      <figcaption><b>Current</b><span class="tag">~4 screens</span></figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="designs/final/01-account-home.png" alt="Proposed Account screen" />
+      <figcaption><b>Proposed</b><span class="tag good">1 screen</span></figcaption>
+    </figure>
+  </div>
+
+  <h2>Proposed Account home</h2>
+  <p class="lead">Three groups + a quiet account floor. Counts and pending state sit on the row; no subtitles anywhere. “Your team” appears only for non-admin team leads, exactly as the current gate does.</p>
+  <table>
+    <thead><tr><th>Group</th><th>Rows</th><th>Trailing state</th></tr></thead>
+    <tbody>
+      <tr><td>Profile</td><td>Whole card → Edit profile</td><td class="meta">chevron</td></tr>
+      <tr><td>People</td><td>Employees · Customers</td><td class="meta">200 · 0</td></tr>
+      <tr><td>Work</td><td>Attendance · Leave · Reports</td><td class="meta">4 offices · 2 to review · 3 ready</td></tr>
+      <tr><td>App</td><td>Notifications · Privacy policy · Terms of service</td><td class="meta">42 unread · — · —</td></tr>
+      <tr><td>Account floor</td><td>Log out · Delete account</td><td class="meta">neutral · red text link</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><b>Kept for compliance:</b> Privacy policy and Terms stay one tap from Account. Delete account stays in-app with its role-specific confirmation, and Log out still runs the full token-clear + store-reset flow. Only their visual weight changes.</div>
+
+  <h2>Sub-pages restructured <small>the screens behind the entry points</small></h2>
+  <p class="lead">Each concept changes structure, not just styling: queue-first Leave, history-first Reports, grouped notifications, a setup checklist for Attendance, and a compact employee directory.</p>
+  <div class="grid">
+    <figure class="shot"><img src="designs/final/02-employees.png" alt="Employees" /><figcaption><b>Employees</b><span>filter = summary</span></figcaption></figure>
+    <figure class="shot"><img src="designs/final/03-attendance-setup.png" alt="Attendance setup" /><figcaption><b>Attendance setup</b><span>checklist with state</span></figcaption></figure>
+    <figure class="shot"><img src="designs/final/04-notifications.png" alt="Notifications" /><figcaption><b>Notifications</b><span>grouped by day</span></figcaption></figure>
+    <figure class="shot"><img src="designs/final/05-leave.png" alt="Leave" /><figcaption><b>Leave</b><span>queue first, config secondary</span></figcaption></figure>
+    <figure class="shot"><img src="designs/final/06-reports.png" alt="Reports" /><figcaption><b>Reports</b><span>status-first history</span></figcaption></figure>
+    <figure class="shot"><img src="designs/final/07-edit-profile.png" alt="Edit profile" /><figcaption><b>Edit profile</b><span>locked identity, sticky save</span></figcaption></figure>
+    <figure class="shot tall"><img src="designs/final/08-new-report-sheet.png" alt="New report sheet" /><figcaption><b>New report</b><span>form moved into a sheet</span></figcaption></figure>
+  </div>
+
+  <h2>What changes in the sub-pages</h2>
+  <table>
+    <thead><tr><th>Screen</th><th>Structural change</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Employees</td><td>Status filter strip doubles as the summary; drop the employee code from rows; alphabet groups with a continuous list</td><td>200 people never fit a long card stack; “who is offline today” is the real question.</td></tr>
+      <tr><td>Attendance setup</td><td>Add a completion card and per-row state; rename to “Attendance setup”</td><td>The Attendance tab is daily attendance; this is configuration. Two names, two jobs.</td></tr>
+      <tr><td>Notifications</td><td>Group by day; unread filter; one card per day; 2-line rows</td><td>Removes two empty filters (Ongoing / Finished) and the per-item card wall.</td></tr>
+      <tr><td>Leave</td><td>Queue first; Config becomes a header action; inline Approve/Decline on pending cards</td><td>The 95% job is clearing requests, not editing leave types.</td></tr>
+      <tr><td>Reports</td><td>History first; “New report” opens a sheet with presets, dates and all-employees default</td><td>Repeat visits ask “is my PDF ready?”, not “fill a form”.</td></tr>
+      <tr><td>Edit profile</td><td>Lock the phone number; sticky dirty-gated Save</td><td>The number is sign-in identity; Save should stay reachable with the keyboard up.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Implementation notes</h2>
+  <div class="principles">
+    <div class="principle"><b>Reuse</b><span>SectionHead/Eyebrow for group labels, Card for the one card per group, MoreRow evolved with a trailing slot. No new heavy component.</span></div>
+    <div class="principle"><b>Accessibility</b><span>Each row is one button whose label includes its state (“Leave, 2 requests pending”). 44px targets, Dynamic Type wraps rather than truncates.</span></div>
+    <div class="principle"><b>Role gates</b><span>Keep useCanWrite, hasTeam, the ungated Attendance funnel, and the owner-only Reports route exactly as they are.</span></div>
+    <div class="principle"><b>Pushed screens</b><span>Hide the tab bar on Employees / Reports / Leave etc.; only the four tab roots keep it.</span></div>
+  </div>
+</main>
+<footer>Generated with Stitch · screenshots at 390pt width · design tokens: Inter, #1A56DB, 14px cards, 56px rows.</footer>
+</body>
+</html>
