@@ -1,0 +1,70 @@
+# Derived from .memlog.md (2026-11-29). Execution order = list order. Plans: plans/<id>-*.md
+- id: "1"
+  title: Stricter UAN, bank account and date-of-birth rules (shared with profile edit)
+  description: >-
+    UAN must be exactly 12 digits, bank account 9–18 digits, age at least 14, in UpdateEmploymentDto and as
+    memberships CHECK constraints for UAN and bank. Covers CAP-10; the import reuses the same rule constants.
+  invoke_dev_with: >-
+    fenzit-be only, plus web employment contract re-sync (bun run sync:employment-contract). Prod has 0 violating rows (checked 2026-11-29); re-check before applying the migration.
+- id: "2"
+  title: Migration for import batches and batch rows
+  description: >-
+    Add employee_import_batches (who, company, file name, counts, status, invite mode, idempotency key) and
+    employee_import_rows (per-row outcome, created membership). Deny-by-default RLS, admin-client-only. Supports CAP-6, CAP-8, CAP-9.
+  spec_checkpoint: true
+  invoke_dev_with: >-
+    Pre-launch: schema change allowed. Apply via Supabase MCP. No PAN/bank/UAN values stored in row outcome text.
+- id: "3"
+  title: Column catalogue and per-company template download
+  description: >-
+    One column catalogue module drives the template: Instructions, Employees and hidden Lists sheets, Role and
+    Office dropdowns, text-typed number columns, example row, hidden version cell. GET endpoint, company admin only. Covers CAP-1.
+  invoke_dev_with: >-
+    Use exceljs (already installed); follow holidays-bulk.ts style. Fresh code — never import or copy from src/customers/import or web bulkImport.
+- id: "4"
+  title: Parse upload and validate rows (stateless)
+  description: >-
+    POST the file → file-level checks (scenarios §5) and parsed rows; POST rows as JSON → per-row errors and
+    warnings (scenarios §6) against the file and existing data. Covers CAP-2 and CAP-3.
+  invoke_dev_with: >-
+    Validation is pure functions over a pre-loaded company snapshot (members, offices, skills, codes) — no per-row queries. Never name the other company holding a phone.
+- id: "5"
+  title: Make invite, employment save and office enrolment composable in one transaction
+  description: >-
+    Extract tx-taking versions of the invite core, the employment write and the enrolment write so one row can
+    be saved all-or-nothing. No behaviour change to the existing endpoints. Enables CAP-6.
+  spec_checkpoint: true
+  invoke_dev_with: >-
+    Refactor only. Existing suites must pass unchanged; add no new behaviour. Keep each touched file near the 300-line guideline by moving code into new files.
+- id: "6"
+  title: Commit an import (background, idempotent, managers first, SMS now or later)
+  description: >-
+    POST commit with X-Idempotency-Key re-validates every row, saves each row in its own transaction (managers
+    first), records per-row outcomes, sends invite SMS when "now", and exposes batch status for progress. Covers CAP-6 and CAP-7.
+  spec_checkpoint: true
+  invoke_dev_with: >-
+    Returns 202 + batch id; work continues if the browser leaves. Reuse IdempotencyInterceptor and the existing invite SMS service. Boot marks stale running batches interrupted.
+- id: "7"
+  title: Error-rows file, import history and undo an import
+  description: >-
+    Error rows as xlsx with an Issue column (re-uploadable), history list and batch detail, and undo that marks
+    every batch membership removed unless any has logged in, has a job or marked attendance. Covers CAP-5, CAP-8, CAP-9.
+  spec_checkpoint: true
+  done_checkpoint: true
+  invoke_dev_with: >-
+    Undo reuses the remove-member semantics (re-parent reports, audit) inside one transaction; all-or-nothing. Escape cells starting with = + - @. Backend done here: deploy fenzit-be before stories 8–9.
+- id: "8"
+  title: Web import page — upload and review screen
+  description: >-
+    New Employees → Import page: template download, upload, file-level errors, review table with counts,
+    error/warning filter, inline cell fix with server re-validation, remove row, error-rows download. Covers CAP-1 to CAP-5 on screen.
+  invoke_dev_with: >-
+    fenzit-web. Fresh code — never import from features/admin/bulkImport. Loading, error and empty states on every region; leave-page warning.
+- id: "9"
+  title: Web confirm, progress, result, history and undo
+  description: >-
+    Confirm with SMS Now/Later, idempotent commit, progress polling that survives leaving the page, result
+    summary, import history list and undo action. Covers CAP-6 to CAP-9 on screen.
+  done_checkpoint: true
+  invoke_dev_with: >-
+    fenzit-web. One idempotency key per confirm attempt, reused on retry. Poll with backoff; stop when the batch finishes.
