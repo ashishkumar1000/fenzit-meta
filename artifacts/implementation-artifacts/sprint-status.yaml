@@ -411,13 +411,34 @@ development_status:
   # timing rule — after owner confirms on device), deletion-source column for the admin queue.
   play-privacy-compliance-2026-11-03: done  # Play Console manual steps remain: policy URL, deletion URL, Data safety form. Post-test patch: employee Profile tab lacked the rows (separate TechnicianTabs screen) — fixed + device-verified, fenzit-app cc1c8e9
 
-  # Staff bulk customer import (spec-owner-bulk-customer-import, staff-only). Stories in artifacts/specs/spec-owner-bulk-customer-import/stories.yaml.
+  # Staff bulk customer import (spec-owner-bulk-customer-import). Stories in artifacts/specs/spec-owner-bulk-customer-import/stories.yaml.
   staff-bulk-import-1-backend-forward-geocode-2026-11-07: done  # pushed in fenzit-be e1e6a8b
   staff-bulk-import-2-backend-migration-2026-11-07: done  # applied to Fenzit-Be as bulk_customer_import; verified
   staff-bulk-import-3-backend-validate-2026-11-07: done  # pushed in fenzit-be e1e6a8b; QA tests written
   staff-bulk-import-4-backend-commit-2026-11-07: done  # pushed in fenzit-be e1e6a8b; claim-first idempotency; QA tests written
   staff-bulk-import-5-web-company-switch-2026-11-07: done  # fenzit-web 1f31890
   staff-bulk-import-6-web-import-screen-2026-11-07: done  # fenzit-web 1f31890; known gaps in commit message
+  # 2026-11-29 — owner-facing entry point (plan: plan-owner-bulk-customer-import.md).
+  # The same panel as the Customers page's Bulk Import tab (?tab=import), the owner's
+  # company read from /users/me tenant.id. Backend widens the import routes from
+  # user.manage to customer.write and places/geocode from user.manage to places.search
+  # (owners and staff hold both; employees and viewers hold neither). The audit names
+  # the actor — staff keep their wording, an owner's run writes "Imported N customer(s)
+  # from a sheet", singular at one — and p_details.actor says 'staff' or 'owner'. A
+  # lapsed owner's write answers 402 SUBSCRIPTION_EXPIRED before any row is written.
+  # Tests stand: guard specs (owner allowed, employee/viewer/none and staff-without-
+  # company refused, no subscription-gate opt-out) plus the web tests for the owner
+  # audit wording, the loader's tab/companyId, one fetch per tab, the panel's company
+  # header on validate/geocode/commit, and the ?tab= leave dialog.
+  # Backend deploys first, then the web app.
+  # SHIPPED 2026-11-29: fenzit-be 2060f2a (pushed, Render live — owner validate 200,
+  # owner geocode 200 against api.fenzit.com), fenzit-web 6e58f50 (pushed, Cloudflare
+  # live; UI audit follow-up fenzit-web de3c939 — h1→h2→h3 outline + tab focus ring,
+  # Lighthouse a11y 1.0)
+  # live — two tabs, no /customers/page on import, live validate 200, live geocode 200,
+  # ?tab= leave dialog). Suites: BE 211/3990, web 125/1499. Review: 4 lenses, 21 findings
+  # (13 patched, 3 false, 5 accepted with reason); no production customers written.
+  owner-bulk-customer-import-2026-11-29: done
 
   # Epic 21: Invite SMS with download link — spec artifacts/specs/spec-invite-sms-download-link/
   # (SPEC.md + stories.yaml). Backend first (21-1, 21-2 additive), then web download page (21-3),

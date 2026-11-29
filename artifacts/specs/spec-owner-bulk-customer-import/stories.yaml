@@ -1,13 +1,13 @@
 - id: "1"
-  title: Forward geocode endpoint for staff (address to lat/lng)
+  title: Forward geocode endpoint for the bulk import (address to lat/lng)
   description: >-
-    Add GET /places/geocode with address, city, state and pincode query params in fenzit-be, staff-only (user.manage plus X-Company-Id), using the existing Legacy Geocoding client. Separate bulk budget of 60 per minute per staff user. Covers CAP-3.
+    Add GET /places/geocode with address, city, state and pincode query params in fenzit-be, on the controller's own `places.search` grant (a company owner and staff both hold it; employees and viewers do not) with a company named on the request, using the existing Legacy Geocoding client. Separate bulk budget of 60 per minute per user. Covers CAP-3.
   invoke_dev_with: >-
     Google key stays server-side. Reuse GooglePlacesProvider's Geocoding call; do not add a new Google client. Server joins the filled parts (address, city, state, pincode) with commas and filters to India. Return lat/lng or a plain not-found shape.
 - id: "2"
   title: Migration for bulk import (created_via value, import batch table)
   description: >-
-    Allow created_via = 'bulk_import' on customers, add nullable customers.state, and add an import_batches table (who, company, file name, row counts, outcome). Deny-by-default RLS, admin-client-only access, as in story 15-2. Covers CAP-4 audit decision.
+    Allow created_via = 'bulk_import' on customers, add nullable customers.state, and add an import_batches table (actor user id, actor role, company, file name, row counts, outcome). The batch row is written by whoever runs the import — an owner or a staff member — and `actor_user_id` stays neutral. Deny-by-default RLS, admin-client-only access, as in story 15-2. Covers CAP-4 audit decision.
   spec_checkpoint: true
   invoke_dev_with: >-
     Pre-launch: schema change allowed. Keep the existing unique (tenant, country_code, phone) index untouched; the import relies on it.
@@ -16,11 +16,11 @@
   description: >-
     Add POST /customers/import/validate taking JSON rows. Normalise phones with the chosen country, accept optional state (max 100), check required fields, lat/lng range, duplicates within the sheet and against existing customers. Returns per-row status and errors. Covers CAP-1 and CAP-2.
   invoke_dev_with: >-
-    Server is the source of truth. Reuse the phone rules from CreateCustomerDto and the coordinate guard in validate-coordinates. Staff-only guards on the route.
+    Server is the source of truth. Reuse the phone rules from CreateCustomerDto and the coordinate guard in validate-coordinates. The route requires `customer.write`, so a company owner and a platform admin pass and an employee or a viewer does not; the tenant is the request user's own.
 - id: "4"
   title: Commit endpoint for an import sheet (idempotent, partial per row)
   description: >-
-    Add POST /customers/import/commit with X-Idempotency-Key. New rows insert with created_via bulk_import. Phone matches update only the filled fields, including state. Failed rows are returned with reasons, valid rows still save. Writes one import_batches row and one company audit entry, "Fenzit staff imported N customers". Covers CAP-4 and the owner-visibility decision.
+    Add POST /customers/import/commit with X-Idempotency-Key, guarded by `customer.write` (a company owner or Fenzit staff). New rows insert with created_via bulk_import. Phone matches update only the filled fields, including state. Failed rows are returned with reasons, valid rows still save. Writes one import_batches row and one company audit entry naming the actor: "Fenzit staff imported N customers" for a staff run, "Imported N customers from a sheet" for the owner's own. Covers CAP-4 and the owner-visibility decision.
   spec_checkpoint: true
   done_checkpoint: true
   invoke_dev_with: >-
@@ -37,3 +37,9 @@
     Staff download a sample .xlsx or .csv (generated in the browser from the column list), fill it, then upload a .xlsx or .csv (max 500 rows, 5 MB), pick the phone country for the sheet, edit every cell in a preview, fetch location per row, and submit. Parsing runs in the browser with one pinned library. Covers CAP-1 to CAP-4 on the screen.
   invoke_dev_with: >-
     Library must be at least two weeks old, pinned exactly, and added to the stack table in docs/repos/fenzit-web/standards.md before install. Every screen needs loading, error and empty states.
+- id: "7"
+  title: fenzit-web owner entry point (Bulk Import tab on Customers)
+  description: >-
+    In fenzit-web, give the owner the shipped import panel as a second tab of the Customers page (`?tab=import`), the Jobs page's pattern. The loader reads the tab, fetches only that tab's data, and hands the panel the owner's own company from `/users/me` (`tenant?.id`), so every call carries X-Company-Id for the right company. Greeting and tab strip on both tabs; tiles and Add/Export only on the list; the failed branch keeps the strip. Covers CAP-5 for an owner and the audit's owner voice.
+  invoke_dev_with: >-
+    Reuse BulkImportPanel unchanged. One fetch per tab — opening the import tab must not ask for /customers/page. Tabs are links and the panel's own useBlocker asks before leaving a loaded sheet, so a tab switch mid-sheet is the shipped leave dialog. CSS Modules, data in the loader, no useEffect.
