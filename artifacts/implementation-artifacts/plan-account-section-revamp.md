@@ -174,3 +174,26 @@ semibold) — the card title role everywhere else.
 Pinned by a new `SettingsRow.test.tsx` (label role, danger row keeps its
 colour); `DESIGN_SYSTEM.md` now names the role in the grouped-list grammar.
 Device-checked on both screens.
+
+## Owner fix — 2026-11-29 (header and the back chevron)
+
+Two more owner reports, both applied:
+
+**The Account title.** It kept the primary band with a white 28px title — a
+second, heavier screen title next to every other tab. It now wears the tab
+header the app uses (Jobs, Customers, Notifications): `surfacePage`, title in
+`textStrong`, no band. Loading state follows (page background, primary
+spinner), and the status bar is pinned `dark-content` by a focus-scoped
+`StatusBar` stack entry — App's global bar is `light-content` on a dark-mode
+phone, so a bare `<StatusBar>` would have left white icons on the light page
+(and leaked dark ones onto Home afterwards).
+
+**The back chevron.** Account and Jobs now open with the Attendance tab's
+`<` chevron before the title (ghost `IconButton`, `ChevronLeft` 22/2,
+`Go back`), through the same `goBackSafely` idiom: pop if there is something
+on the stack, otherwise land on the tab group. Jobs also gained the
+dark-content status entry, which it was missing (its clock was white on white
+in night mode).
+
+`DESIGN_SYSTEM.md` records the header grammar. Device-checked: Account, Jobs,
+and Home after both (the status bar returns to its default — no leak).
