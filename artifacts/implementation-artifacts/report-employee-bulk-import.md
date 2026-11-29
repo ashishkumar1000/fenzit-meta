@@ -83,6 +83,11 @@ no busy state on the history download (no data effect), and the undone band's
 file-level codes; found no overstated numbers. It flagged the missing page-level
 tests and the unexercised 5 MB refusal — recorded below.
 
+The BMAD code-review runner itself could not start: its renderer rejects the
+`--set workflow.review` argument the skill documents, so the workflow halted on
+an unset variable. The same adversarial and verification-gap lenses were run as
+two independent read-only reviews instead; their findings are folded above.
+
 ## Accepted deviations from the design
 
 - **Status words are the column, not a prose reason.** The wire carries messages,
@@ -109,9 +114,15 @@ tests and the unexercised 5 MB refusal — recorded below.
   have no regression net yet.
 - Reason words and server-side history filters need their own contract changes.
 
-## Deployment order
+## Deployment order and status
 
-1. **fenzit-be** — additive `numericColumns` field and `undoneByName`; no
-   migration, old clients unaffected.
-2. **fenzit-web** — the revamp and the fixes.
-3. **fenzit-meta** — this report, the test cases, the UX review, the plan.
+1. **fenzit-be** `5d0d60f` + `411925e` — additive `numericColumns` field and
+   `undoneByName`; no migration, old clients unaffected. **Pushed.**
+2. **fenzit-web** `01f92ff` — the revamp, the fixes and 52 tests. **Pushed**
+   (pre-push gauntlet: lint, prettier, styles, design-system, typecheck,
+   1560 tests).
+3. **fenzit-meta** `59d38c4` — this report, the test cases, the UX review, the
+   plan and the sprint status. **Pushed.**
+
+The local BE still runs the same build the QA used; the web app deploys from the
+push. Nothing was applied to the database schema.
