@@ -153,3 +153,24 @@ Lenses: blind-hunter, verification-gap, edge-case-hunter, intent-alignment. Appl
 | Sheet cannot scroll inside itself at very large font scales | accept | Content-sized sheet verified on device; every field is a picker, and the form fits at 2× text on the reference phone. Revisit if a field is added. |
 
 Not run: `bmad-code-review`'s renderer (`render_skill.py`) emits an unresolved `workflow.review` placeholder, so the workflow's own step files were followed manually with the four configured lenses.
+
+## Owner fix — 2026-11-29 (row text weight)
+
+Owner: "the font and weight in Account screen is different from we have used in
+the app."
+
+It was. `SettingsRow.title` was `typography.body` (16 regular), while every
+other compact row title in the app (TechnicianRow, PayslipRow, ReportRow,
+TeamPeoplePane, LeaveRequestCard) is `bodyStrong` (16 semibold). The Account
+labels therefore read a weight lighter than the employee rows one tap away —
+and `SettingsRow` is shared, so Attendance setup was off the same way. The
+row is now `bodyStrong`.
+
+The profile card's name was `typography.heading` patched to `fontSize: 18`,
+which left heading's 30px line box on an 18px name and read one size below the
+app's card titles (job card, customer row). It is now plain `heading` (22
+semibold) — the card title role everywhere else.
+
+Pinned by a new `SettingsRow.test.tsx` (label role, danger row keeps its
+colour); `DESIGN_SYSTEM.md` now names the role in the grouped-list grammar.
+Device-checked on both screens.
