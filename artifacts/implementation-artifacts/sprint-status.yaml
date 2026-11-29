@@ -435,7 +435,8 @@ development_status:
   # owner geocode 200 against api.fenzit.com); fenzit-web 6e58f50 (two tabs, no
   # /customers/page on import, live validate/geocode 200), de3c939 (h1→h2→h3 + tab
   # focus ring), 0285459 (filters kept across tabs, card rhythm, native leave dialog),
-  # 72b139f (one action row for picker + samples, boxed standalone dial select).
+  # 72b139f (one action row for picker + samples, boxed standalone dial select),
+  # 553115a (collapsed rail is icons only; expand control on hover/keyboard focus).
   # Live re-check: ?q=zzz survives both tab hops, the leave dialog is a <dialog>
   # with Stay focused, Escape and a backdrop click both stay on the import, Lighthouse
   # 1.0/1/1, no console errors. Suites: BE 211/3990, web 126 files/1508 tests.

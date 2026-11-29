@@ -119,6 +119,12 @@ a stray vertical line) with a helper line under it. Mobile web was not visually
 verified — this browser has no viewport emulation; the preview table scrolls
 inside its own box, the tab strip scrolls sideways and the action row wraps.
 
+Console shell (owner, 2026-11-29): the collapsed rail kept a faint expand icon
+under the logo. At rest it is now icons only; the expand control appears on
+hover or `:focus-visible` (not mouse-click focus), keeps its slot so nothing
+shifts, and takes no pointer events while invisible (fenzit-web 553115a). A
+touch screen, which has no hover, keeps it visible via `@media (hover: none)`.
+
 Audit wording (owner decision, 2026-11-29, renegotiates the SPEC's confirmed decision): the staff wording keeps its shape — `Fenzit staff imported N customers` — with the noun singular at one (`1 customer`); an owner's run writes `Imported N customer(s) from a sheet`. Both carry `p_details.actor` = `staff` or `owner`, so the log is machine-readable without the prose.
 
 ## Review Triage Log
