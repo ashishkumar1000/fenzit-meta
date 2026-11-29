@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulk Import Employees — Fenzit Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              DEFAULT: '#1A56DB',
+              hover: '#1645B2',
+              active: '#163C92',
+              soft: '#EFF4FE',
+              ring: '#BFD0FB',
+            },
+            surface: {
+              page: '#F9FAFB',
+              card: '#FFFFFF',
+              sunken: '#F3F4F6',
+            },
+            neutralText: {
+              strong: '#111827',
+              body: '#374151',
+              muted: '#4B5563',
+            },
+            border: {
+              subtle: '#E5E7EB',
+              default: '#D1D5DB',
+            },
+            state: {
+              successText: '#06956F',
+              successBg: '#E9F8F3',
+              warningText: '#D97706',
+              warningBg: '#FEF6EB',
+              dangerText: '#C92A2A',
+              dangerBg: '#FEF2F2',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F9FAFB;
+      color: #374151;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* Fixed Table Layout */
+    .table-container {
+      overflow-x: auto;
+    }
+    table {
+      border-collapse: separate;
+      border-spacing: 0;
+      width: 100%;
+    }
+    th, td {
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body class="bg-[#F9FAFB] text-[#374151] min-h-screen flex text-[14px] leading-normal antialiased selection:bg-[#EFF4FE] selection:text-[#1A56DB]">
+
+  <!-- Fixed Left Icon Rail (72px) -->
+  <aside class="w-[72px] h-screen fixed left-0 top-0 bg-white border-r border-[#E5E7EB] flex flex-col justify-between z-30 select-none">
+    <div class="flex flex-col items-center">
+      <!-- Fenzit Logo Mark -->
+      <div class="h-16 w-full flex items-center justify-center border-b border-[#E5E7EB]">
+        <div class="w-9 h-9 rounded-[8px] bg-[#1A56DB] flex items-center justify-center text-white font-bold text-lg tracking-tight shadow-sm">
+          F
+        </div>
+      </div>
+
+      <!-- Navigation Icons -->
+      <nav class="flex flex-col w-full py-3 space-y-1 items-center">
+        <!-- Overview -->
+        <a href="#" title="Overview" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
+        </a>
+
+        <!-- Customers -->
+        <a href="#" title="Customers" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0"/></svg>
+        </a>
+
+        <!-- Jobs -->
+        <a href="#" title="Jobs" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.09 1.976 1.052 1.976 2.187V19.5a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 19.5V6.108c0-1.135.845-2.098 1.976-2.188.374-.03.748-.057 1.124-.08"/></svg>
+        </a>
+
+        <!-- Employees (ACTIVE) -->
+        <a href="#" title="Employees" class="w-full h-11 flex items-center justify-center text-[#1A56DB] bg-[#EFF4FE] relative">
+          <!-- Active Left Marker -->
+          <div class="absolute left-0 top-0 bottom-0 w-[3px] bg-[#1A56DB] rounded-r"></div>
+          <svg class="w-5 h-5 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+        </a>
+
+        <!-- Leave -->
+        <a href="#" title="Leave" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/></svg>
+        </a>
+
+        <!-- Attendance -->
+        <a href="#" title="Attendance" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </a>
+
+        <!-- Holidays -->
+        <a href="#" title="Holidays" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>
+        </a>
+
+        <!-- Salary -->
+        <a href="#" title="Salary" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6] relative group">
+          <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6H2.25m0 0v8.25m0-8.25h1.5a.75.75 0 01.75.75v.75m0 0a60.076 60.076 0 0115.797-2.101c.727-.198 1.453.342 1.453 1.096V6m-18 6.75h18m-18 3.75h18M6.75 12a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zm10.5 0a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg>
+        </a>
+      </nav>
+    </div>
+
+    <!-- Bottom Rail Items: Settings & Help -->
+    <div class="flex flex-col w-full pb-4 space-y-1 items-center border-t border-[#E5E7EB] pt-3">
+      <!-- Settings -->
+      <a href="#" title="Settings" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6]">
+        <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      </a>
+
+      <!-- Help -->
+      <a href="#" title="Help" class="w-full h-11 flex items-center justify-center text-[#4B5563] hover:text-[#111827] hover:bg-[#F3F4F6]">
+        <svg class="w-5 h-5 stroke-[1.75]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M12 18a.75.75 0 100-1.5.75.75 0 000 1.5z"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Work Surface -->
+  <main class="ml-[72px] flex-1 flex flex-col min-h-screen pb-24">
+    <!-- Center-constrained Content Column (max 1200px, 24px gutters) -->
+    <div class="w-full max-w-[1200px] mx-auto px-6 pt-7 pb-8 flex-1 flex flex-col">
+      
+      <!-- Page Header Row -->
+      <div class="flex items-center justify-between mb-5">
+        <div>
+          <h1 class="text-[24px] font-semibold text-[#111827] tracking-tight leading-snug">Import employees</h1>
+          <p class="text-[14px] text-[#4B5563] mt-1 tabular-nums">
+            14 rows from import-test.xlsx · 3 ready · 4 warnings · 7 errors
+          </p>
+        </div>
+        
+        <!-- Secondary Action Button -->
+        <button type="button" class="h-10 px-4 bg-white hover:bg-[#F9FAFB] active:bg-[#F3F4F6] text-[#374151] font-medium text-[14px] border border-[#D1D5DB] rounded-[10px] transition-colors focus:outline-none focus:border-[#1A56DB] focus:ring-[3px] focus:ring-[#BFD0FB]">
+          Upload another file
+        </button>
+      </div>
+
+      <!-- Plain Text Stepper Strip with hairline divider -->
+      <div class="flex items-center space-x-6 pb-4 border-b border-[#E5E7EB] mb-6 text-[13px] font-medium select-none">
+        <!-- Step 1: Done -->
+        <div class="flex items-center text-[#4B5563]">
+          <span class="inline-flex items-center justify-center w-4 h-4 mr-1.5 text-[#06956F]">
+            <svg class="w-4 h-4 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+          </span>
+          <span>1 Download template</span>
+        </div>
+
+        <span class="text-[#D1D5DB]">·</span>
+
+        <!-- Step 2: Upload and fix (CURRENT) -->
+        <div class="relative text-[#1A56DB] font-semibold flex items-center py-0.5">
+          <span>2 Upload and fix</span>
+          <div class="absolute -bottom-[17px] left-0 right-0 h-[2px] bg-[#1A56DB]"></div>
+        </div>
+
+        <span class="text-[#D1D5DB]">·</span>
+
+        <!-- Step 3: Import (Upcoming) -->
+        <div class="text-[#4B5563] flex items-center">
+          <span>3 Import</span>
+        </div>
+      </div>
+
+      <!-- MAIN CARD (white, 1px border, 14px radius, 16px padding) -->
+      <section class="bg-white border border-[#E5E7EB] rounded-[14px] p-4 flex-1 flex flex-col shadow-none">
+        
+        <!-- Card Header: Title & Filter Chips -->
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center space-x-2">
+            <h2 class="text-[16px] font-semibold text-[#111827]">Rows to import</h2>
+            <span class="text-[13px] text-[#4B5563] tabular-nums">14 of 500</span>
+          </div>
+
+          <!-- Filter Pills (32px tall, tabular numerals) -->
+          <div class="flex items-center space-x-2">
+            <!-- All (selected: primary soft fill + blue border) -->
+            <button class="h-8 px-3 rounded-[6px] bg-[#EFF4FE] border border-[#1A56DB] text-[#1A56DB] font-medium text-[13px] flex items-center space-x-1.5">
+              <span>All</span>
+              <span class="tabular-nums font-semibold">14</span>
+            </button>
+
+            <!-- Errors (unselected: sunken) -->
+            <button class="h-8 px-3 rounded-[6px] bg-[#F3F4F6] hover:bg-[#E5E7EB] text-[#4B5563] font-medium text-[13px] flex items-center space-x-1.5 transition-colors">
+              <span>Errors</span>
+              <span class="tabular-nums text-[#C92A2A] font-semibold">7</span>
+            </button>
+
+            <!-- Warnings (unselected: sunken) -->
+            <button class="h-8 px-3 rounded-[6px] bg-[#F3F4F6] hover:bg-[#E5E7EB] text-[#4B5563] font-medium text-[13px] flex items-center space-x-1.5 transition-colors">
+              <span>Warnings</span>
+              <span class="tabular-nums text-[#D97706] font-semibold">4</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Real Data Table -->
+        <div class="table-container border border-[#E5E7EB] rounded-[8px] overflow-hidden flex-1 bg-white">
+          <table class="text-[13px] text-left">
+            <!-- Table Header (Header on #F3F4F6, 40px tall, 12px muted labels, no uppercase) -->
+            <thead class="bg-[#F3F4F6] text-[#4B5563] text-[12px] font-medium select-none border-b border-[#E5E7EB]">
+              <tr class="h-10">
+                <th class="w-[48px] min-w-[48px] text-center px-2 font-medium">#</th>
+                <th class="w-[200px] min-w-[200px] px-3 font-medium bg-[#F3F4F6] border-r border-[#E5E7EB]/60">Full name</th>
+                <th class="w-[130px] min-w-[130px] px-3 font-medium">Mobile</th>
+                <th class="w-[110px] min-w-[110px] px-3 font-medium">Role</th>
+                <th class="w-[140px] min-w-[140px] px-3 font-medium">Office</th>
+                <th class="w-[130px] min-w-[130px] px-3 font-medium">Reports to</th>
+                <th class="w-[180px] min-w-[180px] px-3 font-medium">Skills</th>
+                <th class="w-[110px] min-w-[110px] px-3 font-medium">Joining</th>
+                <th class="w-[120px] min-w-[120px] px-3 font-medium">Status</th>
+                <th class="w-[40px] min-w-[40px] text-center px-1 font-medium"></th>
+              </tr>
+            </thead>
+
+            <tbody class="divide-y divide-[#E5E7EB]">
+              
+              <!-- Row 1: Ravi Kumar (Error: Duplicate mobile) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">1</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Ravi Kumar</td>
+                <td class="px-3 tabular-nums">
+                  <div class="flex items-center space-x-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] flex-shrink-0" title="Error"></span>
+                    <span class="text-[#111827]">9880000001</span>
+                  </div>
+                </td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">HQ Whitefield</td>
+                <td class="px-3 tabular-nums text-[#374151]">7700000002</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]" title="Pipe Leak Repair, Others">Pipe Leak Repair, Others</td>
+                <td class="px-3 tabular-nums text-[#374151]">05/01/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF2F2] text-[#C92A2A]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] mr-1.5"></span>
+                    Duplicate mobile
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 2: Meena Joshi (Warning: Shared bank account) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">2</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Meena Joshi</td>
+                <td class="px-3 tabular-nums">
+                  <div class="flex items-center space-x-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D97706] flex-shrink-0" title="Warning"></span>
+                    <span class="text-[#111827]">9880000002</span>
+                  </div>
+                </td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">Mysuru Branch</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">HVAC Maintenance</td>
+                <td class="px-3 tabular-nums text-[#374151]">12/01/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF6EB] text-[#D97706]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>
+                    Shared bank account
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 3: Arun Das (Ready) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">3</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Arun Das</td>
+                <td class="px-3 tabular-nums text-[#111827]">9880000003</td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">Hoskote Warehouse</td>
+                <td class="px-3 tabular-nums text-[#374151]">9880000004</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Inventory, Dispatch</td>
+                <td class="px-3 tabular-nums text-[#374151]">18/01/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#E9F8F3] text-[#06956F]">
+                    <svg class="w-3.5 h-3.5 mr-1 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                    Ready
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 4: Sunita Rao (Warning) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">4</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Sunita Rao</td>
+                <td class="px-3 tabular-nums text-[#111827]">9880000004</td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">Mysuru Branch</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Billing, Customer Care</td>
+                <td class="px-3 tabular-nums text-[#374151]">01/02/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF6EB] text-[#D97706]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>
+                    Warning
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 5: Missing Name (Error: Missing name) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">5</td>
+                <td class="px-3 border-r border-[#E5E7EB]/50">
+                  <div class="flex items-center space-x-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] flex-shrink-0"></span>
+                    <span class="italic text-[#4B5563]">Missing name</span>
+                  </div>
+                </td>
+                <td class="px-3 tabular-nums text-[#111827]">9880000005</td>
+                <td class="px-3 text-[#374151]">Technician</td>
+                <td class="px-3 text-[#374151]">HQ Whitefield</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Electrical Repair</td>
+                <td class="px-3 tabular-nums text-[#374151]">01/02/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF2F2] text-[#C92A2A]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] mr-1.5"></span>
+                    Error
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 6: Bad Mobile (EXPANDED FOCUSED STATE) -->
+              <!-- The Row itself: Mobile cell is 32px input with 1px blue border + 3px #BFD0FB ring -->
+              <tr class="h-11 bg-[#F9FAFB]">
+                <td class="text-center text-[#4B5563] tabular-nums">6</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Bad Mobile</td>
+                <td class="px-2 py-1">
+                  <!-- 32px tall inline editor with focus ring -->
+                  <div class="relative">
+                    <input type="text" value="12345" 
+                      class="w-[114px] h-8 px-2.5 text-[13px] font-medium tabular-nums text-[#C92A2A] bg-white border border-[#1A56DB] rounded-[6px] outline-none ring-[3px] ring-[#BFD0FB]"
+                      autofocus>
+                  </div>
+                </td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">HQ Whitefield</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Field Sales</td>
+                <td class="px-3 tabular-nums text-[#374151]">10/02/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF2F2] text-[#C92A2A]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] mr-1.5"></span>
+                    Error
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+              <!-- Focused Row's inline error message strip: full-width 36px in #FEF2F2 with red text and "Done" button -->
+              <tr class="bg-[#FEF2F2]">
+                <td colspan="10" class="h-9 px-4 border-b border-[#E5E7EB]">
+                  <div class="flex items-center justify-between text-[12px]">
+                    <div class="flex items-center space-x-2 text-[#C92A2A] font-medium">
+                      <svg class="w-4 h-4 flex-shrink-0 stroke-[2]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/></svg>
+                      <span>Mobile number must be 10 digits and start with 6, 7, 8 or 9</span>
+                    </div>
+                    <button type="button" class="text-[12px] font-semibold text-[#1A56DB] hover:text-[#1645B2] px-2 py-0.5 rounded hover:bg-[#BFD0FB]/30 transition-colors">
+                      Done
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- Row 7: Existing Member (Error: Already in this company) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">7</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Existing Member</td>
+                <td class="px-3 tabular-nums">
+                  <div class="flex items-center space-x-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] flex-shrink-0"></span>
+                    <span class="text-[#111827]">7700000002</span>
+                  </div>
+                </td>
+                <td class="px-3 text-[#374151]">Manager</td>
+                <td class="px-3 text-[#374151]">HQ Whitefield</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Operations, Escalation</td>
+                <td class="px-3 tabular-nums text-[#374151]">15/02/2026</td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF2F2] text-[#C92A2A]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C92A2A] mr-1.5"></span>
+                    Already in this company
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+              <!-- Row 8: Planned Joiner (Warning: Starts in the future) -->
+              <tr class="h-11 hover:bg-[#F9FAFB] transition-colors group">
+                <td class="text-center text-[#4B5563] tabular-nums">8</td>
+                <td class="px-3 font-semibold text-[#111827] border-r border-[#E5E7EB]/50">Planned Joiner</td>
+                <td class="px-3 tabular-nums text-[#111827]">9880000012</td>
+                <td class="px-3 text-[#374151]">Employee</td>
+                <td class="px-3 text-[#374151]">QA Desk Office</td>
+                <td class="px-3 text-[#4B5563]">—</td>
+                <td class="px-3 text-[#374151] truncate max-w-[180px]">Quality Inspection</td>
+                <td class="px-3 tabular-nums">
+                  <div class="flex items-center space-x-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D97706] flex-shrink-0"></span>
+                    <span class="text-[#111827]">15/03/2027</span>
+                  </div>
+                </td>
+                <td class="px-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded text-[12px] font-medium bg-[#FEF6EB] text-[#D97706]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#D97706] mr-1.5"></span>
+                    Starts in the future
+                  </span>
+                </td>
+                <td class="text-center px-1">
+                  <button class="p-1 text-[#4B5563] hover:text-[#111827] rounded hover:bg-[#F3F4F6]">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 6a2 2 0 110-4 2 2 0 010 4zM10 12a2 2 0 110-4 2 2 0 010 4zM10 18a2 2 0 110-4 2 2 0 010 4z"/></svg>
+                  </button>
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pagination / Summary footer inside Card -->
+        <div class="mt-3 flex items-center justify-between text-[12px] text-[#4B5563] px-1">
+          <div class="tabular-nums">
+            Showing rows 1–8 of 14
+          </div>
+          <div class="flex items-center space-x-3">
+            <span class="text-[#4B5563]">Scroll for remaining 6 rows</span>
+            <div class="flex items-center space-x-1">
+              <button class="p-1 border border-[#D1D5DB] rounded hover:bg-[#F3F4F6] text-[#4B5563] disabled:opacity-40" disabled>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+              </button>
+              <button class="p-1 border border-[#D1D5DB] rounded hover:bg-[#F3F4F6] text-[#4B5563]">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- STICKY BOTTOM BAR (flat white, 1px top border, 64px tall, above rail's baseline) -->
+    <div class="fixed bottom-0 left-[72px] right-0 h-16 bg-white border-t border-[#E5E7EB] z-20 px-6 flex items-center justify-between select-none shadow-[0_-4px_12px_rgba(17,24,39,0.03)]">
+      <!-- Left: Consequence sentence with amber warning icon -->
+      <div class="flex items-center space-x-2.5">
+        <span class="w-5 h-5 rounded-full bg-[#FEF6EB] text-[#D97706] flex items-center justify-center flex-shrink-0">
+          <svg class="w-3.5 h-3.5 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0 3.75h.007v.008H12v-.008zM10.29 3.86l-8.6 14.89A1.5 1.5 0 003 21h18a1.5 1.5 0 001.31-2.25l-8.6-14.89a1.5 1.5 0 00-2.62 0z"/></svg>
+        </span>
+        <span class="text-[13px] text-[#374151] font-medium tabular-nums">
+          7 rows with errors will be skipped
+        </span>
+      </div>
+
+      <!-- Right: Secondary Download link & Single Primary Action Button -->
+      <div class="flex items-center space-x-5">
+        <button type="button" class="text-[13px] font-medium text-[#4B5563] hover:text-[#111827] focus:outline-none transition-colors">
+          Download rows with errors (.xlsx)
+        </button>
+
+        <!-- Primary Action (40px tall, 10px radius, #1A56DB) -->
+        <button type="button" class="h-10 px-5 bg-[#1A56DB] hover:bg-[#1645B2] active:bg-[#163C92] text-white font-medium text-[14px] rounded-[10px] tabular-nums transition-colors shadow-none focus:outline-none focus:ring-[3px] focus:ring-[#BFD0FB]">
+          Import 7 employees
+        </button>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

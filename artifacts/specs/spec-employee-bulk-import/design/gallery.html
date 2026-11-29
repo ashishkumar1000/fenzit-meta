@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bulk import — design review</title>
+    <style>
+      :root {
+        --page: #f9fafb;
+        --card: #fff;
+        --text: #111827;
+        --body: #374151;
+        --muted: #4b5563;
+        --border: #e5e7eb;
+        --primary: #1a56db;
+        --soft: #eff4fe;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--page);
+        color: var(--body);
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      header {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 40px 24px 8px;
+      }
+      h1 { margin: 0 0 6px; font-size: 24px; font-weight: 600; color: var(--text); }
+      header p { margin: 0 0 4px; color: var(--muted); }
+      header a { color: var(--primary); }
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        background: rgba(249, 250, 251, 0.94);
+        border-bottom: 1px solid var(--border);
+        backdrop-filter: blur(6px);
+      }
+      nav div {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 10px 24px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      nav a {
+        border: 1px solid var(--border);
+        background: var(--card);
+        border-radius: 6px;
+        padding: 6px 10px;
+        font-size: 13px;
+        color: var(--body);
+        text-decoration: none;
+      }
+      nav a:hover { border-color: var(--primary); color: var(--primary); }
+      main { max-width: 1120px; margin: 0 auto; padding: 24px 24px 64px; }
+      figure {
+        margin: 0 0 32px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      figcaption { padding: 16px 20px 20px; }
+      figcaption h2 { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--text); }
+      figcaption p { margin: 0; color: var(--muted); font-size: 13px; }
+      figcaption ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+      img { display: block; width: 100%; height: auto; background: #f3f4f6; }
+      .ph {
+        padding: 48px;
+        text-align: center;
+        color: var(--muted);
+        background: var(--soft);
+      }
+      code {
+        background: #f3f4f6;
+        border-radius: 4px;
+        padding: 1px 5px;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Employee bulk import — design review</h1>
+      <p>Stitch project “Fenzit Console — Employee Bulk Import”, built on the console's own tokens.</p>
+      <p>
+        Written spec: <code>design/DESIGN.md</code> and <code>design/EXPERIENCE.md</code>. Screens below
+        are the direction to implement; the shipped page is still the old one until we build it.
+      </p>
+    </header>
+
+    <nav>
+      <div>
+        <a href="#upload">1 · Upload</a>
+        <a href="#review">2 · Review</a>
+        <a href="#confirm">3 · Confirm</a>
+        <a href="#progress">4 · Importing</a>
+        <a href="#result">5 · Result</a>
+        <a href="#history">6 · History</a>
+        <a href="#mobile">7 · Phone</a>
+      </div>
+    </nav>
+
+    <main>
+      <figure id="upload">
+        <img src="stitch/upload-step.png" alt="Upload step: download card, drop zone, recent imports" />
+        <figcaption>
+          <h2>1 · Upload — two numbered cards</h2>
+          <p>Template first, with the file name and the three rules beside it; then a real drop zone; then recent imports as a statement.</p>
+          <ul>
+            <li>Sheet is company-specific: roles, offices and skills are already in its dropdowns.</li>
+            <li>Undo lives on the batch row, with its rule stated before the click.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <figure id="review">
+        <img src="stitch/review-import-v2.png" alt="Review screen: summary, filters, compact table with severity marks" />
+        <figcaption>
+          <h2>2 · Review — the screen that matters</h2>
+          <p>Every column fits inside the card, the name is pinned, sheet row numbers, a severity mark per row, and the reason in the status chip.</p>
+          <ul>
+            <li>Cells rest as values; one focused cell shows its message under the row, with Done.</li>
+            <li>The sticky bar states the consequence: “7 rows with errors will be skipped”, then Import 7 employees.</li>
+            <li>Filters carry their counts so skipping seven is a choice, not a discovery.</li>
+          </ul>
+        </figcaption>
+      </figure>
+
+      <figure id="confirm">
+        <img src="stitch/confirm-dialog.png" alt="Confirm dialog with Send now / Send later choice" />
+        <figcaption>
+          <h2>3 · Confirm — one decision</h2>
+          <p>What will happen, then the invite SMS choice with “Send now” recommended, then the no-duplicates and re-check sentence.</p>
+        </figcaption>
+      </figure>
+
+      <figure id="progress">
+        <img src="stitch/batch-progress.png" alt="Batch progress screen with counts and last rows added" />
+        <figcaption>
+          <h2>4 · Importing — a job, not a spinner</h2>
+          <p>45 of 114, three counters, the last four employees added with their codes, and the promise that it keeps running if the page closes.</p>
+        </figcaption>
+      </figure>
+
+      <figure id="result">
+        <img src="stitch/batch-result.png" alt="Result screen with headline count, SMS outcome and undo" />
+        <figcaption>
+          <h2>5 · Result — one bold number, honest split</h2>
+          <p>108 added, 9 skipped, 2 failed, then the invite SMS outcome and the quiet undo panel that states its rule before the click.</p>
+        </figcaption>
+      </figure>
+
+      <figure id="history">
+        <img src="stitch/import-history.png" alt="Import history table with filters and undo on a row" />
+        <figcaption>
+          <h2>6 · History — a statement, not a feed</h2>
+          <p>Newest first, who ran it, counts by outcome, one action per row: undo a finished batch, download the failed rows of a failed one.</p>
+        </figcaption>
+      </figure>
+
+      <figure id="mobile">
+        <img src="stitch/review-mobile.png" alt="Phone layout of the review screen as stacked cards" />
+        <figcaption>
+          <h2>7 · Phone — the table becomes cards</h2>
+          <p>Severity mark, name, sheet row, one metadata line, and one message line only when something is wrong, with Fix in place.</p>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="stitch/review-import.png" alt="First generation of the review screen, status chips clipped" />
+        <figcaption>
+          <h2>Kept for the record — the first generation</h2>
+          <p>The first Stitch pass reproduced the real bug: the status column was clipped at the card edge and the name column was crowded. The v2 above is the corrected direction.</p>
+        </figcaption>
+      </figure>
+    </main>
+  </body>
+</html>
