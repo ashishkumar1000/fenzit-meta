@@ -102,14 +102,22 @@ Existing guard assertions are wrong about the reversed requirement, so they are 
 
 UI audit (2026-11-29, on the live surface): Lighthouse accessibility 1.0, best
 practices 1, SEO 1; no console errors; no horizontal overflow at 1256px; the
-keyboard walk shows the console's 2px focus ring on every control. Fixed: the
-panel's h3 sat under the page h1 (a screen-reader-only h2 now closes the gap)
-and the tab strip fell back to the UA focus ring. Noted, not changed: the two
-tabs' cards differ (SectionCard's 3px top accent vs the page's plain card), the
-list card's extra 20px top margin makes its rhythm 39px against the import tab's
-20px, and the LeaveDialog still uses the legacy div backdrop (already ledgered).
-Mobile web was not visually verified — this browser has no viewport emulation;
-the preview table scrolls inside its own box (`overflow-x: auto`).
+keyboard walk shows the console's 2px focus ring on every control. Fixed the
+same day, in three web commits: the panel's h3 sat under the page h1 (a
+screen-reader-only h2 closes the gap); the tab strip fell back to the UA focus
+ring; a tab switch dropped the list's filters (tab links now carry the page's
+other params, opt-in via `Tabs` `preserveSearch`); the import card sat 20px
+below the tabs where the list's card sits at 40 (now one space-5); and
+`LeaveDialog` was a div-backdrop modal (now a native `<dialog>` with
+`showModal`, Escape and a backdrop click both answering "stay", Stay focused).
+The two tabs' cards still differ (SectionCard's 3px top accent vs the page's
+plain card) — accepted: Jobs' own tabs use SectionCard too, so changing it
+re-skins the console. Owner follow-up: the picker and both sample downloads
+now share one action row, and the sheet-wide phone country is a boxed
+standalone field (it was half of a joined phone field, so its divider showed as
+a stray vertical line) with a helper line under it. Mobile web was not visually
+verified — this browser has no viewport emulation; the preview table scrolls
+inside its own box, the tab strip scrolls sideways and the action row wraps.
 
 Audit wording (owner decision, 2026-11-29, renegotiates the SPEC's confirmed decision): the staff wording keeps its shape — `Fenzit staff imported N customers` — with the noun singular at one (`1 customer`); an owner's run writes `Imported N customer(s) from a sheet`. Both carry `p_details.actor` = `staff` or `owner`, so the log is machine-readable without the prose.
 

@@ -432,12 +432,15 @@ development_status:
   # header on validate/geocode/commit, and the ?tab= leave dialog.
   # Backend deploys first, then the web app.
   # SHIPPED 2026-11-29: fenzit-be 2060f2a (pushed, Render live — owner validate 200,
-  # owner geocode 200 against api.fenzit.com), fenzit-web 6e58f50 (pushed, Cloudflare
-  # live; UI audit follow-up fenzit-web de3c939 — h1→h2→h3 outline + tab focus ring,
-  # Lighthouse a11y 1.0)
-  # live — two tabs, no /customers/page on import, live validate 200, live geocode 200,
-  # ?tab= leave dialog). Suites: BE 211/3990, web 125/1499. Review: 4 lenses, 21 findings
-  # (13 patched, 3 false, 5 accepted with reason); no production customers written.
+  # owner geocode 200 against api.fenzit.com); fenzit-web 6e58f50 (two tabs, no
+  # /customers/page on import, live validate/geocode 200), de3c939 (h1→h2→h3 + tab
+  # focus ring), 0285459 (filters kept across tabs, card rhythm, native leave dialog),
+  # 72b139f (one action row for picker + samples, boxed standalone dial select).
+  # Live re-check: ?q=zzz survives both tab hops, the leave dialog is a <dialog>
+  # with Stay focused, Escape and a backdrop click both stay on the import, Lighthouse
+  # 1.0/1/1, no console errors. Suites: BE 211/3990, web 126 files/1508 tests.
+  # Review: 4 lenses, 21 findings (13 patched, 3 false, 5 accepted with reason);
+  # no production customers written.
   owner-bulk-customer-import-2026-11-29: done
 
   # Epic 21: Invite SMS with download link — spec artifacts/specs/spec-invite-sms-download-link/

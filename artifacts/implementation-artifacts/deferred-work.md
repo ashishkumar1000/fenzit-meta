@@ -1201,7 +1201,7 @@ Decision recorded during the same review (user's call, 2026-11-13):
 - **Queue rows show job number + customer only** — no description/skill line (same triage gap the mobile review deferred for ApprovalQueueCard). [same file]
 - **The edit form's customer picker lists the first 50 customers**; the job's own customer is always kept selectable, but a customer beyond the first page cannot be newly picked. A search box is the proper fix. [src/features/admin/components/PendingJobEditForm.tsx]
 - **Reject dialog and job-settings dialog are JS-rendered modals**, not the DS Sheet (native module is mobile-only here); consistent with existing web dialogs. No change planned unless the web gets a modal primitive.
-  - *Update (2026-11-14, Sally polish pass):* both were rebuilt as native `<dialog>` elements (modal focus, Escape, `::backdrop` for free); this line is now closed for them. The pre-22-8 `bulkImport/LeaveDialog` still uses the old div-backdrop pattern — same treatment would apply if it ever trips a review. [src/features/admin/bulkImport/LeaveDialog.tsx]
+  - *Update (2026-11-14, Sally polish pass):* both were rebuilt as native `<dialog>` elements (modal focus, Escape, `::backdrop` for free); this line is now closed for them. The pre-22-8 `bulkImport/LeaveDialog` still used the old div-backdrop pattern; converted to a native `<dialog>` on 2026-11-29 (fenzit-web 0285459), so this line is fully closed. [src/features/admin/bulkImport/LeaveDialog.tsx]
 
 ## Deferred from: code review of SPEC-employee-created-jobs web, story 22-8 (2026-11-14)
 
