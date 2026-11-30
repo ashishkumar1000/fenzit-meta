@@ -1477,3 +1477,90 @@ Four thorough lenses (blind-hunter, edge-case-hunter, verification-gap, intent-a
 - **Deploy order matters for the new column names.** fenzit-be must deploy first (row issues now carry "Access type", "Manager", "Work skills", "Employee ID", …); a new web build against the old BE would show the old column names in the status chips and message strips.
 - **Template v2 aliases are untested.** `employee-import.columns.ts` bumps the template to v2, renames the employee-sheet headers and accepts the old names through `aliases` (`matchHeaders` in `employee-import.parse.ts`). The backend import jest suite has no test that an old CSV header still maps, or that an old .xlsx gets `OLD_TEMPLATE`. Owner: the next backend test pass; the parser is private, so a small exported helper or a workbook fixture is needed.
 - **The zero-created result layout is untested.** `BatchResult` now hides the normal lede and the "sent to all" sentence when `created === 0`, so a batch whose rows all failed or were skipped shows only the counts and the failure note. No component test covers that state. Owner: the next result-screen test pass.
+
+
+## Admin console audit (2026-11-30)
+
+Six read-only auditors swept the 25 owner-console routes. Twelve defects were fixed
+in the same pass (see commit message for the list). The rest are recorded here with
+an owner; anything needing an owner decision is marked ASK.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: jobs pagination story (BE + FE)
+  summary: The member jobs table is fed by `fetchJobs` (`src/features/admin/companyApi.ts:438`), which merges four scopes each capped at `limit=25` and returns no `hasMore`. Members with more than 100 jobs silently lose the rest, and the client-side search and "Earliest First" sort run only over that truncated subset.
+  evidence: `src/pages/AdminJobsPage.tsx:238` renders the merged list; `:153` filters it in the browser. A real job can answer "No jobs match your search." Fix needs a cursor/total from the BE, then a "Showing 100 of N" line and paging in the FE.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: payroll hardening
+  summary: Three defects in `src/features/admin/components/payroll/RunsPanel.tsx`: "Calculate Again" (`:236`) re-posts a completed month with no confirmation; a `useEffect` watcher (`:76`) polls every 5-60 s with an eslint-disable whose stated reason is false; `run.errorMessage` (`:126`) renders a raw BE string to the owner.
+  evidence: The lock dialog in the same file already establishes the confirm pattern this re-run lacks. The watcher bypasses the loader-owned rule; the error line bypasses `messageForError`.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: leave/holidays mobile pass
+  summary: Month grids do not survive 360 px. `LeaveCalendarGrid.module.css:8` uses `repeat(7, minmax(0,1fr))` with 105 px cells and clipped names (~40 px columns, under the 44 px tap target); `AdminHolidaysPage.module.css:225` has the same seven-column pattern.
+  evidence: Reported against standard §5 (mobile web worked at 360/390). Fix is a day-list below ~480 px, or a horizontally scrolled grid with ≥44 px columns.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: settings design-token cleanup
+  summary: `AdminConfigPage.module.css:3` re-declares 13 design tokens as raw hex inside `.page`; `AdminCompanyPage.module.css:137` carries ~15 raw colours/shadows; the chart palette in `AdminCompanyPage.tsx:20` is raw hex in TSX with inline-styled legend dots.
+  evidence: Breaks "design from tokens"; token/contrast fixes cannot reach these screens. Change the palette in `fenzit-app` and re-sync, then map to `--color-status-*`, `--shadow-*`, `--radius-pill`.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: company settings story
+  summary: `SubscriptionSection.tsx:42` saves the subscription end date with a component-level `apiFetch` (token read at `:33`, loader value copied into state at `:25`) instead of a route action/fetcher.
+  evidence: Bypasses the loader/action contract, the pending/error contract and the single error-mapping path. Move it to a `save-subscription` intent on `adminAccountAction` and submit with `useFetcher`.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: console error-state pass
+  summary: Failed loader screens with no retry control: `AdminEmployeesPage.tsx:44`, `AdminEmployeeImportPage.tsx:85`, `AdminHolidaysPage.tsx:67`, `HolidaysSchedulePage.tsx:74`, `AdminHolidayUploadPage.tsx:87`, `AdminCustomersPage.tsx:63`, `AdminAccountPage.tsx:91`, `AdminReportsPage.tsx:25`, the five profile tabs (`ProfileJobsPanel.tsx:19`, `ProfileAttendancePanel.tsx:52`, `ProfileLeavePanel.tsx:29/67`, `ProfilePayrollPanel.tsx:61/116`), and `MeJobActivity.tsx:81/153`.
+  evidence: `AdminAttendancePage.tsx:73` and `AdminEmployeeProfilePage.tsx:100` already establish the `useRevalidator().revalidate()` retry pattern; copy it. Several of these tell the owner to "open the page again from the menu".
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: leave/holidays icon pass
+  summary: Emoji stand in for UI icons in 22 places (`HolidaysSchedulePage.tsx:172/179/356`, `AdminHolidaysPage.tsx:340`, `HolidayInspectorSidebar.tsx:108/141/201`, `HolidayModal.tsx:212/222`).
+  evidence: Standard §5 bans emoji in product UI; they render differently per platform and are read aloud. The hand-drawn stat SVGs on `HolidaysSchedulePage.tsx:450-523` are NOT a defect: the file documents them as an owner decision (2026-11-28) and the rule's exception covers them.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: console shell
+  summary: Three shell gaps: `adminLoader.ts:194/:173` refuses a role with a bare redirect and no message (and a 403 on `/users/me` leaves for `/login` unexplained); the disabled "Settings" rail item is a focusable `span role="link"` whose only reason is a `title` tooltip (`AdminPage.tsx:224`); the collapsed rail's expand toggle is `opacity:0; pointer-events:none` until hover (`AdminPage.module.css:668`), and the top bar/content have no `env(safe-area-inset-*)`.
+  evidence: A refused role must say why; a disabled control must say why and must not be a dead link; a control must never be hover-only. The rail rows are also 34 px and the toggle 24 px (target ≥44 px).
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: employee profile dialog
+  summary: `AdminEmployeeProfilePage.tsx:327` re-opens "Edit Profile" with `employment.data ?? {state:"loading"}` while the fetcher is still in flight, so `EmploymentForm` seeds `useState(() => seedValues(employment))` from the previous result and keeps it for the whole open.
+  evidence: Statutory/bank data is reviewed and saved against a stale snapshot. Key the dialog on a completed load (or clear the fetcher data on open) and render loading/not-found from `employment.state`.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: CSS debt sweep (next time each file is touched)
+  summary: Element selectors inside CSS Modules: `.table th/td` (`AdminAttendancePage.module.css:149`, `HolidaysSchedulePage.module.css:246/257`, `AdminHolidayUploadPage.module.css:416/427`, `MembersTable.module.css:8/64`, `AdminJobDetailPage.module.css:183`), `.table th/td` in `DossierSections`/`JobsTable`, `a.name:hover` (`MembersTable.module.css:102`), `button.day` (`LeaveCalendarGrid.module.css:48`), `.ruleRow dt/dd` (`ProfileAttendancePanel.module.css:58/63`), `.crumb a`/`.back a`/`.shot img`/`.form input[type=…]` in `AdminJobDetailPage`/`AdminMeNewJobPage`, `.navGlyph svg` and `.index li + li` (`AdminPage.module.css:395/580/733`).
+  evidence: Standard §5 says class selectors only; `check:styles` does not catch it. Fix each when that file is next edited (add a class, keep the markup).
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: refactor epics (split by concern, not by line count)
+  summary: Over the ~300-line rule: `adminBrowseLoaders.ts` 1038, `AdminCompanyPage.tsx` 989, `AdminHolidayUploadPage.tsx` 802, `companyApi.ts` 758, `AdminPage.tsx` 674, `RunsPanel.tsx` 664, `LeaveRequestsTab.tsx` 596, `HolidaysSchedulePage.tsx` 523, `CalendarPanel.tsx` 509, `AdminHolidaysPage.tsx` 501, `EmploymentForm.tsx` 496, `DossierSections.tsx` 427.
+  evidence: Each is a genuine review/merge hazard; split along component or endpoint seams.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: import history
+  summary: `ImportHistory.tsx:40` copies the loader's `HistoryPage` into `useState` and mutates it (`setItems` on load-more and on undo); `AdminConfigPage.tsx:120` pushes action results into a toast from a `useEffect`; `config/play/SyncStamp.tsx:45` never clears its refresh timers on unmount; `AdminHelpPage.tsx:67` never clears its "Copied" timer.
+  evidence: Server data must not be copied into local state, and a timer that outlives its screen fires requests and setState after unmount. Keep the page cursor in the URL/loader; render action results inline; clear timers in a hook under `src/hooks/`.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: ASK the owner (design decision)
+  summary: Destructive actions with no confirmation: `AdminDeletionRequestsPage.tsx:128` ("Mark as done" / "Reject request" are final), and `RunsPanel.tsx:236` (covered above under payroll hardening).
+  evidence: The BE allows one resolve, so a mis-tap closes a privacy request permanently. Both want the confirm-in-place pattern the reports page already uses. Owner decision: same pattern, or a modal naming the person?
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: ASK the owner (ARIA contract)
+  summary: `ConsoleFilterDropdown.tsx:90` claims `role="listbox"` with `role="option"` buttons but contains a search input and Reset/Apply buttons, and `aria-haspopup="listbox"` (`:77`) promises a keyboard contract that is not implemented; page tab strips (`Tabs.tsx:54`) are `<nav>` links with `aria-current` and no `role="tabpanel"` relationship.
+  evidence: Wrong ARIA announces a listbox that does not behave like one, and a tab panel that is not linked. Two ways to settle each: implement the full pattern (arrow keys, `aria-activedescendant`), or step back to a disclosure and an `aria-labelledby` panel. Owner picks per surface.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: test pass after the owner confirms on a device (test-timing rule)
+  summary: The audit fixes ship without new assertions. The verification-gap lens listed the exact cases to write: the report card's saved/blocked outcome, contact-form focus plus `aria-describedby`, undo panel focus-on-re-render, the activity feed's "New" marker on unread rows only, the "1 Day Available" singular, a payslip row whose period reads "October 2026", exactly one `main` landmark on the profile's not-found state, and an h1 on the App settings refusal.
+  evidence: `AdminAttendancePage.test.tsx:170-204`, `router.call-back.test.tsx:68-78`, `ImportHistory.test.tsx:75-85`, `AdminJobsPage.test.tsx:912-945`, `AdminEmployeeProfilePage.test.tsx:879-895`, `:996-1003` all pass while exercising none of the new branches; `AdminConfigPage` has no test file at all. Write them when the owner confirms the behaviour, per the repo's implement -> confirm -> test rule.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: next time `/admin/me` is touched
+  summary: `AdminMePage.tsx:14` throws during tests — `weeklyOffLabel(days)` receives `undefined` and reads `days.length` — caught only by the router error boundary. Tests for `AdminPayrollPage.tabs` and `AdminCompanyPage` log the TypeError on every run.
+  evidence: Pre-existing, unrelated to this batch (the file is untouched by it). The owner is redirected away from `/admin/me` today, so the screen is rarely reached, but an employee account can render it. Guard `days` with `?? []` and give the page a fixture.
