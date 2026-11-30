@@ -1601,3 +1601,8 @@ Taken by the agent under the owner's "go with your best decision". Do not re-ask
 2. **The console filter dropdown is a disclosure, not a listbox.** It holds a search field, toggle buttons and Apply/Reset, so it exposes `aria-expanded`/`aria-controls` on the trigger and `aria-pressed` on the options. The tab strips stay plain navigation links with `aria-current` — they change the URL, so a `tablist` contract would be a lie.
 3. **Month grids scroll, they do not become lists.** The leave calendar keeps 44px day cells and scrolls inside its card below 640px, in a focusable region, so the month context survives on a phone. The holidays 7-column grid still needs the same treatment (owner: next time that screen is touched).
 4. **List limits are stated, not hidden.** `fetchJobs` returns `hasMore`; the member jobs table says it shows the latest jobs in each timeline and the empty-search copy no longer claims a job does not exist inside an incomplete list. True cursor paging for the member view is still open (the BE already returns `nextCursor`/`hasMore`): owner, member-jobs paging story.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: RESOLVED (2026-11-30, `fenzit-web` bec8dfc)
+  summary: The holiday calendar's seven-column grid got the same treatment as the leave grid: 44px minimum day cells, horizontal scroll inside the card below 640px, focusable region named with its month.
+  evidence: Overlaps the "leave/holidays mobile pass" entry, whose month-grid half is now done for both calendars. What remains there is copy and icon polish only.
