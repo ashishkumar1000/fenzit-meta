@@ -622,10 +622,10 @@ development_status:
   epic-employee-bulk-import: in-progress
   employee-import-1-backend-stricter-employment-rules: review  # fenzit-be ea16f9f — UAN ^\d{12}$, bank ^\d{9,18}$ (DTO + DB CHECK), age 14 in the API; plan 1
   employee-import-2-backend-import-batch-tables: review  # applied via Supabase MCP — employee_import_batches + rows, composite FKs, one-running index; plan 2
-  employee-import-3-backend-template-download: review  # fenzit-be ea16f9f — one column catalogue drives template + parser; plan 3
-  employee-import-4-backend-parse-and-validate: review  # fenzit-be ea16f9f + 5d0d60f — parse/validate routes, CSV body parser, row + file rules; plan 4
+  employee-import-3-backend-template-download: review  # fenzit-be ea16f9f — one column catalogue drives template + parser; template v2 + rewritten Instructions/columns (2026-11-30); plan 3
+  employee-import-4-backend-parse-and-validate: review  # fenzit-be ea16f9f + 5d0d60f — parse/validate routes, CSV body parser, row + file rules; plain-English messages + header aliases (2026-11-30); plan 4
   employee-import-5-backend-tx-composable-writes: review  # fenzit-be ea16f9f — invite/employment/office writes compose in one pg transaction; plan 5
   employee-import-6-backend-commit: review  # fenzit-be ea16f9f — 202 + background runner, idempotent, managers first, SMS now/later; plan 6
   employee-import-7-backend-error-rows-history-undo: review  # fenzit-be ea16f9f + ca6ad6d + 411925e — error rows, history, all-or-nothing undo; plan 7
-  employee-import-8-web-upload-and-review: review  # fenzit-web 2e5fc76 + 01f92ff — upload step, review table, inline fix, error-rows download; code reviewed by the owner; plan 8
-  employee-import-9-web-confirm-progress-history-undo: review  # fenzit-web 2e5fc76 + 01f92ff — confirm dialog, batch polling, result, history, undo; code reviewed by the owner; plan 9
+  employee-import-8-web-upload-and-review: review  # fenzit-web 2e5fc76 + 01f92ff — upload step, review table, inline fix, error-rows download; code reviewed by the owner; copy rewrite applied (2026-11-30); plan 8
+  employee-import-9-web-confirm-progress-history-undo: review  # fenzit-web 2e5fc76 + 01f92ff — confirm dialog, batch polling, result, history, undo; code reviewed by the owner; copy rewrite applied (2026-11-30); plan 9

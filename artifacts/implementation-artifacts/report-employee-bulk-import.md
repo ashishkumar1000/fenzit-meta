@@ -170,3 +170,58 @@ the import-page file ran 10× with no failure. Committed as fenzit-web
 
 The local BE still runs the same build the QA used; the web app deploys from the
 push. Nothing was applied to the database schema.
+
+## Copy rewrite applied (2026-11-30)
+
+The owner's rewrite agent returned the full copy document. It is now applied
+across the frontend screens, the API's user-facing messages and the Excel
+template, including the agreed column renames (Role → Access type, Reports to →
+Manager, Skills → Work skills, Employee code → Employee ID, Designation → Job
+title; PAN/UAN/IFSC/Bank account gain "number"/"code" suffixes).
+
+- **Frontend (sections 1–11, 13):** page frame and steps, upload, review
+  table and editor, sticky bar, confirm dialog, progress, result, invite SMS,
+  undo, history, loading/failure copy and accessibility labels. The rewrite's
+  Title Case was converted to sentence case to match the repo's UI-copy rule.
+- **Shared error map (section 12):** `src/utils/errorMessages.ts` and the
+  network/timeout copy in `src/services/api.ts`; the employee-import client's
+  own copies were aligned.
+- **Backend (section 14):** file refusals, row issues, manager/date/PAN/bank
+  checks, commit and undo refusals, rate limit and controller messages.
+- **Excel (sections 15–16):** Instructions sheet title, steps, table headings,
+  rules, purposes and dropdown hints; failed rows sheet "Employees Not Added"
+  with Row Number / Employee Name / Reason Not Added; the error-rows column is
+  now "What needs fixing?".
+- **Template version 2:** the employee-sheet headers changed, so an old .xlsx
+  now says "You are using an old Excel template. Please download the latest
+  one." Old header names are accepted through aliases, so a CSV made from the
+  previous template still maps its columns.
+
+Verification: frontend **1589 pass / 0 fail**; typecheck, lint (the same 4
+pre-existing warnings), styles and prettier clean. Backend import jest passes;
+`bun run typecheck` is blocked by an unrelated uncommitted change in
+`src/common/allow-bodiless-delete.ts` (an `as Parser` cast was removed), which
+is not part of this work. Nothing committed.
+
+## Code Review (2026-11-30, copy rewrite)
+
+The packaged BMAD runner still rejects `--set workflow.review`, so the two
+installed lenses (edge-case/deletion and verification-gap) were run directly
+against the copy diff, then triaged.
+
+Three real defects were found and fixed:
+
+1. A stopped batch's page title still said "Employees added successfully"; it
+   now says "Import stopped", matching the result headline.
+2. The stopped-result sentence dropped the noun ("1 was added"); it now reads
+   "1 employee was added" / "N employees were added".
+3. The progress heading and the running-history result said "1 of 1
+   employees"; they now switch to "employee" when the total is 1.
+
+Two smaller fixes: the normal result lede and the "Invitation SMS sent to all"
+sentence are now hidden when a batch created zero employees, and the
+failed-rows file comment no longer claims its header says it is not a template.
+The interrupted page title and sentence are asserted in the batch page test.
+
+Remaining verification gaps are deferred below: there is no test for the
+template-v2 header aliases, and none for the zero-created result layout.
