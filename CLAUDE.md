@@ -61,6 +61,17 @@ This repo and both child repos use **bun** — never npm, yarn, or pnpm (enforce
 4. **Pass `language`** (TypeScript, SQL…) so code examples match our stack, and name the version when it matters. Versions live in each child repo's `package.json` — the two repos can pin different versions of the same library, so scope to the repo you are coding in.
 5. **Verify before using** — cross-check returned APIs against the dependency pinned in the repo you are writing code for. When Context7 and project code disagree, project code wins, and record the stale-docs gotcha (memory or `deferred-work.md`) so the next agent does not repeat it.
 
+## Modern Web Guidance — web platform patterns
+
+`modern-web-guidance` (Google Chrome's skill, `.agents/skills/modern-web-guidance`, symlinked into `.claude/skills` and `.zcode/skills`, and also installed in `fenzit-web`) is the local standard for HTML, CSS, and client-side JS. Training data goes stale here too.
+
+- **When** — before writing or reviewing any browser-side pattern in `fenzit-web`: dialogs, popovers, tables, forms and validation, date/time, dark mode, scrollbars, anchor positioning, animations and view transitions, accessibility, CWV, HTML sanitization, passkeys.
+- **How** — `bunx modern-web-guidance@latest search "<2–5 word query>"`, then `retrieve "<id>"` for the matching use-case guide plus the discipline guide (html/css/js/forms/accessibility). Queries name the capability, never the framework or an app noun. Bun only, never `npx`.
+- **Precedence** — this owns web platform behaviour; Context7 still owns framework/library APIs (React, React Router, Vite); Supabase MCP owns DB/schema. Our pinned code, design tokens, and CSS Modules win over any guide example, but the platform feature stays.
+- **Browser support policy** (owner, 2026-11-30) — Baseline Widely available: use those features with no fallback. A feature that is not Baseline Widely keeps the guide's fallback and adds no polyfill or fallback beyond it.
+- **BMAD** — web stories run search/retrieve at plan time and record the guide IDs in the plan; build and review dispatches name "modern-web-guidance" (subagents do not inherit skills); review checks the diff against the retrieved guides. The guide's `### Modern Web Guidance` disclosure belongs in the delivery reply.
+- **Out of scope** — `fenzit-app` (React Native, no DOM), backend/SQL, and tooling work.
+
 ## Tech constraints
 
 - Android needs JDK 17 — system JDK 26 breaks the build.
@@ -84,6 +95,7 @@ Do not make any changes until you 95% confidence in what you need to build. Ask 
 ## Agent/skill guidance
 
 - BMAD code review — always use `/bmad-code-review`, not generic `/code-review`.
+- Web UI work — use the `modern-web-guidance` skill first; see "Modern Web Guidance" above.
 - BMAD resolver sandbox-blocked — skip `resolve_customization.py`, use manual fallback.
 - Verify BMAD skill first — read `SKILL.md` before recommending a skill.
 - Indian English — plain English, no Hindi words mixed in.

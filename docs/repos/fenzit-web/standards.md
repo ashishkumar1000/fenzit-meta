@@ -170,6 +170,10 @@ File size: keep each file under about 300 lines (same rule as `fenzit-app`). Spl
   - Safe areas: keep fixed headers and bottom bars clear of the notch and the home indicator with `env(safe-area-inset-*)`.
   - Check each screen at all four widths, in both a desktop browser and a phone-sized browser, before it is marked done. Note the check in the story.
 - **Touch and focus:** touch targets at least 44 px (the app uses 44 px touch targets and 48 px inputs). Visible focus ring on every interactive element. Never remove `outline` without a replacement.
+- **Modern web platform patterns come from `modern-web-guidance`** (owner rule, 2026-11-30). The Google Chrome skill is installed at `.claude/skills/modern-web-guidance`. Before writing a browser-side pattern — dialog, popover, table, form and validation, date/time, dark mode, scrollbar, anchor positioning, animation or view transition, autofill, sanitization, CWV — run `bunx modern-web-guidance@latest search "<2–5 word query>"` and then `retrieve "<id>"` for the matching use-case guide plus the discipline guide, and follow it. Queries name the capability, not the framework or a screen name.
+  - Browser support policy: **Baseline Widely available**. Those features need no fallback. A feature that is not Baseline Widely keeps the guide's own fallback, and we add no polyfill or fallback beyond it.
+  - The guides are vanilla HTML/CSS/JS. Adapt them to React and CSS Modules without dropping the platform feature; tokens, CSS Modules, and the component rules above still win.
+  - Framework and library API questions still go to Context7; DB and schema questions to the Supabase MCP.
 - **Motion:** one deliberate page-load or reveal at most. Respect `prefers-reduced-motion`. Motion that answers a user action (open, expand, confirm) is fine.
 - **Accessibility target:** WCAG 2.2 AA. Every input has a label. Icon-only buttons have an `aria-label`. Use semantic elements (`header`, `main`, `nav`, `button`) before adding ARIA. Color is never the only signal. Contrast is at least 4.5:1 for body text.
 - **Type safety** (set by the user, 2026-10-19): components, props, hooks, and API calls are explicitly typed. No `any`. `typescript-eslint` recommended rules reject `any` as an error. Prefer `unknown` and narrow it.
@@ -255,14 +259,15 @@ Performance budget (initial, **Decide** the numbers): landing page JS under 150 
 
 1. **Plan in BMAD**, from the `fenzit-meta` repo, not from `fenzit-web`. Stories go in `artifacts/implementation-artifacts/`. `sprint-status.yaml` is the single source of truth.
 2. **Before writing code:** state the layer that owns the change (web, BE, or DB) and why, in one line. If a change needs the BE first, it ships first (§10).
-3. **Implement** on `main`. No branches.
-4. **User confirms** the feature works (on the deployed preview or local `bun run dev`).
-5. **Write tests** (§7).
-6. **BMAD code review** (`/bmad-code-review`). Triage findings.
-7. **Ask for commit consent.** Commit in `fenzit-web`, never in `fenzit-meta` for web code. Docs for the web app commit in `fenzit-meta` under `docs/repos/fenzit-web/`.
-8. **Push = production deploy.** Every push to `main` deploys to fenzit.com through `.github/workflows/deploy.yml`. Treat a push as an outward action: confirm first, same as a commit.
-9. Check the deploy badge in the README. A red badge means production did not update. Fix it before the next push.
-10. **Compact** the context between stories (`/compact`).
+3. **Web platform check:** for a browser-side pattern, search and retrieve `modern-web-guidance` guides before coding and name the guide IDs in the story plan (§5).
+4. **Implement** on `main`. No branches.
+5. **User confirms** the feature works (on the deployed preview or local `bun run dev`).
+6. **Write tests** (§7).
+7. **BMAD code review** (`/bmad-code-review`). Triage findings.
+8. **Ask for commit consent.** Commit in `fenzit-web`, never in `fenzit-meta` for web code. Docs for the web app commit in `fenzit-meta` under `docs/repos/fenzit-web/`.
+9. **Push = production deploy.** Every push to `main` deploys to fenzit.com through `.github/workflows/deploy.yml`. Treat a push as an outward action: confirm first, same as a commit.
+10. Check the deploy badge in the README. A red badge means production did not update. Fix it before the next push.
+11. **Compact** the context between stories (`/compact`).
 
 ---
 
