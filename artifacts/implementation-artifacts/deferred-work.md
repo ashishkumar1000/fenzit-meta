@@ -1592,3 +1592,12 @@ Closed since the ledger was written (do not re-open):
 Accepted, with reason:
 - `AdminConfigPage.module.css` keeps its local token block: the file states it is a deliberate "Jira (Atlassian) look for this page only" decision, so it is a design choice, not drift. Changing it is an owner call.
 - `✓`, `✗` and `★` stay as text marks: monochrome glyphs in running text, not emoji, and they read consistently in every browser.
+
+### Admin console audit — the four decisions (2026-11-30)
+
+Taken by the agent under the owner's "go with your best decision". Do not re-ask:
+
+1. **Final actions confirm in place** (not a modal): deletion requests show the consequence and "Yes, mark it done" / "Yes, reject it" / "Keep it open"; a payroll re-run says the month's slips will be replaced, with "Keep this month's slips". A first calculation still runs on one press.
+2. **The console filter dropdown is a disclosure, not a listbox.** It holds a search field, toggle buttons and Apply/Reset, so it exposes `aria-expanded`/`aria-controls` on the trigger and `aria-pressed` on the options. The tab strips stay plain navigation links with `aria-current` — they change the URL, so a `tablist` contract would be a lie.
+3. **Month grids scroll, they do not become lists.** The leave calendar keeps 44px day cells and scrolls inside its card below 640px, in a focusable region, so the month context survives on a phone. The holidays 7-column grid still needs the same treatment (owner: next time that screen is touched).
+4. **List limits are stated, not hidden.** `fetchJobs` returns `hasMore`; the member jobs table says it shows the latest jobs in each timeline and the empty-search copy no longer claims a job does not exist inside an incomplete list. True cursor paging for the member view is still open (the BE already returns `nextCursor`/`hasMore`): owner, member-jobs paging story.
