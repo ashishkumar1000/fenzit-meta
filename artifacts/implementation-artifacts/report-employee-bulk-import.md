@@ -200,10 +200,10 @@ title; PAN/UAN/IFSC/Bank account gain "number"/"code" suffixes).
 Verification: frontend **1589 pass / 0 fail**; typecheck, lint (the same 4
 pre-existing warnings), styles and prettier clean. Backend **3993 pass / 0
 fail**, typecheck and the super checks clean. The backend working tree was then
-made green: the broken one-line change in `src/common/allow-bodiless-delete.ts`
-was reverted, a one-hour boundary flake in the report-queue pause test was fixed
-(`71b7d4b`), and the remaining formatting-only set was committed (`0881e13`).
-All three repos pushed.
+made green: the default-JSON-parser type is now narrowed once at the assignment
+instead of casting at the call site (`f2b19c3`), a one-hour boundary flake in the
+report-queue pause test was fixed (`71b7d4b`), and the remaining formatting-only
+set was committed (`0881e13`). All three repos pushed.
 
 ## Code Review (2026-11-30, copy rewrite)
 
