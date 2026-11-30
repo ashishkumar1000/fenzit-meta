@@ -1564,3 +1564,18 @@ an owner; anything needing an owner decision is marked ASK.
   owner: next time `/admin/me` is touched
   summary: `AdminMePage.tsx:14` throws during tests — `weeklyOffLabel(days)` receives `undefined` and reads `days.length` — caught only by the router error boundary. Tests for `AdminPayrollPage.tabs` and `AdminCompanyPage` log the TypeError on every run.
   evidence: Pre-existing, unrelated to this batch (the file is untouched by it). The owner is redirected away from `/admin/me` today, so the screen is rarely reached, but an employee account can render it. Guard `days` with `?? []` and give the page a fixture.
+
+- source_spec: `admin console audit (2026-11-30)` / code review triage
+  owner: next time the contact forms are touched
+  summary: Four review points on `src/features/landing/components/ContactForms.tsx` were left unpatched: (1) `useFocusFirstError` keys on the message text, so a second submit failing the same way never moves focus again — key it per submit; (2) the live region is emptied whenever a field is marked, so if focus cannot land the error is announced to no one — carry the text in the live region always; (3) a `contact` error marks phone and email invalid and focuses phone although either would do; (4) the `call-back-error` / `demo-error` ids are written twice each — use `useId()`.
+  evidence: Raised by the Blind Hunter lens. (1) and (2) are real edge cases, (3) is the action's own semantics, (4) is a rename hazard. All four are small; none blocks the current behaviour.
+
+- source_spec: `admin console audit (2026-11-30)` / code review triage
+  owner: next time a download is added or touched
+  summary: The "never claim a download that did not start" fix landed in `ReportExportCard` only. `employeeImport/saveBlob.ts` still revokes its object URL immediately after `click()` (fails on slow devices) and reports nothing; `EmployeesExport.tsx` and `AttendanceExport.tsx` call it without an outcome. Fold all three into one helper that returns whether the file reached the browser and delays the revoke.
+  evidence: Blind Hunter lens, verified against `saveBlob.ts`. The same false-success class the report card just lost.
+
+- source_spec: `admin console audit (2026-11-30)` / code review triage
+  owner: leave/holidays copy pass
+  summary: `LeaveRequestsTab.tsx` still renders `{balance.name} days allowance` with its own local `dayWord`, so "1 days" can still appear there; the profile card was the only one fixed.
+  evidence: Blind Hunter lens. One shared `pluralDays` helper next to `accrualCaption` removes the pair.
