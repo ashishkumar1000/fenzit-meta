@@ -1606,3 +1606,8 @@ Taken by the agent under the owner's "go with your best decision". Do not re-ask
   owner: RESOLVED (2026-11-30, `fenzit-web` bec8dfc)
   summary: The holiday calendar's seven-column grid got the same treatment as the leave grid: 44px minimum day cells, horizontal scroll inside the card below 640px, focusable region named with its month.
   evidence: Overlaps the "leave/holidays mobile pass" entry, whose month-grid half is now done for both calendars. What remains there is copy and icon polish only.
+
+- source_spec: `admin console audit (2026-11-30)`
+  owner: RESOLVED (2026-11-30, `fenzit-web` cfcfd37)
+  summary: The test pass the verification-gap lens asked for is written: report download honesty both ways, contact-form focus plus `aria-describedby`, the "New" marker on unread rows only, a one-day balance, a payslip's month label, one `main` landmark in the profile's not-found state, the payroll re-run and deletion confirms (including declining), and a failed employees load retrying. Ten new tests, three strengthened assertions; the suite is 1599.
+  evidence: Writing them caught one real gap: the payroll re-run's "this replaces the month's slips" line showed before the press instead of with the confirm, so the confirm appeared with no explanation. Fixed in the same commit.
