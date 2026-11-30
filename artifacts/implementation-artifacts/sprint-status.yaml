@@ -614,6 +614,11 @@ development_status:
   # 2026-11-30 overnight: the UI revamp and its fixes were QA'd against the local BE + DB (61 row cases,
   # 10 file cases, both invite modes, DB writes/undo), tests were added (fenzit-web + fenzit-be) and both
   # repos pushed. Owner's live-server confirmation is the only thing between here and 'done'.
+  # 2026-11-30 follow-up, fenzit-web 49c81e1: the owed page-level tests are written — 27 tests across
+  # the import page (loader/refusals/idempotency/unsaved/success), the review's live counts and clamp,
+  # the batch loader and poll (signed-out, hidden/offline pause/resume, schedule/stop) and the debounce
+  # hook. Writing them fixed three defects: a refusal hid its notice behind the dialog, the dialog-owned
+  # invite mode could turn one attempt into two batches/SMS, and a 401 at commit had no sign-in path.
   epic-employee-bulk-import: in-progress
   employee-import-1-backend-stricter-employment-rules: review  # fenzit-be ea16f9f — UAN ^\d{12}$, bank ^\d{9,18}$ (DTO + DB CHECK), age 14 in the API; plan 1
   employee-import-2-backend-import-batch-tables: review  # applied via Supabase MCP — employee_import_batches + rows, composite FKs, one-running index; plan 2

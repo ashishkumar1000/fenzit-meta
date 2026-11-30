@@ -108,11 +108,55 @@ two independent read-only reviews instead; their findings are folded above.
 - The 5 MB client refusal could not be exercised through the browser harness
   (it caps uploads at 5 MiB); the check is unit-level code and the server's
   `TOO_BIG` path is covered.
-- Page-level tests for the state inventory (subscription expired, import already
-  running, idempotency reuse, unsaved dialog, signed-out, offline pause). These
-  behaviours are unchanged and were manually exercised where reachable, but they
-  have no regression net yet.
 - Reason words and server-side history filters need their own contract changes.
+- The refusal notice renders between the review card and the sticky bar, so on
+  a long sheet it can sit below the fold after the dialog closes. Needs a
+  design decision or a manual 360/1280 px check with a 300-row sheet.
+- The poll's 30-second backoff, the three-failure error and its Try again are
+  not exercised by the new tests.
+
+## Follow-up: the page-level regression tests (2026-11-30)
+
+The owed state inventory now has a net: 27 tests in four files, plus the
+shared `src/testing/employeeImportPageKit.tsx` fixture.
+
+- `AdminEmployeeImportPage.test.tsx` — the loader's failure and dead-token
+  paths, a lapsed plan's commit refusal, another import already running, a
+  dead session at commit (to `/login`), the invite mode and idempotency key
+  surviving a retry, a fixed row starting a new attempt, the reused-key reset,
+  a successful commit landing on the batch page without tripping the leave
+  warning, both unsaved-work dialogs (Upload another file, and the navigation
+  blocker) and the tab-close warning.
+- `AdminEmployeeImportPage.review.test.tsx` — a filter and a row removal from
+  page 2 clamping back to page 1, the no-ready-rows reason, a failed re-check
+  keeping its old counts until Try again, and the stale counts while the
+  re-check is pending.
+- `AdminEmployeeBatchPage.test.tsx` — a stopped batch's copy, the loader's
+  not-found and failed pages, a dead session during polling (to `/login`,
+  session cleared), the poll rescheduling while running and stopping once
+  done, and polling paused while the browser is offline or the tab is hidden,
+  resuming when either returns.
+- `useEmployeeImport.test.tsx` — one debounced check, and a pending check
+  dropped when the screen goes away.
+
+Writing them found three defects, fixed here:
+
+1. A commit refusal other than `IMPORT_ALREADY_RUNNING` left the confirm
+   dialog open over the page's notice, so a lapsed plan or a reused key looked
+   like a silent no-op. The dialog now closes on any refusal.
+2. The dialog held the invite mode, so that fix would have flipped "Send
+   later" back to "Send now" on the retry: a different fingerprint and key,
+   hence a second batch and a second SMS for one attempt after a lost
+   response. The choice now lives on the page.
+3. A 401 at commit left the owner on a page that could no longer act; it now
+   clears the session and goes to sign in, like the batch poll. A pending
+   debounced check is also cleared on unmount, and the review count says
+   "1 row" instead of "1 rows".
+
+Full suite after the addition: **1587 pass, 0 fail** (+27). Typecheck, lint
+(the same 4 pre-existing warnings), styles and design-system are clean, and
+the import-page file ran 10× with no failure. Committed as fenzit-web
+`49c81e1` and pushed.
 
 ## Deployment order and status
 
