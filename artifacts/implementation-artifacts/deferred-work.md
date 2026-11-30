@@ -1579,3 +1579,16 @@ an owner; anything needing an owner decision is marked ASK.
   owner: leave/holidays copy pass
   summary: `LeaveRequestsTab.tsx` still renders `{balance.name} days allowance` with its own local `dayWord`, so "1 days" can still appear there; the profile card was the only one fixed.
   evidence: Blind Hunter lens. One shared `pluralDays` helper next to `accrualCaption` removes the pair.
+
+### Admin console audit — batch 2 (2026-11-30)
+
+Closed since the ledger was written (do not re-open):
+- Every failed console load now offers a working retry through `features/admin/components/LoadFailed.tsx` (employees, bulk import, the three holiday screens, customers, photo reports, all five profile tabs, the two member job cards, the approval queue, and every payroll tab). The ledger's "console error-state pass" entry is done.
+- `requireConsoleRole` redirects with `?denied=<address>` and the shell says "That page is for Fenzit staff only", so a hand-typed section is no longer a silent bounce. The "console shell" entry's refusal half is done.
+- The payroll runs tab no longer prints the BE's developer string for a failed run, and its polling watcher's exception is documented honestly with the unused eslint-disable removed.
+- The re-opened employment dialog shows its loading state instead of the previous fetch's statutory data.
+- The 10 emoji glyphs in the holiday screens are lucide icons now (the hand-drawn stat SVGs stay: documented owner decision).
+
+Accepted, with reason:
+- `AdminConfigPage.module.css` keeps its local token block: the file states it is a deliberate "Jira (Atlassian) look for this page only" decision, so it is a design choice, not drift. Changing it is an owner call.
+- `✓`, `✗` and `★` stay as text marks: monochrome glyphs in running text, not emoji, and they read consistently in every browser.
