@@ -123,7 +123,7 @@ Sally's conformance pass was run against the shipped screens; the fixes applied 
 | Surface | Change | Where |
 |---|---|---|
 | Notifications | One flat run of cards → date sections in IST days: Today / Yesterday / Earlier this week / Earlier. Empty sections are omitted; a future timestamp (server clock skew) clamps to Today; an unparseable one files under Earlier. Cards keep their own renderers. | `notificationDaySections.ts`, `NotificationsScreen.tsx` (FlatList → SectionList) |
-| Leave | Config stops being a peer tab. Requests are the screen; "Leave types" is one header action (pushed mode) or one quiet right-aligned link (embedded tab pane). Journey back is the same door, labelled "Requests" / "Back to requests". | `OwnerLeaveScreen.tsx` |
+| Leave | Config stops being a peer tab. Requests are the screen; "Leave types" is one header action on the pushed screen. Journey back is the same door, labelled "Requests". The embedded Attendance-tab pane carries NO types door (owner, 2026-12-01: Account → Leave already has it), so that pane is the request queue alone. | `OwnerLeaveScreen.tsx` |
 | Reports | History-first: the request form moved into a "New report" sheet behind a header action (and the empty state's CTA). A successful generate closes the sheet and lands the queued row on top of the history. The sheet cannot be dismissed mid-submit. | `ReportsScreen.tsx` |
 | Employees | Each alphabet section now carries the full `Card` outline (1px `borderSubtle` sides with radius caps) instead of a bare white block. | `TechniciansScreen.tsx` |
 
