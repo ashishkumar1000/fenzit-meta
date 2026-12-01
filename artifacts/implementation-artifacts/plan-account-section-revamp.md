@@ -201,3 +201,49 @@ in night mode).
 
 `DESIGN_SYSTEM.md` records the header grammar. Device-checked: Account, Jobs,
 and Home after both (the status bar returns to its default — no leak).
+
+## Owner fix — 2026-12-01 (the door is "Settings", and back works everywhere)
+
+**The leave door is now "Settings".** The pill on Account → Leave read "Leave
+types", which described the catalog but not what the pane does — it sets each
+type's rules and hours. The label is "Settings" (owner, 2026-12-01); opening it
+still swaps the same pill to "← Requests". Internally nothing moved: the pane
+value stays `'types'` and the `{ tab: 'types' }` deep-link param is unchanged,
+so a notification queued against the old name still lands correctly.
+
+**Back, both kinds, on the Leave screen.** Settings sits INSIDE the screen, so
+the header chevron and the Android back key both step back to Requests first;
+only Requests leaves the screen. A deep-link landing with no history lands on
+the tabs rather than stranding. The hardware listener is registered on focus,
+so a pushed form (Apply on behalf) owns back while it is open, and the embedded
+tab pane registers none — its host owns back.
+
+**The app-wide sweep.** Four more paths, from the audit of all 71 `goBack()`
+call sites and the device walk:
+
+| Surface | Was | Now |
+|---|---|---|
+| Attendance tab · Monthly / Leave | Hardware back left the tab for Home with the segment lost | Back (device key AND header chevron) unwinds to Today first; only Today leaves the tab. The chevron's 2026-11-29 Home door is unchanged from Today. |
+| Attendance setup wizard | Header Back stepped a step backward; the device key dropped out of the wizard entirely | The device key mirrors the header: steps backward on steps 2–4, and at step 1 stays unhandled so the navigator pops. |
+| Reports | Header `goBack()` — a notification landing with no history stranded | `goBackSafely`: pop, else `MainTabs`. |
+| Leave (viewer branch) | Header `goBack()` — same exposure | Same guard as the full screen. |
+
+The tab-root chevrons on Account/Jobs/Attendance are KEPT — they were an
+explicit owner request on 2026-11-29 (they land on Home from a tab root). What
+changed is that a chevron on a non-default segment now unwinds that segment
+before it leaves the tab, so it always behaves like back.
+
+**Pinned by tests** (+18): the leave back matrix (settings → requests, requests
+→ leave, no-history → tabs, hardware/chevron parity, embedded registers none);
+the Attendance segment unwind on both input kinds plus the unfocused guard; the
+wizard's device-back parity and step-1 pass-through; the Reports deep-link
+fallback.
+
+**Gates:** 374 suites / 4860 tests pass; typecheck clean except the known
+`TrialRenewalReminder.test.tsx:60`; lint 0 errors in every file touched.
+
+**Device (Pixel 6, 2026-12-01):** Attendance → Monthly → device back → Today
+(same with the chevron, then chevron from Today → Home); Attendance → Leave →
+back → Today; Account → Leave → Settings → device back → Requests → back →
+Account; Jobs and Account tab roots show their chevrons; the Leave pill reads
+"Settings" and swaps to "← Requests".
