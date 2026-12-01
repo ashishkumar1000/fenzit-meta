@@ -123,13 +123,17 @@ Sally's conformance pass was run against the shipped screens; the fixes applied 
 | Surface | Change | Where |
 |---|---|---|
 | Notifications | One flat run of cards → date sections in IST days: Today / Yesterday / Earlier this week / Earlier. Empty sections are omitted; a future timestamp (server clock skew) clamps to Today; an unparseable one files under Earlier. Cards keep their own renderers. | `notificationDaySections.ts`, `NotificationsScreen.tsx` (FlatList → SectionList) |
-| Leave | Config stops being a peer tab. Requests are the screen; "Leave types" is one header action on the pushed screen. Journey back is the same door, labelled "Requests". The embedded Attendance-tab pane carries NO types door (owner, 2026-12-01: Account → Leave already has it), so that pane is the request queue alone. | `OwnerLeaveScreen.tsx` |
+| Leave | Config stops being a peer tab. Requests are the screen; "Leave types" is one header door on the pushed screen — a soft 44dp pill (glyph + words), not a text link (owner, 2026-12-01: the 36dp ghost label read as a floating link on the title's line). Journey back is the same pill, labelled "Requests" with a left arrow. The embedded Attendance-tab pane carries NO types door (owner, 2026-12-01: Account → Leave already has it), so that pane is the request queue alone. | `OwnerLeaveScreen.tsx` |
 | Reports | History-first: the request form moved into a "New report" sheet behind a header action (and the empty state's CTA). A successful generate closes the sheet and lands the queued row on top of the history. The sheet cannot be dismissed mid-submit. | `ReportsScreen.tsx` |
 | Employees | Each alphabet section now carries the full `Card` outline (1px `borderSubtle` sides with radius caps) instead of a bare white block. | `TechniciansScreen.tsx` |
 
 Field labels: `TimeField` and `DatePickerField` also default to the notched label now, so the rule covers every field control, not only the text/select trio. Both keep `floatingLabel={false}` as the opt-out. `TimeField`'s Clear action moved inside the field when notched.
 
-Tests added: `notificationDaySections.test.ts` (buckets, boundaries, ordering, drift), `EditProfileScreen.test.tsx` (read-only number, dirty-gated Save, viewer, failure), `groupTechniciansByLetter` cases in `format.test.ts`, queue-first pane switch cases in `OwnerLeaveScreen.test.tsx`, and the history-first sheet cases in `ReportsScreen.test.tsx`.
+Stitch source for the 2026-12-01 header polish: project `470446784646785367` (`Two-Tab Screen UX Redesign`), screen `7185ee169b464c909bc6331a4349a528` ("Leave Management - Mobile Header Redesign") — grounded in the shipped screen and the real catalog (Earned Leave, Sick Leave, Bereavement, Comp-Off).
+
+Verified on the Pixel 6 (2026-12-01): Account → Leave shows the 44dp soft pill with the config glyph; opening it swaps the same pill to "Requests" with a left arrow, and the way back works; the Attendance tab's Leave pane still has no types door. The pill measures 43.8dp tall in the UI dump (115px at 2.625 density).
+
+Tests added: `notificationDaySections.test.ts` (buckets, boundaries, ordering, drift), `EditProfileScreen.test.tsx` (read-only number, dirty-gated Save, viewer, failure), `groupTechniciansByLetter` cases in `format.test.ts`, queue-first pane switch cases in `OwnerLeaveScreen.test.tsx` (including the 44dp soft-pill door), and the history-first sheet cases in `ReportsScreen.test.tsx`.
 
 ## Code Review — 2026-11-29 (thorough, 4 lenses)
 
