@@ -221,7 +221,7 @@ All steps ship as one release (decision 7). Backend deploys first, then the apps
 6. **Apps:** `fenzit-app` screens check `company_admin` and `employee` instead of `owner` and `technician`, and read `createdBy` instead of `ownerId`.
 7. **Website:** the login and admin pages from `web-login-and-owner-admin-spec.md` use the new names.
 8. **Tests, `/bmad-code-review` in each repo, and commit only after consent.**
-9. **Go-live gate (before any production release):** remove the fixed email password and the master OTP `1039` (decisions 9 and 30), and confirm no code path outside fenzit staff tooling sets `platform_admin`.
+9. **Go-live gate (before any production release):** remove the fixed email password and the master OTP `1039` (decisions 9 and 30), and confirm no code path outside fenzit staff tooling sets `platform_admin`. All three shortcuts plus the dev-client SMS skip (`X-Client-Channel: dev`, spec-dev-client-sms-skip) ride the one `OTP_DEV_ECHO` flag: unsetting it removes them together. After that flip a debug app build and the local web dev server send real SMS again; the durable answer is a dev backend, not a permanent bypass.
 
 ## Step 0 inventory (2026-10-20)
 

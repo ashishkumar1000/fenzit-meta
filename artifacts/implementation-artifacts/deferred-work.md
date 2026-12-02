@@ -1611,3 +1611,25 @@ Taken by the agent under the owner's "go with your best decision". Do not re-ask
   owner: RESOLVED (2026-11-30, `fenzit-web` cfcfd37)
   summary: The test pass the verification-gap lens asked for is written: report download honesty both ways, contact-form focus plus `aria-describedby`, the "New" marker on unread rows only, a one-day balance, a payslip's month label, one `main` landmark in the profile's not-found state, the payroll re-run and deletion confirms (including declining), and a failed employees load retrying. Ten new tests, three strengthened assertions; the suite is 1599.
   evidence: Writing them caught one real gap: the payroll re-run's "this replaces the month's slips" line showed before the press instead of with the confirm, so the confirm appeared with no explanation. Fixed in the same commit.
+
+### Dev-client SMS skip — review follow-ups (2026-12-02)
+
+- source_spec: `artifacts/implementation-artifacts/spec-dev-client-sms-skip.md`
+  owner: next time the OTP screens are touched (`fenzit-app/src/features/auth/screens/OtpScreen.tsx`, `fenzit-web/src/features/login/components/LoginForm.tsx`)
+  summary: Both screens still say a code was sent, and neither names the master code, so a developer using a debug build reaches the code step with no code to type. A dev-build line ("No SMS is sent from a development build; use the master code") would close it.
+  evidence: The skip makes the send a deliberate no-op (spec-dev-client-sms-skip), while the copy is unchanged. The master code (1039) is documented only in the spec and `.env.example`. New user-facing copy, so it stayed out of this change.
+
+- source_spec: `artifacts/implementation-artifacts/spec-dev-client-sms-skip.md`
+  owner: next time the resend toast in `fenzit-web/src/features/admin/components/MembersTable.tsx` is touched
+  summary: The resend toast is always pushed with the `success` tone, so "No SMS was sent again…" (and the older `failed` / `refused_cap` lines) arrives as a green success. The new `skipped_dev_client` status inherits it.
+  evidence: `pushToast(resendOutcomeLine(mine.smsStatus), "success")` at `MembersTable.tsx:52`; the tone is not derived from the outcome. Pre-existing for every non-sent status, so this change did not widen the harm beyond one more value.
+
+- source_spec: `artifacts/implementation-artifacts/spec-dev-client-sms-skip.md`
+  owner: whoever applies `20261130000002_employee_import_batches` on Fenzit-dev
+  summary: `20261202000001_skipped_dev_client_status.sql` skipped the `employee_import_rows` widening there because the table does not exist yet. When the later migration creates it with the old seven-value check, this file must be re-run on that project (its `if exists` guards make that safe) or the import path cannot store `skipped_dev_client`.
+  evidence: Verified live: Fenzit-dev has `skipped_dev_client` on `invite_sms_audit` only. Recorded in the migration header as well.
+
+- source_spec: `artifacts/implementation-artifacts/spec-dev-client-sms-skip.md`
+  owner: a "member SMS status on the web roster" story
+  summary: The web members table carries no per-row SMS status (`MemberRow` has none), so a dev-skipped invite looks exactly like a sent one once the dialog closes, and the row still offers "Send Invitation Again" — while the app hides Resend for the same status. Nothing breaks (a resend is skipped and says so), but the two clients disagree about one outcome.
+  evidence: `fenzit-web/src/features/admin/companyApi.ts` `MemberRow` has no `smsStatus`; `MembersTable.tsx` always renders the resend control for an invited row. Surfacing it needs a BE list field plus web copy — out of this change's scope.
