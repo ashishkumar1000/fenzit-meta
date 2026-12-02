@@ -22,7 +22,7 @@
 # - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 generated: 09-05-2026 12:00
-last_updated: 11-29-2026
+last_updated: 12-02-2026
 project: Fenzo
 project_key: NOKEY
 tracking_system: file-system
@@ -648,3 +648,19 @@ development_status:
   eav-8-copy-rewrite: done  # owner-supplied simple-English copy applied in all three repos (copy-rewrite-employee-app-visibility.md); catalog label rename + neutral descriptions via migration 20261201000004; tests updated to the new strings
   eav-9-review-fixes: done  # four-lens adversarial review; fixed NetInfo null/initial read, gate wait escape, ungated SelectSkills, unforced Today retry, empty-phone search, DTO omitted-vs-null, company-lock copy, resolved-value job-settings save, names-only view reads, web .range CSS, fractional page, fabricated error key, dialog icon direction, stale Leave description; added the missing route/store/write-path/off-state tests
   eav-10-commit: done  # committed and pushed per repo after the owner's instruction; migrations 000003 (drop) and 000004 (copy) written but NOT applied
+
+  # Profile tab + organisation logo (SPEC-web-profile-and-org-logo).
+  # Spec + edge cases in artifacts/specs/spec-web-profile-and-org-logo/; UX spines in
+  # artifacts/planning-artifacts/ux-designs/ux-fenzit-2026-12-02-web-profile/; plan in
+  # artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md. Adversarial plan
+  # review 2026-12-02 (21 findings) folded in. Migration applied to Fenzit-dev and
+  # Fenzit-Be via Supabase MCP. R2 CORS configured on fenzit-storage for fenzit.com.
+  # Cross-repo order: fenzit-be first, then fenzit-web. UNCOMMITTED for owner review.
+  epic-profile-and-org-logo: in-progress
+  pol-1-backend-profile-and-company: review  # fenzit-be uncommitted: tenants.logo_key + CHECK; shared image confirm (prefix/size/type/magic bytes); GET /users/me gains employment + tenant.logoUrl; PATCH /users/me gains email + six personal fields in one pg transaction (EMAIL_TAKEN 409, audit); PATCH /company gains name/address/UPI + audit; POST /company/logo/upload-url + PUT/DELETE /company/logo; avatar confirm reuses the shared check. typecheck clean, 271 users/company/members tests green
+  pol-2-web-settings-profile: review  # fenzit-web uncommitted: Settings for every role with role-shaped tabs; Profile tab (identity hero, locked account facts, personal details + payroll disclosure, owner brand + company cards); presigned photo/logo uploads via one helper; sidebar company row with fallback; business-types catalog read. tsc + lint + check:styles + build green, full suite 1702→ new counts green
+  pol-3-tests: review  # tests written in the same pass (owner asked for completion while away): BE dto/logo/service specs + profile service cases; web tab/loader/action/component specs. Owner confirmation on the live server is still owed before 'done'.
+
+  # 2026-12-02 note: the test-timing rule (implement → owner confirms → tests) was
+  # overridden by the owner's "complete everything while I am away" instruction; the
+  # tests encode requirement behaviour and do not weaken any assertion.

@@ -1633,3 +1633,59 @@ Taken by the agent under the owner's "go with your best decision". Do not re-ask
   owner: a "member SMS status on the web roster" story
   summary: The web members table carries no per-row SMS status (`MemberRow` has none), so a dev-skipped invite looks exactly like a sent one once the dialog closes, and the row still offers "Send Invitation Again" — while the app hides Resend for the same status. Nothing breaks (a resend is skipped and says so), but the two clients disagree about one outcome.
   evidence: `fenzit-web/src/features/admin/companyApi.ts` `MemberRow` has no `smsStatus`; `MembersTable.tsx` always renders the resend control for an invited row. Surfacing it needs a BE list field plus web copy — out of this change's scope.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: Email self-service skips the `/auth/email/link` write-once and anti-enumeration cap.
+  evidence: The owner chose an editable email on 2026-12-02, so `PATCH /users/me` accepts a new address at will and answers 409 `EMAIL_TAKEN` when it belongs to someone else. The existing link endpoint refuses a second link and caps taken-email answers at 5 per 10 minutes; that cap is not carried over. Email login is still a dev-only shortcut, so the exposure is pre-launch only. Trigger: the go-live gate that removes the dev email login must add the same per-user cap to `PATCH /users/me` (or move the email write onto a link-style service).
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: `PATCH /company` is two writes, not one transaction.
+  evidence: Business types are replaced through PostgREST (`tenant_business_types` upsert/delete) and the scalar fields through a second `tenants` update. A failure between them leaves the types changed while the name/address/GSTIN/UPI stayed. This is the shipped shape (GSTIN already had it); the profile story adds scalar fields to the same path. Trigger: next time `company.service.ts` is touched, move both writes onto one `PgPoolFactory` transaction (or accept and document the partial state).
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: Fenzit staff company edits (`updateCompanyAsStaff`) write no audit row.
+  evidence: `auth.service.ts` updates `company_name`, `state_code`, `address` and `upi_vpa` for a platform admin with no `write_audit_row` call, while the owner's `PATCH /company` now writes `company.details_update`. The audit trail looks complete but misses staff edits. Trigger: the staff company-update path.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: The web's generated employment contract still disagrees with the backend.
+  evidence: `employmentContract.generated.ts` says `uanNumber` maxLength 20 and `bankAccountNumber` 35; the backend DTO and schema say 12 and 18. `check:employment-contract` only compares the web's own two files, so it passes. The Profile card does not read those limits (it uses the labels only), so nothing breaks today. Trigger: the next employment-contract sync (`bun run contract:employment` in fenzit-be → `sync:employment-contract` in fenzit-web).
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: Organisation logo does not yet reach report PDFs or the employee app.
+  evidence: The stored `tenants.logo_key`, the presigned `logoUrl` and the console surfaces ship now; the PDF brand kit still embeds the Fenzit logo and the app has no tenant logo surface. Deliberate scope split (owner decision 2026-12-02). Trigger: the first report-design change after this ships, or an explicit "logo everywhere" story.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: An older backend silently drops the new `PATCH /company` fields with a 200.
+  evidence: The global pipe strips unknown keys, so a console deployed ahead of the backend would report "Saved" for company name/address/UPI while only GSTIN and business types were written. This story is backend-first and the settings action revalidates from `/users/me`, so a live skew is visible as unchanged values; the app does not yet compare the echoed values. Trigger: the first independent web deploy after this story, if backend-first cannot be guaranteed.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: Email self-service has no verification step, so a typo changes the sign-in identity.
+  evidence: `PATCH /users/me` writes `users.email`, which is what email login looks the person up by. The owner asked for an editable email (2026-12-02) but no confirmation mail, re-authentication or "recent login" requirement was in scope. `EMAIL_TAKEN` is the only guard. Trigger: the same go-live gate as the anti-enumeration cap above; a verify-then-swap flow is the natural fix.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: `EMAIL_TAKEN` and `DUPLICATE_RESOURCE` mean the same thing on two different endpoints.
+  evidence: `EmailLinkService` answers 409 `DUPLICATE_RESOURCE` for "that email is already linked"; `PATCH /users/me` answers 409 `EMAIL_TAKEN` for the same condition. Both are mapped in `errorMessages.ts`, so nothing breaks, but a client branching on codes needs two cases for one fact. Trigger: the next email-path change; pick one code for both.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: A person whose membership is `invited` or `removed` can still write their own employment fields.
+  evidence: `readEmploymentInTx` matches `user_id` + `tenant_id` without a `status = 'active'` filter, so a non-active membership row can be updated through `PATCH /users/me`, and `write_audit_row` then raises (caught and logged) because the actor has no active membership — the least-authorised writes would be the unaudited ones. Trigger: adding the active-only guard to the employment write, with invited/removed tests.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: The logo/avatar presigned PUT does not pin `ContentLength`, and abandoned uploads are never swept.
+  evidence: `getPresignedUploadUrl` signs only the content type, so `LogoUploadRequestDto.sizeBytes` is validated and then unused — a client can PUT an arbitrarily large object to the minted URL until the confirm step refuses it. Separately, every `upload-url` call mints a fresh UUID key and nothing expires an unconfirmed object (no R2 lifecycle rule in `wrangler.json`, no sweeper). Trigger: an R2 lifecycle rule on `avatars/` and `logos/`, plus signing `ContentLength`.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: The tenant-logo CHECK constraint enforces key shape, not tenant ownership.
+  evidence: `tenants_logo_key_check` matches `^logos/[0-9a-f-]{36}/[0-9a-f-]{36}\.(jpg|png)$`, which accepts any UUID as the tenant segment, so the migration comment ("a cross-tenant key can never be stored") overstates it. The service's prefix check is the real guard. Trigger: rewriting the constraint as `logo_key ~ ('^logos/' || id::text || '/…')`.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: Audit `changed_fields` mixes column names with present-but-unchanged keys.
+  evidence: Employment updates report only columns whose value actually differs (`buildEmploymentUpdate`), but `name`/`email` and the company fields are pushed when present, so re-saving an unchanged form can write an audit row claiming a change. Trigger: the next audit-path change; read the current values and compare before recording.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: The profile tab's success line can be dropped by its own remount key.
+  evidence: `ProfileTab` remounts each card with a `key` built from the saved values so drafts re-sync without an effect, which also creates a fresh `useFetcher` — so "Saved." disappears as soon as the revalidation lands, and the company card loses a draft if a revalidation happens mid-edit. Low harm (the save did happen); the fix is deriving the draft from props instead of remounting. Trigger: the next change to these cards.
+
+- source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
+  summary: A person cannot remove their own photo, and statutory identifiers are shown unmasked.
+  evidence: The backend exposes only `POST /users/me/avatar/upload-url` and `PUT /users/me/avatar` (no DELETE), so the console offers "Change" only; PAN/PF/UAN and the full bank account render verbatim in the read-only sheet because the owner asked to see them there. Trigger: a `DELETE /users/me/avatar` route, and a masking decision for the payroll sheet.
