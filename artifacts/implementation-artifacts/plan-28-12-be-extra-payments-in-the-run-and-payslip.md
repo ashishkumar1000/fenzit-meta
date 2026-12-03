@@ -336,3 +336,30 @@ Fresh-context adversarial review, 2026-12-04: no blockers, 2 majors, 10 minors. 
 | 11 | Unabsorbed TDS in March has no later month. | **Fix now:** E8 warns when `month >= FY_END`. |
 | 12 | Test-intent gaps. | **Fix now:** added. |
 | 13 | E12 wording on placeholders. | **Fix now:** E12 states columns and placeholders exactly. |
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 10 patch (all applied), 3 defer (28-18, 28-15), 5 rejected.
+
+- [x] [Review][Patch] The PDF note rendered on EVERY payslip: `{}` is truthy, so "Recovered ₹0.00 this month from extra payments." printed for employees with no extras (and legacy rows). The guard now requires a non-zero figure, and two template cases pin presence/absence. [src/reports/registry/payslip.template.ts:366]
+- [x] [Review][Patch] A head-only carry printed "Recovered ₹0.00 … from extra payments"; the sentence now omits the recovery clause and states only the carry. [src/reports/registry/payslip-extras-note.ts:12]
+- [x] [Review][Patch] The run summary's `recovery.outstandingAfter` still added the full re-raised carry on a re-run, double-counting what a later month had already absorbed; the surviving partially-absorbed own-month row is now subtracted. [src/payroll/payroll-run-engine.service.ts:1400]
+- [x] [Review][Patch] `recoveredAmounts` read every member id in one request on an uncapped month list; it chunks by 100 (the employeeNames rule) and answers the house 500 envelope on a read failure. [src/payroll/offcycle-run.ts:122]
+- [x] [Review][Patch] A post-28-12 payslip whose only recovery absorbed ₹0 answered `null` ("legacy"), contradicting the field's own contract; a payslip carrying an extras note now answers 0. [src/payroll/offcycle-run.ts:160]
+- [x] [Review][Patch] `netFloor` recomputed the net from gross instead of the `remaining` it already tracks; it now returns `remaining`, one source of truth. [src/payroll/net-floor.ts:100]
+- [x] [Review][Patch] Dead `recoveryRowById` map left behind by the reconciliation rewrite; removed. [src/payroll/payroll-run-engine.service.ts:1012]
+- [x] [Review][Patch] Stale comments still described the 50% cap (engine, run-math TDS, DTO sources); reworded, and `grep "50%" src/payroll` is clean. [src/payroll/run-math.ts:91]
+- [x] [Review][Patch] The migration was not re-runnable (`add column` without `if not exists`); guarded. [supabase/migrations/20261204000005_payslip_extras_note.sql:2]
+- [x] [Review][Patch] Tests added: the PDF note absent for `{}` and present with both figures, `extrasNoteSentence` cases, the all-unabsorbed ₹0 recovery, the list wiring for `recoveredAmount`, and ledger-before-extras ordering. [src/reports/registry/payslip.template.spec.ts:300]
+- [x] [Review][Defer] The engine's run path (final-run carry, fingerprint abort, audits, TDS window, merge arithmetic) has no unit test; only the real-DB journey can prove it. **Owner: 28-18** (its rewrite is already ledgered). [test/payroll-journey.e2e-spec.ts:3741]
+- [x] [Review][Defer] A carried extra is collected as a generic ledger row, so a later payslip labels it "Recovery (month)" rather than the admin's label/id. Showing the original line is a report-surface decision. **Owner: 28-15/28-17.** [src/payroll/payroll-run-engine.service.ts:420]
+- [x] [Review][Defer] The payslip view always returns an `extrasNote` object with two nulls for `{}`; telling "nothing" from "pre-28-12 row" is a shape change for the web/app. **Owner: 28-15.** [src/payroll/dto/payroll-payslip.dto.ts:117]
+
+**Rejected**
+
+- `false` — "Also carry PF/TDS remainders": plan D3 keeps PF dropped and TDS self-correcting through the FY re-spread; carrying them would double-charge.
+- `false` — "Remove the 28-8 staging ceiling too": A1, not A2 — the staging limit is this chapter's own rule and the run now also carries.
+- `false` — "Treat a missing payslip as legacy": a missing row cannot be distinguished from a legacy one inside the current read; both answer null as documented.
+- `false` — "A label identical to a salary component must be refused": labels are the admin's words; duplicate display rows are allowed (ids distinguish recovery sources).
+- `false` — "The fingerprint should ignore additions": plan D8 deliberately fails on any change, including an added line.
