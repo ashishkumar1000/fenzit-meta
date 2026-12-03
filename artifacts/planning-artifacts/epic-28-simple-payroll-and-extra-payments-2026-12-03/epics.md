@@ -39,8 +39,8 @@ before the WEB/APP story that uses it.
 | 28-5 | Salary screens without the calendar | WEB | remove Calendar tab, divisor card on Salary Structure, "Run salary for {month}" reminder + loose ends + overdue, owner-only lock message, legacy audit labels, "owner can't be removed" copy on Members | Part A §28-5 | 28-2..28-4 deployed | M–L |
 | 28-6 | Remove the old calendar from the backend | BE | drop `payroll_calendar`, `payroll_state_rules`, their endpoints/services/DTOs | Part A §28-6 | 28-5 live | S |
 | 28-7 | Extra payments: table change and add API | BE | XP-1 BE slice: migration (unique key, `repeat_group_id` lands in 28-10), add/list gates (salary month only), `membershipId` on members read and list filter (also closes the ledger 26-9 entry, BE half) | XP-1, XP-7 (filter) | 28-3 | M |
-| 28-8 | Extra payments: recovery rules | BE | XP-3 BE slice: liability acknowledgment, PF tick box rule, "more than pay" block, over-salary warning data | XP-3 | 28-7 | S–M |
-| 28-9 | Extra payments: edit and cancel | BE | XP-4 BE slice: edit re-validates every rule, cancel, audit | XP-4 | 28-8 | S |
+| 28-8 | Extra payments: recovery rules | BE | XP-3 BE slice: liability acknowledgment, PF tick box rule, "more than pay" block, over-salary warning is web-side (no BE data endpoint; decided 2026-12-03) | XP-3 | 28-7 | S–M |
+| 28-9 | Extra payments: edit and cancel | BE | XP-4 BE slice: edit re-validates every rule, cancel, audit, run-in-progress refusal, re-target only to the salary month | XP-4 | 28-8 | S |
 | 28-10 | Extra payments: repeat every month | BE | XP-9 BE slice: `repeat_group_id`, batch create (all or nothing), cancel remaining months | XP-9 | 28-9 | S–M |
 | 28-11 | Extra payments: month status and lock gate | BE | XP-5 BE slice: `stagedExtras` in month status, lock refused while the month has a Staged line (`PAYROLL_EXTRAS_NOT_IN_RUN`, extends 28-4) | XP-5 | 28-4, 28-7 | S |
 | 28-12 | Extra payments in the salary run and payslip | BE | XP-6 BE slice: remove the 50% cap, net floor (PF, TDS, then the rest), carry-forward ledger, TDS all year, orphan skip, payslip snapshot and PDF rows | XP-6 | 28-3, 28-8 | L |
