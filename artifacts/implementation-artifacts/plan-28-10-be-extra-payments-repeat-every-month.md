@@ -380,3 +380,28 @@ Fresh-context adversarial review, 2026-12-03: no blockers, 5 majors, 12 minors. 
 | 17 | Spec deviations already flagged (409 vs 422, `repeatSummary`, 28-14 labels). | **Accept** (D3, D9, Done when). |
 
 The reviewer could not find a "26-12" line in `sprint-status.yaml` by grep; the key there is `26-12-backend-and-web-recurring-off-cycle-amounts` (line ~569), so the Ledger scan row is right.
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 7 patch (all applied), 4 defer/reject-with-reason, 5 rejected.
+
+- [x] [Review][Patch] The service trusted `dto.repeatMonths as number`; a caller bypassing the DTO could insert an unbounded batch or crash on `rows[0]`. It now validates 2..12 itself with the shared copy and constants. [src/payroll/offcycle-repeat.service.ts:58]
+- [x] [Review][Patch] `employeeLeftOn`'s description claimed the month cannot be locked until the line is cancelled — true only from 28-11, not in this release; reworded to what the code does now. [src/payroll/dto/payroll-offcycle.dto.ts:228]
+- [x] [Review][Patch] A group cancelled between the list rows read and the summary read made the whole list answer 500; a missing summary now reads as null (a stale null beats failing the page). [src/payroll/offcycle-rows.ts:68]
+- [x] [Review][Patch] Group cancel answered "no such repeat" (404) when a run consumed the last staged lines between the read and the tx; it now re-checks and answers the correct "nothing is left to cancel". [src/payroll/offcycle-repeat-cancel.service.ts:104]
+- [x] [Review][Patch] The controller docs still described a single add only; they now cover repeats, the month-named duplicate/recovery copy, the group route's 500/audit rollback and its retry-404. [src/payroll/payroll-offcycle.controller.ts:44]
+- [x] [Review][Patch] The cancel pre-read selected six columns to use two; narrowed to `month, status`. [src/payroll/offcycle-repeat-cancel.service.ts:50]
+- [x] [Review][Patch] Tests added: a list line with a group and its summary, the list's leaver flag, an edit that keeps/refreshes the group summary, a group cancel refused for stranding recoveries, `repeatSummaries` (map + empty short-circuit), `assertNoRunInProgressIn` (message + pass), the DTO 2..12 bounds, and the controller's single-vs-repeat dispatch and group route. [src/payroll/offcycle-repeat.service.spec.ts:380]
+- [x] [Review][Defer] A group whose lines were PATCHed across employees writes one audit row per employee, not one; the helper contract is 28-9's. **Owner: 28-14** (it renders the history). [src/payroll/offcycle-repeat-cancel.service.ts:158]
+- [x] [Review][Defer] Two positive lines for one employee and month (reachable only after a PATCH renames one) are checked one at a time; the helper takes one `excludeLineId`. Plan D10 accepted this edge. **Owner: 28-14/28-18.** [src/payroll/offcycle-repeat-cancel.service.ts:129]
+- [x] [Review][Defer] A 12-month batch issues its checks one month at a time (~30 round trips); measured 1.1–2.4 s live. Accept for now; revisit if 28-14 shows the dialog waiting. **Owner: 28-14.** [src/payroll/offcycle-repeat.service.ts:73]
+- [x] [Review][Defer] The unique-index race fallback says "in one of these months" rather than naming one; plan D6 chose this because a 23505 is not month-portable. **Accepted with reason.** [src/payroll/offcycle-repeat.service.ts:143]
+
+**Rejected**
+
+- `false` — "The single-line path must also be wrapped in `{ lines }`": the intent and the deployed console require the unchanged bare shape.
+- `false` — "Group cancel must succeed even when a staged month is locked": parity with 28-9's single cancel; a locked month is final.
+- `false` — "A pre-migration code deploy should degrade instead of failing": migration-before-deploy is the documented release order; the whole add surface uses the shared column list.
+- `false` — "Names-read failure should fail the list": it already degrades to null names; the summary path no longer turns it into a 500.
+- `false` — "`repeatGroups` should read summaries in the same statement as the rows": the read-after-write null is accepted; the lock/index are the correctness boundary.
