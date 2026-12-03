@@ -689,14 +689,14 @@ development_status:
   # Feature specs XP-1..XP-9 (old story numbers 28-1..28-9; XP-2 withdrawn) in specs/.
   # Release: BE 28-2..28-4, WEB 28-5, BE 28-6, BE 28-7..28-12, WEB 28-13+28-15 (one
   # release), 28-14, 28-16, APP 28-17, TEST 28-18. Story files/plans written per story.
-  epic-28: backlog
+  epic-28: in-progress
   28-1-docs-update-the-payroll-contract: done  # plan: implementation-artifacts/plan-28-1-docs-update-the-payroll-contract.md (reviewed 2026-12-03); built 2026-12-03, code review clean after 7 patch findings
   28-2-be-one-owner-per-company: done  # plan: implementation-artifacts/plan-28-2-be-one-owner-per-company.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE 2a2fcb1), live backfill 45 owners, real-DB suite green
   28-3-be-run-the-salary-month-first-to-last-day: done  # plan: implementation-artifacts/plan-28-3-be-run-the-salary-month.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE f287472, with 28-4), payroll_settings live, unit suites green
   # also owns (from 28-1): every payroll-journey.e2e-spec.ts assertion derived from the old fixture-G November row (~:3996-4007, :4722-4732, :4884-4900; old PF 2538.46) → new row (gross 30800.00, PF 2640.00, net 27960.00) + the Oct-27 October row (net 20969.22), and the cut-off legs
   28-4-be-only-the-owner-locks-the-salary-month: done  # plan: implementation-artifacts/plan-28-4-be-only-the-owner-locks-the-salary-month.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE f287472), issued_on live, lock-gate/lock-service suites green
   28-5-web-salary-screens-without-the-calendar: done  # plan: implementation-artifacts/plan-28-5-web-salary-screens-without-the-calendar.md (reviewed 2026-12-03); built+tests 2026-12-03 (web commit), 1799 tests green; 4-lens code review applied 12 patches, 5 deferred
-  28-6-be-remove-the-old-calendar: backlog  # plan drafted and reviewed 2026-12-03 (plan-28-6-be-remove-the-old-calendar.md); 28-5 confirmed deployed by owner 2026-12-03, awaiting go for the live drop; scope shrank in 28-3 (D12): only drop payroll_calendar + payroll_state_rules tables and the 4 legacy routes
+  28-6-be-remove-the-old-calendar: done  # plan: implementation-artifacts/plan-28-6-be-remove-the-old-calendar.md (reviewed 2026-12-03); built+reviewed 2026-12-04 (BE d72824e, pushed), both tables dropped live via MCP (6 calendar rows, 0 state-rules), 4 legacy routes gone → 404; 781 unit tests green; 4-lens review 12 patches, 1 defer (28-18), 5 rejected
   28-7-be-extra-payments-table-change-and-add: backlog  # plan drafted 2026-12-03 (plan-28-7-be-extra-payments-table-change-and-add.md), plan reviewed 2026-12-03 (patches folded in), owner decisions closed 2026-12-03 (D3 = 409, Fenzit-Be only), awaiting go-ahead; membershipId on GET /members already shipped
   28-8-be-extra-payments-recovery-rules: backlog  # plan drafted 2026-12-03 (plan-28-8-be-extra-payments-recovery-rules.md), plan reviewed 2026-12-03 (patches folded in), D8 decided 2026-12-03 (web-side warning), build after 28-7
   28-9-be-extra-payments-edit-and-cancel: backlog  # plan drafted 2026-12-03 (plan-28-9-be-extra-payments-edit-and-cancel.md), plan reviewed 2026-12-03 (patches folded in), build after 28-7 and 28-8

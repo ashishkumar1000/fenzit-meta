@@ -395,3 +395,29 @@ Fresh-context adversarial review, 2026-12-03 (patches folded in), then a build-r
 | 19 | **Correction:** the old text said the e2e suite calls the routes "in ~25 places". Actual: 24 lines (1983 to 2357 has 20, plus 3075, 3941, 4070, 4100). The two SQL lines (1905, 1926) are on top. | **Fix now:** D4 corrected. |
 | 20 | Dependence on the unbuilt plans 28-7 to 28-9: none in code, only the migration number order (`20261204000002` after our `…000001`), and the shared files `payroll-config.controller.ts` and `error-code.enum.ts`, which those plans do not edit today. | **Fix now:** Step 0 re-checks at build time (migration list, `wc -l`, symbol Finds); the edits anchor on symbols, not line numbers. |
 | 21 | Plan 28-7 quotes `error-code.enum.ts:174`; E1 deletes lines 180 to 182, below it, so that line does not move. | **Accept with reason:** no shift for 28-7's anchor. |
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 12 patch (all applied), 1 defer (owned by 28-18), 5 rejected.
+
+- [x] [Review][Patch] The drop migration had no post-drop guard, so a half-applied or wrongly-targeted run could "succeed" while a table survived; added the `information_schema` guard the repo's other drop migration uses. [supabase/migrations/20261204000001_drop_payroll_calendar.sql:30]
+- [x] [Review][Patch] The "no cascade" comment overstated Postgres: it does not inspect plpgsql bodies. The comment now states what is and is not protected, and the `pg_proc` check that was actually run. [supabase/migrations/20261204000001_drop_payroll_calendar.sql:15]
+- [x] [Review][Patch] The migration carried no deploy-order or rollback note, unlike `20261201000003`; added both. [supabase/migrations/20261204000001_drop_payroll_calendar.sql:5]
+- [x] [Review][Patch] "The divisor now lives in `payroll_settings`" was too broad: the 28-3 backfill copied only the row governing the then-current month. The comment now says exactly what is discarded (older revision rows; their cut-off and pay dates). [supabase/migrations/20261204000001_drop_payroll_calendar.sql:9]
+- [x] [Review][Patch] "Since 28-3 nothing reads them" was false inside the repo — the real-DB journey still queries both tables and calls the routes. Reworded to `src` and named the 28-18 rewrite. [supabase/migrations/20261204000001_drop_payroll_calendar.sql:21]
+- [x] [Review][Patch] The route test enumerated only `PayrollConfigController`, while five controllers share `@Controller('payroll')`; it now scans all five for `calendar`/`state-rules`. [src/payroll/payroll-config.controller.spec.ts:70]
+- [x] [Review][Patch] The surviving routes' authorization was unpinned; added `@Can('payroll.config')` and `@HttpCode(200)` assertions for all six handlers. [src/payroll/payroll-config.controller.spec.ts:113]
+- [x] [Review][Patch] The delegation test asserted only the two lock calls and passed `{} as never`; it now asserts every service call with the user and month. [src/payroll/payroll-config.controller.spec.ts:131]
+- [x] [Review][Patch] The new spec's comment claimed the metadata keys were "imported values" and cited a file with no reflection; corrected to the real precedent (`me-attendance.controller.spec.ts`). [src/payroll/payroll-config.controller.spec.ts:16]
+- [x] [Review][Patch] The audit test claimed "no action is excluded by name" without asserting it and fed only historic rows; it now mixes a current action between the two historic rows and asserts all three return unchanged. [src/payroll/payroll-audit.service.spec.ts:123]
+- [x] [Review][Patch] The new spec was not format-clean; `bun fmt` applied. [src/payroll/payroll-config.controller.spec.ts:1]
+- [x] [Review][Defer] No automated HTTP-level check that the four paths answer 404, nor a tables-absent assertion; the only request-level/row-level suite is `test/payroll-journey.e2e-spec.ts`, which 28-18 rewrites (plan D4, ledger line 1797). Verified live instead (Verification 5). [test/payroll-journey.e2e-spec.ts:1]
+
+**Rejected**
+
+- `false` — "Update the controller's class comment to say the routes were deleted": the comment describes the surfaces that exist; it is accurate, and the audit-service comment now records the history.
+- `false` — "'kept for older consoles' is stale": still true — an older console build still open in a tab reads these null fields; 28-6 changes no wire shape.
+- `false` — "The 410 → 404 downgrade is undocumented": plan D3 accepts it; the routes no longer exist, so there is nothing in code to document, and Swagger drops them.
+- `false` — "A future-dated calendar divisor is lost silently": live check 2026-12-04 shows the only divergent row (tenant 4978055c, 2026-11-25, fixed-26) is a pre-28-3 leftover; `payroll_settings` has been the single truth since 28-3 and no writer can create calendar rows any more.
+- `false` — "The build claims the contract tests pass": the hand-back names the unit suites only; the real-DB journey is named as red and owned by 28-18.
