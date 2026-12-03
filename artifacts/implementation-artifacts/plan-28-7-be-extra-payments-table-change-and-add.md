@@ -715,3 +715,35 @@ Fresh-context adversarial review, 2026-12-03: no blockers, 12 findings, patches 
 | 20 | **Found:** `assertMonthUnlocked` is shared by add, update and cancel, so its reworded message also appears on PATCH/DELETE. | **Accept with reason.** Same code and status, copy only, and plainer; 28-9 rewords the rest. Recorded in D5. |
 | 21 | **Found:** Nest's default `ParseUUIDPipe` check ("all") is stricter than the house `IsUUID('loose')`; a hand-made non-RFC membership id would get 400. | **Accept with reason.** Membership ids are minted by the database (v4); the live smoke proves a real id passes; stop-and-report if not. |
 | 22 | **Found:** memo task T6 had the build agent write the ledger and sprint-status note; both are outside the BE repo. | **Fix now.** Moved to the orchestrator (Done when, Release note). |
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 11 patch (all applied), 2 defer (28-9, 28-18), 10 rejected.
+
+- [x] [Review][Patch] The create summary and class doc still said "in an unlocked month" while the route now takes only the salary month; updated, with the three month gates named. [src/payroll/payroll-offcycle.controller.ts:32]
+- [x] [Review][Patch] `employeeName` is `string | null` but its `@ApiProperty` lacked `nullable: true`, so generated clients typed it as always present. [src/payroll/dto/payroll-offcycle.dto.ts:120]
+- [x] [Review][Patch] `acknowledged` claimed to record consent while the column is written from the amount's sign; the description now says exactly what it means. [src/payroll/dto/payroll-offcycle.dto.ts:139]
+- [x] [Review][Patch] An amount past `numeric(18,2)` (e.g. 1e17) reached Postgres and became a 500; `assertAmount` now refuses it 422 and a test pins it. [src/payroll/offcycle-validation.ts:29]
+- [x] [Review][Patch] The list carried a third copy of the month regex; it now uses `assertMonthShape`, so reads and writes cannot drift. [src/payroll/payroll-offcycle.service.ts:170]
+- [x] [Review][Patch] On the now-uncapped month read, `employeeNames` sent every duplicate id in one request; it de-duplicates and reads in chunks of 100. [src/payroll/offcycle-rows.ts:106]
+- [x] [Review][Patch] The create audit logged the untrimmed label while the row stores the trimmed one; the audit now matches the row. [src/payroll/payroll-offcycle.service.ts:150]
+- [x] [Review][Patch] The rewritten duplicate message was asserted nowhere; the 23505 test now pins the exact name, trimmed label and month. [src/payroll/payroll-offcycle.service.spec.ts:383]
+- [x] [Review][Patch] The run-gate tests could not see the status predicate (the mock returned rows for any run query); they now assert the SQL text and params. [src/payroll/payroll-offcycle.service.spec.ts:650]
+- [x] [Review][Patch] Replacing the old create month tests removed the only coverage of the PATCH month bounds; added an update-path future-month case that runs until 28-9 replaces the rule. [src/payroll/payroll-offcycle.service.spec.ts:527]
+- [x] [Review][Patch] `PAYROLL_NOT_SALARY_MONTH`'s doc still described only the run refusals; it now names the 28-7 add refusal. [src/common/enums/error-code.enum.ts:172]
+- [x] [Review][Defer] The case-insensitive twin lives in a unique index no unit test can evaluate; the live smoke proved it and the real-DB journey rewrite owns the permanent check. **Owner: 28-18** (ledger line 1797). [supabase/migrations/20261204000002_extra_payments_unique_key.sql:13]
+- [x] [Review][Defer] PATCH still accepts an older unlocked month (and a later month than the salary month) and keeps its own duplicate copy; plan D5 deliberately leaves PATCH/DELETE to 28-9. **Owner: 28-9.** [src/payroll/payroll-offcycle.service.ts:239]
+
+**Rejected**
+
+- `false` — "update/remove need the run-in-progress check now": plan D5 keeps PATCH/DELETE behaviour until 28-9; the enum comment records it.
+- `false` — "`tenantToday` duplicates `PayrollClock`": moved unchanged from the old `validateTarget`, used only by `assertEditableMonth`, which 28-9 deletes.
+- `false` — "empty `membershipId=` answers 400": no caller sends an empty filter; the console omits the parameter when cleared.
+- `false` — "a failed names read should fail the list": pre-existing best-effort display behaviour; names never gate a decision.
+- `false` — "the migration needs a duplicate pre-flight / `if exists` / inner-spacing normalisation": the constraint name and 0 rows / 0 duplicate groups were verified live before applying, Fenzit-dev is skipped, and the rule is letter case only.
+- `false` — "the zero and acknowledgment copy still say off-cycle": 28-8 D7 rewrites both sentences by design.
+- `false` — "PATCH's duplicate copy and 409 text are stale": 28-9 owns them with the rest of the PATCH copy.
+- `false` — "`acknowledged` should record who consented": the column has meant the line's sign since 23-9; the DTO now says so.
+- `false` — "an active company admin gets 'not an active employee'": plan D6 fixes that exact sentence for role or status.
+- `false` — "the add route should take the advisory key at run enqueue": accepted race in D4; the engine's captured-id flip keeps the line staged.
