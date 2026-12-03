@@ -1,0 +1,485 @@
+[
+  {
+    "lens": "adversarial",
+    "location": "§5 Direction; FR-3; FR-18",
+    "trigger_condition": "Pay vs recover is carried by a Direction field, the amount sign, and a Recovery category, with no authority rule",
+    "guard_snippet": "Keep one source: signed amount only; delete Direction from the model and dialog; drop Recovery from the category list",
+    "potential_consequence": "A line can appear as an earning and reduce PF in the same run"
+  },
+  {
+    "lens": "adversarial",
+    "location": "§5 two shapes; FR-1; FR-7; FR-14",
+    "trigger_condition": "An optional work date doubles every downstream rule (null uniqueness, blank date in lists, arrear labels)",
+    "guard_snippet": "Make the date required and default a lump line to the month's last day, or state the null branch as a deliberate exception with its cost",
+    "potential_consequence": "A disagreement between index, service and form creates two month-level lines and a double payment"
+  },
+  {
+    "lens": "adversarial",
+    "location": "§6.7 FR-25 to FR-29",
+    "trigger_condition": "The profile card re-implements the tab's picker, list, totals and states, plus a deep link and new query filter",
+    "guard_snippet": "Cut §6.7 from v1, or make the card a thin read-only reuse of the tab's row renderer, totals and lock rule",
+    "potential_consequence": "Two month pickers, two total computations, two lock interpretations, every change built twice"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-2; §5 Reason",
+    "trigger_condition": "No requirement reads the reason category; it adds a taxonomy decision per line",
+    "guard_snippet": "Drop categories in v1 and keep the free label, or keep only categories that change behaviour",
+    "potential_consequence": "Owners make a meaningless choice, testers disagree on Arrear vs Other, the category counter-metric cannot be produced"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-5; FR-11; FR-12; NFR-2",
+    "trigger_condition": "Wage lines change PF and every line changes TDS, but the owner sees the effect only on a locked payslip",
+    "guard_snippet": "Add a pre-run preview of net/PF/TDS delta, or confirm the resulting payslip total at save",
+    "potential_consequence": "PF or TDS errors are discovered after the lock; the remedy books a second wrong month"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-5; addendum PF base",
+    "trigger_condition": "Treatment is offered on recoveries, but the PF rule covers only positive wage lines",
+    "guard_snippet": "State that recoveries never touch the PF base and hide the treatment choice on a recovery",
+    "potential_consequence": "Tenants with PF obligations get contributions from an undefined base"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-8; FR-14",
+    "trigger_condition": "FR-8 promises several dated lines, FR-14 refuses same date and label",
+    "guard_snippet": "Drop the label from the uniqueness key, or state the block plainly and remove the 'each occurrence' promise",
+    "potential_consequence": "Owners invent labels to work around the rule; a legitimate second payment gets the wrong remedy"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-9; FR-14; NFR-3",
+    "trigger_condition": "Add-another carries employee, month, date and label forward, colliding with both idempotency and uniqueness",
+    "guard_snippet": "Define the post-save reset (clear label and amount) and separate same-submission from same-business-key",
+    "potential_consequence": "Owners cannot tell a saved line from a rejected duplicate in the flow G1 is built around"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-11; FR-13; NFR-2",
+    "trigger_condition": "FR-11 says the run applies staged lines, yet FR-13 exists for a line whose month locked first",
+    "guard_snippet": "Define lock vs run, and warn on Salary Runs when a staged line survives its lock with a one-click re-target",
+    "potential_consequence": "FR-13 is unreachable or a line silently falls out of a paid month"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-23; FR-12; FR-13",
+    "trigger_condition": "Re-target is absent from audit; cancel is a lifecycle word over a hard delete",
+    "guard_snippet": "Audit old and new month on re-target; state whether cancel is a status or a delete and that history survives",
+    "potential_consequence": "A dispute cannot answer why a line moved or whether it was ever paid"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-12",
+    "trigger_condition": "The only correction path is a new line in a later month, with no same-month reversal",
+    "guard_snippet": "Add a linked reversing line in the month the error is found, or state corrections only reach the next month and warn at apply",
+    "potential_consequence": "A wrong 50000 line cannot be undone in that month; PF and TDS are corrected a month late"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-3",
+    "trigger_condition": "No ceiling, confirmation or comparison to salary on an amount that becomes immutable",
+    "guard_snippet": "Require one confirmation when the amount exceeds the employee's monthly gross, showing the resulting payslip total",
+    "potential_consequence": "A typed 50000 instead of 5000 is applied and cannot be edited"
+  },
+  {
+    "lens": "adversarial",
+    "location": "§1; FR-15; FR-19",
+    "trigger_condition": "The old in-tab list is neither retired nor explicitly retained after the new tab arrives",
+    "guard_snippet": "State whether the read-only in-tab list is replaced by the reminder link or kept, and which surface is authoritative",
+    "potential_consequence": "Three surfaces render the same rows with three behaviours"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-20; §8",
+    "trigger_condition": "A capped recovery shows as fully applied; the carried-forward part is invisible",
+    "guard_snippet": "Show recovered vs carried forward on the tab, card and payslip, and extend the total measure to capped recoveries",
+    "potential_consequence": "Payslip, tab and card disagree on the lines most in need of checking"
+  },
+  {
+    "lens": "adversarial",
+    "location": "§3 G1; §8",
+    "trigger_condition": "Success measures are unmeasurable: under a minute, without help, card equals tab, a tracking instruction as counter-metric",
+    "guard_snippet": "Replace with counts a test run can produce, e.g. ten dated lines in ten interactions with no re-entry; zero wrong-month applications",
+    "potential_consequence": "No evidence at launch for what to cut or extend"
+  },
+  {
+    "lens": "adversarial",
+    "location": "§10 vs FR-7, FR-8, FR-20, FR-28",
+    "trigger_condition": "Open questions sit beside requirements that already answer them",
+    "guard_snippet": "Promote settled answers into requirements and delete them from open questions",
+    "potential_consequence": "Developer and reviewer disagree after form copy is written"
+  },
+  {
+    "lens": "adversarial",
+    "location": "FR-13; FR-23",
+    "trigger_condition": "Re-target moves a staged line to another month, but cancel plus add already does that",
+    "guard_snippet": "Cut re-target from v1, or define its validation, collision and audit behaviour",
+    "potential_consequence": "An extra endpoint branch and an unaudited month move for a job delete/create performs"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-6; FR-7",
+    "trigger_condition": "An exited employee has unpaid arrear; FR-6 demands active and FR-7 refuses post-exit dates",
+    "guard_snippet": "Allow when the employment span covers the work date and the payroll month is at or after exit (final settlement)",
+    "potential_consequence": "Money owed to a leaver can never be recorded"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-6; membership FK",
+    "trigger_condition": "Employee deactivated, deleted, or rehired after staging but before the run",
+    "guard_snippet": "At run time skip the row, mark it orphaned and surface it; never abort the run",
+    "potential_consequence": "Run crashes on the FK or silently pays a departed employee"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-13",
+    "trigger_condition": "A 10 Nov line is re-targeted to an October payroll month",
+    "guard_snippet": "On re-target require work_date <= last day of the target month, else blank the date or refuse",
+    "potential_consequence": "A shape FR-7 forbids becomes saveable; PF and TDS land in the wrong month"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-13 vs FR-6",
+    "trigger_condition": "Re-target validates only unlocked, not future, first payroll month, employment or structure",
+    "guard_snippet": "Reuse the full create validator on re-target",
+    "potential_consequence": "A line is parked in a month that can never run"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-13; FR-14",
+    "trigger_condition": "Re-target lands on a month already holding the same date and label",
+    "guard_snippet": "Run the duplicate check on the target and route it through the clash dialog",
+    "potential_consequence": "A bare conflict or two identical payslip lines"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-23",
+    "trigger_condition": "Re-target changes the payroll month and therefore PF and TDS, but is not audited",
+    "guard_snippet": "Audit from_month, to_month, employee, date, label, amount and treatment",
+    "potential_consequence": "Month-moving edits leave no trail"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-12; status enum",
+    "trigger_condition": "Cancel is described as a lifecycle state but the enum has only staged and applied",
+    "guard_snippet": "Add cancelled (keep the row, free the label) or state that cancel is a delete with an audit row",
+    "potential_consequence": "Cancel erases history or permanently blocks a label"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-14",
+    "trigger_condition": "An applied line holds the label and the clash remedy offers to open that immutable line",
+    "guard_snippet": "Exclude applied rows from the clash check; offer a new line with a distinguishing label",
+    "potential_consequence": "The label is unusable forever and the remedy opens a read-only line"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-14",
+    "trigger_condition": "Labels differ only by case or Unicode normalisation",
+    "guard_snippet": "Make uniqueness lower(btrim(label)) with normalisation, mirrored in the service check",
+    "potential_consequence": "Two duplicate-looking lines both save and the employee is paid twice"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-11",
+    "trigger_condition": "The same month is run twice as a correction or supplementary run",
+    "guard_snippet": "Apply each line at most once per month; skip rows already applied or attributed to an earlier run",
+    "potential_consequence": "The same extra payment is paid twice and PF inflates"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "NFR-2",
+    "trigger_condition": "Edit, cancel or re-target commits while the run is reading the same staged rows",
+    "guard_snippet": "Lock the staged rows at run start or version-check and abort the loser",
+    "potential_consequence": "The employee is paid at the old amount or a cancelled line is paid"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-20; 50% cap",
+    "trigger_condition": "A recovery above the cap rolls a residual into the next month",
+    "guard_snippet": "Give the residual its own visible, labelled roll-forward row, counted in totals and the reminder",
+    "potential_consequence": "The residual is invisible or collides with the unique key; recovery is lost"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-20; PF base",
+    "trigger_condition": "A wage-tagged recovery is subtracted from PF wages, possibly below basic",
+    "guard_snippet": "State that recoveries never reduce PF wages; floor at zero and test against the ceiling",
+    "potential_consequence": "PF is contributed on the wrong base"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "PF base",
+    "trigger_condition": "A wage extra pushes the PF base past the ceiling",
+    "guard_snippet": "State that the ceiling applies to earned basic plus wage extras, capped at the remaining headroom",
+    "potential_consequence": "Extra PF is deducted above the ceiling, creating an arrear"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-7",
+    "trigger_condition": "An arrear work date falls in a previous financial year",
+    "guard_snippet": "Flag or block a work date outside the payroll month's financial year, or route it to that year's TDS estimate",
+    "potential_consequence": "TDS is projected and reported in the wrong tax year"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-7; §10 Q3",
+    "trigger_condition": "A work date after today but inside the payroll month, and the month runs first",
+    "guard_snippet": "Validate work_date <= min(today, last day of month) at save and re-check at run",
+    "potential_consequence": "The employee is paid for work not yet done, and applied lines cannot be reversed"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-12; FR-13; FR-17",
+    "trigger_condition": "The month locks while a line is staged and no later unlocked month exists to re-target into",
+    "guard_snippet": "Allow cancel or re-target of a staged line in a locked month and surface leftovers in the locked state",
+    "potential_consequence": "The line stays staged forever and the reminder never clears"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-19",
+    "trigger_condition": "Staged lines exist for two months while the reminder names one",
+    "guard_snippet": "Count only staged lines for the exact month the coming run processes; report other months separately",
+    "potential_consequence": "The reminder count misleads the owner"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-2; FR-3; FR-18",
+    "trigger_condition": "Category Bonus is saved with a negative amount and direction recover",
+    "guard_snippet": "Derive direction from the amount sign, force Recovery on a negative, reject mismatches",
+    "potential_consequence": "A recovery renders as an earning or is mis-tagged for PF"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-4",
+    "trigger_condition": "A staged positive line is edited to negative after the acknowledgment was captured",
+    "guard_snippet": "Require acknowledgment whenever the stored amount is negative, re-checked on every edit and re-target",
+    "potential_consequence": "An unacknowledged recovery is deducted"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-16 vs FR-26, FR-28",
+    "trigger_condition": "The tab is filtered by employee; header total scope is undefined",
+    "guard_snippet": "Declare totals as the filtered set, or keep them company-month and label them; the card total is employee-month",
+    "potential_consequence": "Card and tab totals diverge, failing the success measure"
+  },
+  {
+    "lens": "edge-case-hunter",
+    "location": "FR-27",
+    "trigger_condition": "A deep link carries an employee absent from members, or an invalid or locked month",
+    "guard_snippet": "Resolve the employee to membership; if missing show not-found and drop the prefill; validate the month and show lock state",
+    "potential_consequence": "A blank screen or Add prefilled with an unusable employee"
+  },
+  {
+    "lens": "structure",
+    "location": "§9 Assumptions",
+    "trigger_condition": "Eight of ten assumptions restate requirements; two are requirements in the wrong section",
+    "guard_snippet": "Keep only the card-default and no-inline-edit items (move into FR-25/FR-28) and the six-categories line; cut the rest",
+    "potential_consequence": "The builder reads required behaviour as optional; about 140 words of duplication"
+  },
+  {
+    "lens": "structure",
+    "location": "§10 Open questions",
+    "trigger_condition": "Open questions duplicate decisions and contradict the assumptions",
+    "guard_snippet": "Condense to reimbursement, payslip grouping and future-date questions; fold each answer in and remove the current-draft tails",
+    "potential_consequence": "The builder cannot tell which text binds"
+  },
+  {
+    "lens": "structure",
+    "location": "§6.7 FR-25 to FR-29",
+    "trigger_condition": "The profile card duplicates FR-16's fields/totals and FR-17's states",
+    "guard_snippet": "Condense to two FRs that reuse the tab's fields, states, totals and lock rule",
+    "potential_consequence": "Three places to update when a field changes"
+  },
+  {
+    "lens": "structure",
+    "location": "§5 Direction; FR-3; FR-18",
+    "trigger_condition": "Direction is modelled separately from the amount sign, and the dialog implies it is its own field",
+    "guard_snippet": "Drop Direction as a part; sign carries it; remove it from the dialog field list",
+    "potential_consequence": "A builder must arbitrate one fact represented three ways"
+  },
+  {
+    "lens": "structure",
+    "location": "§1 and §2",
+    "trigger_condition": "The horizontality argument is split across two sections that cannot see each other",
+    "guard_snippet": "Merge into §1 and reduce §2 to the two user bullets",
+    "potential_consequence": "The model's justification is harder to find than it should be"
+  },
+  {
+    "lens": "structure",
+    "location": "§6.4",
+    "trigger_condition": "A 44-word section with one FR creates a seventh subhead",
+    "guard_snippet": "Merge the reminder into §6.3 as a second paragraph",
+    "potential_consequence": "Unnecessary scan-stops in the requirement block"
+  },
+  {
+    "lens": "structure",
+    "location": "§8 Success measures",
+    "trigger_condition": "Seven measures, four of which restate an FR with no added pass condition",
+    "guard_snippet": "Condense to four acceptance-level measures",
+    "potential_consequence": "The measures cannot be run as tests and dilute the real ones"
+  },
+  {
+    "lens": "structure",
+    "location": "§6 head",
+    "trigger_condition": "The document never states what already exists versus what this PRD adds",
+    "guard_snippet": "Add one sentence: the backend can already stage a line; this PRD adds the tab, dialog, reminder, card and payslip rendering",
+    "potential_consequence": "The builder assembles the delta from scattered clauses"
+  },
+  {
+    "lens": "structure",
+    "location": "FR-27",
+    "trigger_condition": "A query string with a hard-coded tab id sits in a requirement",
+    "guard_snippet": "Move the query string out; keep 'with that month and employee already selected'",
+    "potential_consequence": "Premature detail that other FRs do not share"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-2; FR-5; §9",
+    "trigger_condition": "Bonus is both a reason category and a treatment, adjacent in the form",
+    "guard_snippet": "Keep Bonus as a reason; name treatments Part of salary (joins PF) and Bonus, outside salary (does not join PF)",
+    "potential_consequence": "Owners cannot tell the two meanings apart"
+  },
+  {
+    "lens": "prose",
+    "location": "§5; FR-16; FR-18; FR-26",
+    "trigger_condition": "One attribute is called direction, type and sign",
+    "guard_snippet": "Use one column name, Type, defined once as earning or recovery",
+    "potential_consequence": "Readers think these are different fields"
+  },
+  {
+    "lens": "prose",
+    "location": "§1",
+    "trigger_condition": "Internal words backend, console and stage in one sentence; stage is defined 40 lines later",
+    "guard_snippet": "Say the product can already hold such a line but the console has no screen to add one",
+    "potential_consequence": "The problem statement needs a glossary"
+  },
+  {
+    "lens": "prose",
+    "location": "§1; G4",
+    "trigger_condition": "Architecture words: horizontal, vertical, tenant, enumerate",
+    "guard_snippet": "Say one model fits every kind of business; use company for tenant",
+    "potential_consequence": "An SMB owner cannot read the product principle"
+  },
+  {
+    "lens": "prose",
+    "location": "G2",
+    "trigger_condition": "chose and can understand attaches to the owner or the treatment",
+    "guard_snippet": "Use the owner chose - and understands",
+    "potential_consequence": "The goal reads ambiguously"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-6; FR-12; FR-14",
+    "trigger_condition": "Requirements alternate between The owner can and unnamed passives",
+    "guard_snippet": "Name the actor in each requirement",
+    "potential_consequence": "The implementer cannot tell who is blocked"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-14",
+    "trigger_condition": "The uniqueness rule is stated twice in two shapes and drops payroll from month",
+    "guard_snippet": "State it once and keep payroll month in both clauses",
+    "potential_consequence": "The clash rule is the one most likely to be misread"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-20",
+    "trigger_condition": "44 words carry two rules and end in undefined recovery roll-forward",
+    "guard_snippet": "Split into two sentences and say what happens to the capped remainder",
+    "potential_consequence": "The reader cannot tell what the employee will actually be paid"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-7",
+    "trigger_condition": "Missing comma after the opening clause; inside employment; four-noun comparison",
+    "guard_snippet": "Add the comma, use within, and say a date earlier than the payroll month",
+    "potential_consequence": "The date rule has to be parsed twice"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-4",
+    "trigger_condition": "In plain words sits beside deduction; liable reads as legal liability",
+    "guard_snippet": "Front-load the trigger and name the actor: before a recovery is saved, the owner confirms the deduction is the company's responsibility",
+    "potential_consequence": "The acknowledgment reads as a legal test"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-19",
+    "trigger_condition": "Escaped angle brackets render as slashes; greater than zero; three names for the run",
+    "guard_snippet": "Use {count} and {month}, more than zero, and one name for the next run",
+    "potential_consequence": "The reminder copy cannot be pasted into the UI"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-10; FR-11; FR-12; §8",
+    "trigger_condition": "Staged and Applied are capitalised-bold and lowercase in adjacent requirements",
+    "guard_snippet": "Use the status names consistently as names, or lowercase everywhere",
+    "potential_consequence": "Readers cannot tell status names from adjectives"
+  },
+  {
+    "lens": "prose",
+    "location": "§5; FR-8; FR-9",
+    "trigger_condition": "One object is called a line, an occurrence and an entry",
+    "guard_snippet": "Use line for the record and dated line for the shape",
+    "potential_consequence": "The reader must work out these are the same thing"
+  },
+  {
+    "lens": "prose",
+    "location": "NFR-1",
+    "trigger_condition": "House rounding rule, stored and rendered, floating-point drift are internal or implementation words",
+    "guard_snippet": "Say every amount is stored and shown to two decimals with the standard rounding rule, and rounding never adds or loses a paisa",
+    "potential_consequence": "An owner-facing requirement reads as test-speak"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-3; §5; NFR-1",
+    "trigger_condition": "Three currency names and a contradiction between entry and display decimals",
+    "guard_snippet": "Use rupee amount once and say entry allows up to two decimals while display shows two",
+    "potential_consequence": "Implementers disagree on the stored scale"
+  },
+  {
+    "lens": "prose",
+    "location": "NFR-2",
+    "trigger_condition": "Safe against a concurrent salary run is test-speak",
+    "guard_snippet": "Describe the owner's situation: a save or edit during a run either joins it in full or waits, never half-applied",
+    "potential_consequence": "The requirement is hard to turn into UI copy or a test"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-22; FR-23",
+    "trigger_condition": "A renamed treatment and a missing re-target audit",
+    "guard_snippet": "Only the owner - anyone with the payroll configuration permission; add re-target to the audit list",
+    "potential_consequence": "The permission reads as a role and the month move is unaudited"
+  },
+  {
+    "lens": "prose",
+    "location": "§8 counter-metric",
+    "trigger_condition": "A noun phrase with no verb; copy is publishing jargon",
+    "guard_snippet": "Say how often each reason category is paired with each treatment to see whether the wording teaches the difference",
+    "potential_consequence": "The counter-metric never says what is measured"
+  },
+  {
+    "lens": "prose",
+    "location": "§2; §4; FR-5",
+    "trigger_condition": "PF, TDS, ESI, PT, LWF are never expanded; projection is internal",
+    "guard_snippet": "Expand each acronym once and use estimate over projection",
+    "potential_consequence": "A non-payroll reader cannot follow the non-goals"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-15; FR-25",
+    "trigger_condition": "The tab is Salary (payroll) in one place and Payroll page in another",
+    "guard_snippet": "Use Payroll tab in both",
+    "potential_consequence": "The author appears unsure of the real label"
+  },
+  {
+    "lens": "prose",
+    "location": "FR-13; FR-17; FR-29",
+    "trigger_condition": "Dangling time (locked first) and states as speakers (empty says)",
+    "guard_snippet": "Say the fix when that month locked before the line was applied, and when there are none the card says",
+    "potential_consequence": "The lock and empty behaviour read as shorthand"
+  }
+]
