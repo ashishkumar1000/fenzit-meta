@@ -42,7 +42,9 @@ function printWorkspaceSummary(catalog: RepoCatalog): void {
 	console.log("");
 	console.log("Workspace setup complete.");
 	console.log(`Registered repos live under ${catalog.core_root}/{frontend,backend}/.`);
-	console.log(`Use ${catalog.external_root}/ for ephemeral local repos that should not be cataloged.`);
+	console.log(
+		`Use ${catalog.external_root}/ for ephemeral local repos that should not be cataloged.`,
+	);
 	console.log("");
 
 	const coreRoot = absoluteFromRelative(catalog.core_root);

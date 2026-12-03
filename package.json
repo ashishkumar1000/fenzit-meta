@@ -4,16 +4,19 @@
 	"description": "Meta repo coordinating the Fenzit frontend (fenzit-app) and backend (fenzit-be) repos for AI-assisted, cross-repo development.",
 	"engines": {
 		"node": ">=18",
-		"bun": ">=1.3"
+		"bun": ">=1.4.5"
 	},
-	"packageManager": "bun@1.3.13",
+	"packageManager": "bun@1.4.5",
 	"scripts": {
 		"preinstall": "node -e \"if (!/bun\\//.test(process.env.npm_config_user_agent||'')) { console.error('\\nThis repo uses bun only. Run: bun install\\n'); process.exit(1); }\"",
 		"prepare": "git config core.hooksPath hooks",
 		"workspace:setup": "bun scripts/setup-workspace.ts",
 		"workspace:status": "bun scripts/workspace-status.ts",
 		"workspace:push": "bun scripts/workspace-push.ts",
-		"typecheck": "tsc --noEmit"
+		"typecheck": "tsc --noEmit",
+		"lint": "bun lint --no-script scripts",
+		"format": "bun fmt scripts",
+		"format:check": "bun fmt --check scripts"
 	},
 	"dependencies": {
 		"ink": "^7.1.1",

@@ -1,11 +1,6 @@
 #!/usr/bin/env bun
 
-import {
-	gitCapture,
-	isGitRepo,
-	loadCatalog,
-	repoAbsolutePath,
-} from "./lib/workspace-utils.ts";
+import { gitCapture, isGitRepo, loadCatalog, repoAbsolutePath } from "./lib/workspace-utils.ts";
 
 const catalog = loadCatalog();
 

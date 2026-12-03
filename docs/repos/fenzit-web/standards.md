@@ -20,12 +20,12 @@ Versions are exact pins (no `^`). A new dependency must be at least two weeks ol
 
 | Concern | Choice | Pinned in repo today | Notes |
 |---|---|---|---|
-| Runtime / package manager | Bun | `bun@1.3.14` (`packageManager`, CI) | Bun only. `preinstall` blocks npm, yarn, pnpm. |
+| Runtime / package manager | Bun | `bun@1.4.5` stable (`packageManager`, deploy CI); canary for `bun lint` | Bun only. `preinstall` blocks npm, yarn, pnpm. Install canary locally (`bun upgrade --canary`) or `bun run lint` fails with `Script not found "lint"`. |
 | UI library | React | 19.3.0 | Matches `fenzit-app` line (19.x). |
 | Routing | React Router, **library mode** | 8.4.0 | `createBrowserRouter` in `src/app/router.tsx`. Not framework mode (see §3). |
 | Build | Vite | 8.3.2 | Plain Vite build. |
 | React Vite plugin | `@vitejs/plugin-react` | 6.1.1 | |
-| Language | TypeScript | `tsc` 7.0.2 (latest stable) | Build and typecheck use TS 7. Lint tools use TS 6.0.3. See §2a. The app and BE stay on 5.x (§12). |
+| Language | TypeScript | `tsc` 7.0.2 (latest stable) | Build and typecheck use TS 7. Lint runs on Bun's own checker, so there is no second TypeScript install. See §2a. The app and BE stay on 5.x (§12). |
 | Hosting / deploy | Cloudflare Workers with static assets | wrangler 4.147.0 | `wrangler.jsonc`, SPA fallback. |
 | Server data | React Router loaders and actions | built into react-router 8.4.0 | No TanStack Query (the user does not want it). Data loads in route loaders (§6). Local UI state uses `useState` or `useReducer`. |
 | Styles | CSS Modules | built into Vite | Strict. Every component has a paired `.module.css` (§5). |
@@ -35,22 +35,23 @@ Versions are exact pins (no `^`). A new dependency must be at least two weeks ol
 | Spreadsheet read (xlsx) | `read-excel-file` | 9.3.12 (published 2026-10-07, MIT) | Customer bulk import (owner and staff), read in the browser. Reads `.xlsx` only. **Exception to the one-library rule** for the import (user decision, 2026-11-07). 9.3.14 was not pinned: published 2026-10-29, inside the two-week window. |
 | CSV read | `papaparse` | 5.7.0 (published 2026-08-24, MIT) | Customer bulk import (owner and staff), read in the browser. Reads `.csv` only. **Exception to the one-library rule** for the import (user decision, 2026-11-07). No `@types` package: the types are a small hand-written declaration. |
 | Spreadsheet write (sample .xlsx) | `write-excel-file` | 4.1.1 (published 2026-06-08, MIT) | Customer bulk import (owner and staff): builds the sample `.xlsx`. Writes only. **Exception to the one-library rule** for the import (user decision, 2026-11-07). The sample `.csv` is a plain string, with no library. |
-| Lint | ESLint 10 flat config + typescript-eslint 8.71.0 + react-hooks 7.1.1 + react-refresh 0.5.7 | eslint 10.12.0, @eslint/js 10.0.1, globals 17.13.0 | Type-free rules only (§2a). Import direction enforced by `no-restricted-imports` (§4). |
-| Format | Prettier | 3.9.9 | `.prettierrc.json`: double quotes, trailing commas, printWidth 100. Verbatim ports are ignored (§4). |
+| Lint | Bun `bun lint` (built-in, ESLint-compatible rule set) | Bun 1.4.6+ (canary until `bun lint` ships in stable) | Configured in `bunfig.toml` (§2a). Import direction and CSS-Module class names enforced by `no-restricted-*` (§4). |
+| Format | Bun `bun fmt` (built-in, Prettier-compatible) | Bun 1.4.4+ | `bunfig.toml` `[fmt]`: double quotes, trailing commas, printWidth 100. Verbatim ports are ignored via `ignorePatterns` (§4). |
 | Tests | `bun test` (Bun's built-in runner) + happy-dom + React Testing Library | happy-dom 20.14.5, @happy-dom/global-registrator 20.14.5, @testing-library/react 16.3.3, @testing-library/dom 10.4.2, @testing-library/jest-dom 7.0.1, @types/bun 1.4.2 | Config in `bunfig.toml` (two preload files in `src/testing/`). `bun run test` runs `bun test`. With no test files it fails, so an empty suite cannot pass the CI gate. |
 
-### 2a. TypeScript 7 and the lint tools
+### 2a. Bun's lint and format tools
 
-typescript-eslint 8.71.x declares `typescript <6.1.0`, and it refuses to load when it sees TypeScript 7 (it checks for major version 7). Microsoft's guidance for this is to run the lint tools on the TypeScript 6 API side by side. We do that with two packages:
+`bun lint` and `bun fmt` are built into Bun and need no `typescript`, `typescript-eslint`, or Prettier package. Type-aware rules use Bun's own type checker (`bun check`), so there is no second TypeScript install any more.
 
-- `typescript` = `6.0.3`. The lint tools load this name, so typescript-eslint works.
-- `@typescript/native` = `npm:typescript@7.0.2`. This gives the `tsc` binary used by `typecheck` and `build`.
+- `@typescript/native` = `npm:typescript@7.0.2`. This alias is still needed: it gives the `tsc` binary used by `typecheck` and `build`.
+- `bun lint` is canary-only until the next stable release. `bun fmt` ships in stable since 1.4.4. The `lint` scripts use `--no-script` so an older Bun fails fast instead of looping back through the `lint` script (without it, `bun run lint` → `bun lint` → the `lint` script, forever). The `format` scripts do not need it: `bun fmt` exists in every supported stable release.
+- The rules live in `bunfig.toml` (`[lint]`, `[fmt]`), not in an ESLint config. Keep it that way: an `eslint.config.*` would make Bun read two rule sets.
+- `[lint] maxWarnings = 0` is load-bearing. Bun reports most recommended rules as warnings and warnings do not fail a run, so without it the gate passes code the old ESLint config rejected.
 
-Checked 2026-10-19:
-- `@typescript/typescript6` does not work as a compatibility shim. Its entry file requires `@typescript/old`, which requires itself, so it exports nothing. Use the regular `typescript@6.0.3`.
-- No typescript-eslint release in the registry supports TypeScript 7 yet. The tracking issue is typescript-eslint#10940 (support for TS 7.1 and later).
+Checked 2026-12-03, on Bun 1.4.6 canary: `bun lint --print-config` shows the recommended set active (51 `eslint`, 20 `@typescript-eslint`, 6 `bun:test`, 2 `react-hooks`, 2 `react` rules). The three custom `no-restricted-*` rules were re-tested with deliberate violations after the move to `bunfig.toml`, and the gate itself was checked by planting `const x: any = 1`, which fails the run.
 
-Because lint runs without type information, the ESLint config uses the untyped `recommended` sets only. When typescript-eslint supports TS 7, switch the `typescript` alias back to TS 7, add the typed rules, and remove the `@typescript/native` alias.
+Known rule losses from dropping the plugins: `react-refresh/only-export-components` and the wider `react-hooks` recommended set did not have native equivalents. The two hook rules that matter (`rules-of-hooks`, `exhaustive-deps`) are built in.
+
 
 **Rule:** do not add a library that is not in this table without writing it into this table first, with a one-line reason.
 
@@ -113,7 +114,7 @@ scripts/
   lib/                    the logic behind each script, with tests beside it
 ```
 
-**Dependency rules** (the first is enforced by ESLint; the rest by review):
+**Dependency rules** (the first is enforced by `bun lint`; the rest by review):
 - Shared code (`components/`, `hooks/`, `services/`, `config/`, `utils/`, `types/`) never imports from `features/`, `pages/`, or `app/`. The lint rule was tested with a deliberate violation on 2026-10-19 and it fails.
 - A feature never imports another feature. Code moves out of a feature into shared only when a second feature needs it.
 - `pages/` imports features and shared code. `app/` imports pages and providers. Only `main.tsx` imports `app/`.
@@ -121,7 +122,7 @@ scripts/
 - Nesting stays at three levels under `src/` (for example `features/landing/components/`). Go deeper only with a reason.
 - Tests sit next to the file they cover (`Name.test.tsx`). Shared test helpers live in `testing/`.
 
-**Formatting exceptions:** `index.html` and `wrangler.jsonc` are verbatim copies of the live page and the deploy config. Prettier ignores them (`.prettierignore`), so their diffs against the live site stay readable. The landing stylesheet was split into CSS Modules, so it is no longer a verbatim copy and Prettier formats it.
+**Formatting exceptions:** `index.html` and `wrangler.jsonc` are verbatim copies of the live page and the deploy config. `bun fmt` ignores them (`[fmt] ignorePatterns` in `bunfig.toml`), so their diffs against the live site stay readable. The landing stylesheet was split into CSS Modules, so it is no longer a verbatim copy and `bun fmt` formats it.
 
 Naming:
 - Components and component files: `PascalCase.tsx`, one component per file, named export.
@@ -142,13 +143,13 @@ File size: keep each file under about 300 lines (same rule as `fenzit-app`). Spl
   - Sync from the app: `bun run sync:design-system` (run on your machine, where both repos sit side by side). It copies the files and writes `src/theme/design-system.lock.json` with a SHA-256 of each file. Then run `bun run tokens`, and commit.
   - `bun run tokens` generates `src/styles/tokens.css` (CSS custom properties, such as `--color-primary`, `--space-4`, `--radius-md`, `--shadow-md`, `--font-size-base`). Never edit `tokens.css` by hand.
   - `bun run check:design-system` runs in CI. It fails when a copied file no longer matches its hash, or when `tokens.css` is stale. CI cannot see the app repo, so the hashes are the drift check.
-  - The copied files are excluded from Prettier and from the type check (`colors.test.ts` uses Bun's globals). Do not edit them here. Change the design system in `fenzit-app`, then sync.
+  - The copied files are excluded from `bun fmt` and from the type check (`colors.test.ts` uses Bun's globals). Do not edit them here. Change the design system in `fenzit-app`, then sync.
   - Components use token names, never raw hex. `global.css` keeps a short alias block for the sample landing page's old names. Remove that block with the sample page.
   - The app's design rules (flat backgrounds, no decorative loops, pill radius for badges, the fixed status vocabulary) apply here as well. The sample landing page does not follow them yet, and the user has said it will be replaced.
 - **CSS Modules, strictly** (set by the user, 2026-10-19):
   - Every component file has a paired `<Name>.module.css` in the same folder. The component imports it as `import styles from "./Name.module.css";` and applies classes as `className={styles.name}`.
   - `scripts/check-css-modules.ts` (`bun run check:styles`) fails when a component has no paired file or does not import it this way. The import line must match exactly, but leading indentation and trailing spaces are allowed. Block comments are ignored, so an import inside a comment does not count. CI runs it.
-  - ESLint rejects a string `className="…"`. Combine classes with a template string: `` className={`${styles.a} ${styles.b}`} ``.
+  - `bun lint` rejects a string `className="…"`. Combine classes with a template string: `` className={`${styles.a} ${styles.b}`} ``.
   - `global.css` holds only tokens, the reset, and the page background. It must not style a component. No element selectors (`h1`, `button`, `header`) in component modules. Give the element a class instead, so the style stays scoped.
   - Inline `style={{…}}` props are not used for layout, colour, or type. Put them in the module.
   - Reduced motion: each module sets its own entrance content to visible, because the global safety net stops the animation and would otherwise leave content invisible.
@@ -176,7 +177,7 @@ File size: keep each file under about 300 lines (same rule as `fenzit-app`). Spl
   - Framework and library API questions still go to Context7; DB and schema questions to the Supabase MCP.
 - **Motion:** one deliberate page-load or reveal at most. Respect `prefers-reduced-motion`. Motion that answers a user action (open, expand, confirm) is fine.
 - **Accessibility target:** WCAG 2.2 AA. Every input has a label. Icon-only buttons have an `aria-label`. Use semantic elements (`header`, `main`, `nav`, `button`) before adding ARIA. Color is never the only signal. Contrast is at least 4.5:1 for body text.
-- **Type safety** (set by the user, 2026-10-19): components, props, hooks, and API calls are explicitly typed. No `any`. `typescript-eslint` recommended rules reject `any` as an error. Prefer `unknown` and narrow it.
+- **Type safety** (set by the user, 2026-10-19): components, props, hooks, and API calls are explicitly typed. No `any`. `bun lint` rejects `any` as an error (`maxWarnings = 0` makes the default warning fatal). Prefer `unknown` and narrow it.
 - **Specificity:** keep it low. Class selectors only. Do not use `!important` in component modules. The one exception is the global reduced-motion guard in `global.css`.
 
 ---
@@ -197,7 +198,7 @@ File size: keep each file under about 300 lines (same rule as `fenzit-app`). Spl
   - Load data in a route `loader` in `src/app/router.tsx`, and read it in the page with `useLoaderData<typeof loader>()`. React Router runs the loader before the page renders, so no effect is needed.
   - Send changes with a route `action`, and submit them with `useFetcher` or `<Form>`. A pending state comes from `fetcher.state`.
   - Loaders and actions live in the feature folder (`features/<name>/loaders.ts`), and the route wires them up.
-  - **Never fetch in `useEffect`.** ESLint rejects `useEffect` in `features/` and `pages/`. A justified exception needs an `eslint-disable` line with the reason next to it.
+  - **Never fetch in `useEffect`.** `bun lint` rejects `useEffect` in `features/` and `pages/`. A justified exception needs an `eslint-disable` line with the reason next to it.
   - Local UI state (open or closed, form inputs, selected tab) stays in `useState` or `useReducer`. It is never copied from server data into state.
 - Mutations: show a pending state while the action runs, and disable the submit button during it.
 - **Error copy:** `src/utils/errorMessages.ts` maps each `error_code` to plain English. Screens show `messageForError(error)`, never `error.message`. That text is written for developers. A status 0 (no response) shows the connection message. Unknown codes get the generic message, and 5xx get the server message.
@@ -295,8 +296,8 @@ Performance budget (initial, **Decide** the numbers): landing page JS under 150 
 Status as of 2026-10-19. Items 1, 2 (accepted), 3, 4, and 5 are done.
 
 1. **Done: CORS on `fenzit-be`.** `fenzit-be` commit `94c7a69`, live on api.fenzit.com. Allowed origins come from `CORS_ALLOWED_ORIGINS`, which defaults to `https://fenzit.com`. Local web dev needs `http://localhost:5173` added in the BE's `.env`. The same-origin proxy through the fenzit.com Worker stays as an option. Revisit it only if cookies are chosen for item 6.
-2. **Accepted: TypeScript split.** Web uses `tsc` 7.0.2 (latest stable, as requested). App and BE stay on 5.x. Shared types are not shared across repos yet, so this matters only once a types package exists. Lint tools run on TypeScript 6.0.3 (§2a).
-3. **Done: lint, format, and CI gate.** ESLint, Prettier, and the import-boundary rule are installed. The deploy workflow runs lint, format check, and tests before deploying.
+2. **Accepted: TypeScript split.** Web uses `tsc` 7.0.2 (latest stable, as requested). App and BE stay on 5.x. Shared types are not shared across repos yet, so this matters only once a types package exists. Lint runs on Bun's own type checker, so there is no separate TypeScript for it (§2a).
+3. **Done: lint, format, and CI gate.** `bun lint` and `bun fmt` are configured in `bunfig.toml`, including the import-boundary and CSS-Module class-name rules. The deploy workflow has a `lint` job (canary Bun, because `bun lint` is not in stable yet) that runs `lint` and `format:check`; `deploy` needs it and runs the style, design-system, and test checks before shipping.
 4. **Done: test setup.** Bun's test runner, happy-dom, and React Testing Library are configured. The first `NotifyForm` tests (12 cases) pass, and a deliberate break of the email rule fails 9 of them. Feature tests follow the process in §7.
 5. **Done: folder layout.** `src/lib/api.ts` moved to `src/services/api.ts`. Landing components moved to `src/features/landing/components/`. The router moved to `src/app/`.
 6. **Open: auth token storage.** Pick option (a), (b), or (c) from §6 before the first signed-in screen.

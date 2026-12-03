@@ -90,7 +90,9 @@ function parseArgs(argv: string[]): CliArgs {
 		} else if (arg === "--only" || arg === "--except") {
 			const value = argv[i + 1];
 			if (!value || value.startsWith("--")) {
-				console.error(`Flag ${arg} needs a repo id — got ${value ? `flag "${value}"` : "nothing"}.`);
+				console.error(
+					`Flag ${arg} needs a repo id — got ${value ? `flag "${value}"` : "nothing"}.`,
+				);
 				console.error(`\n${USAGE}`);
 				process.exit(2);
 			}
@@ -177,9 +179,7 @@ function reviewRepo(target: PushTarget, fetchFailed: boolean): RepoReview {
 			: [];
 	const statusLines =
 		status.dirtyCount + status.untrackedCount > 0
-			? (gitCapture(target.absolutePath, ["status", "--short"]) ?? "")
-					.split("\n")
-					.filter(Boolean)
+			? (gitCapture(target.absolutePath, ["status", "--short"]) ?? "").split("\n").filter(Boolean)
 			: [];
 
 	const base = {
@@ -207,7 +207,6 @@ function reviewRepo(target: PushTarget, fetchFailed: boolean): RepoReview {
 				defaultDecision: "skip",
 				note: "fresh repo with no commits yet — nothing to push",
 			};
-		case "not-a-repo":
 		case "not-a-repo":
 			return {
 				...base,
@@ -331,10 +330,14 @@ function applyDecision(review: RepoReview, decision: PushDecision, dryRun: boole
 	}
 
 	if (review.dirtyCount > 0) {
-		console.log("  (pushing with uncommitted tracked changes — safe, the working tree is untouched)");
+		console.log(
+			"  (pushing with uncommitted tracked changes — safe, the working tree is untouched)",
+		);
 	}
 	if (review.untrackedCount > 0) {
-		console.log(`  (note: ${review.untrackedCount} untracked file(s) left unpushed — commit or ignore them)`);
+		console.log(
+			`  (note: ${review.untrackedCount} untracked file(s) left unpushed — commit or ignore them)`,
+		);
 	}
 
 	if (dryRun) {

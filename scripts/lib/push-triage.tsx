@@ -72,32 +72,36 @@ export function stateNote(review: RepoReview): string {
 export function Details({ review }: { review: RepoReview }) {
 	const MAX_LINES = 10;
 	if (review.state === "not-a-repo" || review.state === "git-error") {
-		return (
-			<Text dimColor>      no details available for this repo</Text>
-		);
+		return <Text dimColor>{"      "}no details available for this repo</Text>;
 	}
 	return (
 		<Box flexDirection="column" marginLeft={4}>
 			{review.unpushedCommits.length > 0 ? (
 				<>
-					<Text dimColor>      unpushed commits:</Text>
+					<Text dimColor>{"      "}unpushed commits:</Text>
 					{review.unpushedCommits.slice(0, MAX_LINES).map((line) => (
 						<Text key={line} dimColor>
-							        {line}
+							{line}
 						</Text>
 					))}
 					{review.unpushedCommits.length > MAX_LINES && (
-						<Text dimColor>        … and {review.unpushedCommits.length - MAX_LINES} more</Text>
+						<Text dimColor>
+							{"        "}… and {review.unpushedCommits.length - MAX_LINES} more
+						</Text>
 					)}
 				</>
 			) : (
-				<Text dimColor>      no unpushed commits</Text>
+				<Text dimColor>{"      "}no unpushed commits</Text>
 			)}
 			{review.statusLines.length > 0 && (
-				<Text dimColor>      working tree: {review.statusLines.slice(0, MAX_LINES).join(" · ")}</Text>
+				<Text dimColor>
+					{"      "}working tree: {review.statusLines.slice(0, MAX_LINES).join(" · ")}
+				</Text>
 			)}
 			{review.advice.length > 0 && (
-				<Text dimColor>      manual fix: {review.advice.join("  ")}</Text>
+				<Text dimColor>
+					{"      "}manual fix: {review.advice.join("  ")}
+				</Text>
 			)}
 		</Box>
 	);
@@ -126,7 +130,8 @@ function TriageApp({
 			if (review.options.length < 2) return;
 			const position = review.options.indexOf(decisions[review.id]);
 			const step = key.rightArrow ? 1 : -1;
-			const next = review.options[(position + step + review.options.length) % review.options.length];
+			const next =
+				review.options[(position + step + review.options.length) % review.options.length];
 			setDecisions((current) => ({ ...current, [review.id]: next }));
 		} else if (input === "v") {
 			setShowDetails((shown) => !shown);
@@ -153,23 +158,17 @@ function TriageApp({
 					<Box>
 						<Text color={i === index ? "cyan" : undefined}>{i === index ? "❯ " : "  "}</Text>
 						<Text bold={i === index}>{review.id}</Text>
-						<Text>  </Text>
+						<Text> </Text>
 						<Text dimColor>{stateNote(review)}</Text>
-						<Text>  →  </Text>
-						<Text
-							color={
-								decisions[review.id] === review.defaultDecision ? undefined : "green"
-							}
-						>
+						<Text>{"  →  "}</Text>
+						<Text color={decisions[review.id] === review.defaultDecision ? undefined : "green"}>
 							{DECISION_LABELS[decisions[review.id]]}
 						</Text>
 					</Box>
 					{i === index && review.fetchFailed && (
-						<Text color="yellow">      ⚠ git fetch failed (offline?) — ahead/behind may be stale</Text>
+						<Text color="yellow"> ⚠ git fetch failed (offline?) — ahead/behind may be stale</Text>
 					)}
-					{i === index && review.note !== null && (
-						<Text dimColor>      {review.note}</Text>
-					)}
+					{i === index && review.note !== null && <Text dimColor> {review.note}</Text>}
 					{i === index && showDetails && <Details review={review} />}
 				</Box>
 			))}
@@ -181,9 +180,7 @@ function TriageApp({
 /** Renders the triage UI and resolves with the user's decisions once it closes.
  *  The app is unmounted on resolve, otherwise Ink keeps the process alive with
  *  the frozen screen on it. */
-export function runPushTriage(
-	reviews: RepoReview[],
-): Promise<Record<string, PushDecision>> {
+export function runPushTriage(reviews: RepoReview[]): Promise<Record<string, PushDecision>> {
 	return new Promise((resolve) => {
 		const instance = render(
 			<TriageApp

@@ -64,7 +64,9 @@ export function loadCatalog(): RepoCatalog {
 
 	const catalog = YAML.parse(raw) as RepoCatalog | null;
 	if (!catalog || !Array.isArray(catalog.repos)) {
-		throw new Error(`Invalid repo catalog at ${catalogPath}: "repos" list is missing or malformed.`);
+		throw new Error(
+			`Invalid repo catalog at ${catalogPath}: "repos" list is missing or malformed.`,
+		);
 	}
 	return catalog;
 }
@@ -137,7 +139,9 @@ export function gitStatus(repoDir: string): GitStatus {
 	}
 
 	const lines = branchInfo.split("\n").filter(Boolean);
-	const dirtyCount = lines.filter((line) => !line.startsWith("##") && !line.startsWith("??")).length;
+	const dirtyCount = lines.filter(
+		(line) => !line.startsWith("##") && !line.startsWith("??"),
+	).length;
 	const untrackedCount = lines.filter((line) => line.startsWith("??")).length;
 
 	// First ## line, e.g. "## main...origin/main [ahead 1, behind 2]"

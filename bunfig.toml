@@ -1,0 +1,6 @@
+# Bun's built-in formatter (bun fmt) and linter (bun lint).
+# Match the tab indentation already used across the repo.
+
+[fmt]
+useTabs = true
+printWidth = 100
