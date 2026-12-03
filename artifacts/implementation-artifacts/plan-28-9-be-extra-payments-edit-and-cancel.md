@@ -143,7 +143,7 @@ Then, in this order: zero rows -> 404 (D8 copy); `status !== 'staged'` -> 422 Ap
 
 **B4. Cancel, pre-tx:** `requireTenant`; admin read of the line; 404 (D8); `facts()` once; Applied -> 422 (D6).
 
-**B5. Cancel, in tx:** the one month key (exclusive); the same fresh `for update of l` select joined to `memberships` as B2; then 404 (D8), Applied 422, month/employee changed -> `OFFCYCLE_LINE_CHANGED`, month locked -> 409 `PAYROLL_MONTH_LOCKED` "{Month} is locked.", `assertNoRunInProgress` for the month; **if the fresh amount is > 0** (and any 28-8 D2 skip applies): `assertRecoveryFits(tx, tenantId, membershipId, month, { excludeLineId: id })`, catching its `RECOVERY_MORE_THAN_PAY` by `error_code` and rethrowing 422 with the D5 copy (Name from the joined user, Month via `monthLabel`); then
+**B5. Cancel, in tx:** the one month key (exclusive); the same fresh `for update of l` select joined to `memberships` as B2; then 404 (D8), Applied 422, month/employee changed -> `OFFCYCLE_LINE_CHANGED`, month locked -> 409 `PAYROLL_MONTH_LOCKED` "{Month} is locked.", `assertNoRunInProgress` for the month; **if the fresh amount is > 0** (and any 28-8 D2 skip applies): `assertRecoveryFits(tx, tenantId, membershipId, month, { excludeLineId: id })`, through the new helper `rethrowRemovalRefusal(error, name, month): never` in `offcycle-rows.ts` (it catches the helper's `RECOVERY_MORE_THAN_PAY` by `error_code` and rethrows 422 with the D5 copy; Name from the joined user, Month via `monthLabel`; any other error is rethrown unchanged). Story 28-10's group cancel imports the same helper, so it is built here, once; then
 
 ```sql
 delete from public.payroll_off_cycle_lines

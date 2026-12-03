@@ -700,9 +700,9 @@ development_status:
   28-7-be-extra-payments-table-change-and-add: backlog  # plan drafted 2026-12-03 (plan-28-7-be-extra-payments-table-change-and-add.md), plan reviewed 2026-12-03 (patches folded in), owner decisions closed 2026-12-03 (D3 = 409, Fenzit-Be only), awaiting go-ahead; membershipId on GET /members already shipped
   28-8-be-extra-payments-recovery-rules: backlog  # plan drafted 2026-12-03 (plan-28-8-be-extra-payments-recovery-rules.md), plan reviewed 2026-12-03 (patches folded in), D8 decided 2026-12-03 (web-side warning), build after 28-7
   28-9-be-extra-payments-edit-and-cancel: backlog  # plan drafted 2026-12-03 (plan-28-9-be-extra-payments-edit-and-cancel.md), plan reviewed 2026-12-03 (patches folded in), build after 28-7 and 28-8
-  28-10-be-extra-payments-repeat-every-month: backlog
-  28-11-be-extra-payments-month-status-and-lock-gate: backlog
-  28-12-be-extra-payments-in-the-run-and-payslip: backlog
+  28-10-be-extra-payments-repeat-every-month: backlog  # plan drafted 2026-12-03 (plan-28-10-be-extra-payments-repeat-every-month.md), plan reviewed 2026-12-03 (patches folded in), build after 28-9; migration 20261204000003 needs owner consent
+  28-11-be-extra-payments-month-status-and-lock-gate: backlog  # plan drafted 2026-12-03 (plan-28-11-be-extra-payments-month-status-and-lock-gate.md), plan reviewed 2026-12-03 (patches folded in), build after 28-10; keeps stagedOffCycleLines: [] for the deployed web (28-15 removes the read)
+  28-12-be-extra-payments-in-the-run-and-payslip: backlog  # plan drafted 2026-12-03 (plan-28-12-be-extra-payments-in-the-run-and-payslip.md), plan reviewed 2026-12-04 (patches folded in); one migration (payroll_payslips.extras_note) needs owner consent; build after 28-11
   28-13-web-extra-payments-tab-add-recover-edit-cancel: backlog  # same web release as 28-15
   28-14-web-extra-payments-repeat-every-month: backlog
   28-15-web-salary-runs-and-payslip-show-extras: backlog
