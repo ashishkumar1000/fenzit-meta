@@ -6,6 +6,10 @@
 # gets force-added (git add -f) past the .gitignore.
 set -euo pipefail
 
+# Format the staged files and re-stage them. Bun re-stages what it formats, so
+# no lint-staged is needed. bunfig ignores artifacts/ and docs/ (hand-written).
+bun fmt --staged
+
 offending_paths=$(git diff --cached --name-only | grep -E '^workspace/(core|external)/' | grep -v -E '/\.gitkeep$' || true)
 
 if [ -n "$offending_paths" ]; then

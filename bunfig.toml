@@ -4,3 +4,6 @@
 [fmt]
 useTabs = true
 printWidth = 100
+# Code only: artifacts and docs are hand-written records, and workspace/ holds
+# the child repos (each with its own formatter).
+ignorePatterns = ["artifacts/", "docs/", "workspace/"]
