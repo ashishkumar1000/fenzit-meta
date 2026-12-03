@@ -8,7 +8,7 @@ Short agent rules live in `workspace/core/frontend/fenzit-web/CLAUDE.md` and poi
 
 ## 1. Purpose and scope
 
-`fenzit-web` is the browser app served at https://fenzit.com on Cloudflare Workers. It calls `fenzit-be` over HTTPS. It does not own data, auth rules, or business logic. Those stay in `fenzit-be`.
+`fenzit-web` is the browser app served at https://fenzit.com on Cloudflare Workers, and also at https://console.fenzit.com (the console's own host, same Worker, same deploy). It calls `fenzit-be` over HTTPS. It does not own data, auth rules, or business logic. Those stay in `fenzit-be`.
 
 The mobile app (`fenzit-app`) is React Native and has its own design system. The web app must match its brand and vocabulary, not its code.
 
@@ -266,7 +266,7 @@ Performance budget (initial, **Decide** the numbers): landing page JS under 150 
 6. **Write tests** (§7).
 7. **BMAD code review** (`/bmad-code-review`). Triage findings.
 8. **Ask for commit consent.** Commit in `fenzit-web`, never in `fenzit-meta` for web code. Docs for the web app commit in `fenzit-meta` under `docs/repos/fenzit-web/`.
-9. **Push = production deploy.** Every push to `main` deploys to fenzit.com through `.github/workflows/deploy.yml`. Treat a push as an outward action: confirm first, same as a commit.
+9. **Push = production deploy.** Every push to `main` deploys to fenzit.com **and** console.fenzit.com through `.github/workflows/deploy.yml` (one Worker, two custom domains). Treat a push as an outward action: confirm first, same as a commit.
 10. Check the deploy badge in the README. A red badge means production did not update. Fix it before the next push.
 11. **Compact** the context between stories (`/compact`).
 
@@ -295,7 +295,7 @@ Performance budget (initial, **Decide** the numbers): landing page JS under 150 
 
 Status as of 2026-10-19. Items 1, 2 (accepted), 3, 4, and 5 are done.
 
-1. **Done: CORS on `fenzit-be`.** `fenzit-be` commit `94c7a69`, live on api.fenzit.com. Allowed origins come from `CORS_ALLOWED_ORIGINS`, which defaults to `https://fenzit.com`. Local web dev needs `http://localhost:5173` added in the BE's `.env`. The same-origin proxy through the fenzit.com Worker stays as an option. Revisit it only if cookies are chosen for item 6.
+1. **Done: CORS on `fenzit-be`.** `fenzit-be` commit `94c7a69`, live on api.fenzit.com. Allowed origins come from `CORS_ALLOWED_ORIGINS`, which defaults to `https://fenzit.com` **and** `https://console.fenzit.com` (2026-12-03, when the console moved to its own host). A value set in the environment **replaces** those defaults, so a production value must list both web hosts. Local web dev needs `http://localhost:5173` added in the BE's `.env`. The same-origin proxy through the fenzit.com Worker stays as an option. Revisit it only if cookies are chosen for item 6.
 2. **Accepted: TypeScript split.** Web uses `tsc` 7.0.2 (latest stable, as requested). App and BE stay on 5.x. Shared types are not shared across repos yet, so this matters only once a types package exists. Lint runs on Bun's own type checker, so there is no separate TypeScript for it (§2a).
 3. **Done: lint, format, and CI gate.** `bun lint` and `bun fmt` are configured in `bunfig.toml`, including the import-boundary and CSS-Module class-name rules. The deploy workflow has a `lint` job on canary Bun (because `bun lint` is not in stable yet) that runs `lint` and `format:check`; `deploy` needs it, builds on stable 1.4.5, and runs the style, design-system, and test checks before shipping.
 4. **Done: test setup.** Bun's test runner, happy-dom, and React Testing Library are configured. The first `NotifyForm` tests (12 cases) pass, and a deliberate break of the email rule fails 9 of them. Feature tests follow the process in §7.
@@ -309,6 +309,7 @@ Status as of 2026-10-19. Items 1, 2 (accepted), 3, 4, and 5 are done.
 12. **Done: CSS Modules, strictly.** Each component has a paired `.module.css`, and the check runs in CI. The only global stylesheet is `src/styles/global.css` (§5).
 13. **Done: tests for the CI scripts, the router, the sync, and the token generator.** The check, sync, and generator logic lives in `scripts/lib/` with tests. The generator rejects a theme it cannot turn into valid CSS, such as duplicate names, NaN, or a bad spacing key. Font sizes are emitted in rem, so a user's text-size setting still applies. The sync stores a label in the lock, never the machine path, and copies nothing when a source is missing or is a folder. The router test runs the real route table, including the offline banner on every route.
 14. **Open: design-system contrast failure.** `textMuted` on `surfaceSunken` measures 4.39:1, below the 4.5:1 body-text minimum (§5). The test in `src/testing/contrast.test.ts` fails on purpose. Fix the token in `fenzit-app`, then re-sync. The web repo does not edit copied tokens. Until then the deploy workflow's test step blocks every push to `main`.
+15. **Done: the console has its own host** (2026-12-03). `console.fenzit.com` is a second custom domain on the `fenzit-web` Worker, declared in `wrangler.jsonc` so a deploy keeps it. A zone redirect rule sends its root (`/`) to `/admin` (302, query kept), so the address to share is the bare host; `fenzit.com/admin` still works. The signed-in public header links to the bare host. Consequences to remember: a saved sign-in is per origin (`localStorage`), so a session on `fenzit.com` is not a session on the console — the owner accepted one extra sign-in and a shared-session cookie is the follow-up; and the marketing pages are reachable on the console host too (canonical tags still point at the apex). The rule lives in the zone, not in git, so a live curl is its only check. If the BE's environment sets `CORS_ALLOWED_ORIGINS` explicitly, it must include the console host or every console call fails CORS (item 1).
 
 ---
 

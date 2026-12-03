@@ -1689,3 +1689,105 @@ Taken by the agent under the owner's "go with your best decision". Do not re-ask
 - source_plan: `artifacts/implementation-artifacts/plan-web-profile-and-org-logo.md`
   summary: A person cannot remove their own photo, and statutory identifiers are shown unmasked.
   evidence: The backend exposes only `POST /users/me/avatar/upload-url` and `PUT /users/me/avatar` (no DELETE), so the console offers "Change" only; PAN/PF/UAN and the full bank account render verbatim in the read-only sheet because the owner asked to see them there. Trigger: a `DELETE /users/me/avatar` route, and a masking decision for the payroll sheet.
+
+## iOS release signing mints a certificate per CI run — RESOLVED 2026-12-02
+
+**Found:** 2026-12-02, iOS release archive on `main` failed with
+`error: Choose a certificate to revoke. Your account has reached the maximum number of certificates.`
+
+**Cause:** the job relied on `-allowProvisioningUpdates` alone. A fresh runner
+has no private key for the team's single distribution certificate, so Xcode
+created a new one every run; Apple allows one distribution certificate per team,
+so the slot filled up and archives began failing.
+
+**Fixed:** the team's cloud-managed `Distribution Managed` certificate (private
+key unrecoverable) was revoked in the developer portal, and a real
+`Apple Distribution: FENZIT TECHNOLOGY LLP (R79896A6GV)` certificate was created
+from a key generated for CI, valid to 2027-12-02. It is stored as
+`FENZIT_IOS_DIST_P12_BASE64` / `FENZIT_IOS_DIST_P12_PASSWORD` and imported into a
+throwaway keychain by `ios-release.yml`; the ASC API key only creates/refreshes
+the App Store profile now.
+
+**Owner action (backup):** keep a copy of the `.p12` + password in the password
+manager. It is the only private key for that certificate — losing it means
+revoking and re-issuing (a 5-minute repeat of this procedure).
+
+**Cleanup done 2026-12-02:** all ten leftover `Development` certificates named
+"Created via API" were revoked in the portal. The team now holds exactly one
+certificate — the `Apple Distribution: FENZIT TECHNOLOGY LLP (R79896A6GV)` above.
+The Profiles list was empty, so no profile had to be removed.
+
+**Verified 2026-12-02:** `ios-release.yml` run 46900160544 on `main` (39e2e68)
+passes Tests, Import distribution certificate, Archive and Export App Store IPA,
+and publishes the IPA artifact + GitHub release asset. The `Publish to TestFlight`
+job still fails with zero steps when dispatched from `main`: the `testflight`
+environment allows only the `release` branch (`deployment-branch-policies` →
+`release`). Ship by pushing/merging `main` → `release`, not by dispatching from
+`main`.
+
+## AppDelegate.window exists only for @react-native-firebase/messaging (upstream)
+
+**Found:** 2026-12-02, iOS 27 launch verify died ~3 s after launch with
+SpringBoard `Scene creation failed` and no FenzitApp crash report.
+
+**Cause:** `RNFBMessaging+NSNotificationCenter.m`
+(`application_onDidFinishLaunchingNotification:`) sends `-window` to
+`UIApplication.shared.delegate` with no `respondsToSelector:` check. The RN
+0.88 scene template's `AppDelegate` declares no window, so the app dies with
+`-[AppDelegate window]: unrecognized selector sent to instance`. Any scene-based
+RN app using RNFB messaging hits this, so it is upstream, not app code.
+
+**Current workaround:** `AppDelegate` declares `var window: UIWindow?` and
+`SceneDelegate` mirrors its window into it (the scene still owns the window).
+`react-native-reanimated` 4.8.0 does not need it — it guards the same lookup
+with `respondsToSelector:` and falls back to `RCTKeyWindow()`.
+
+**Why not just upgrade (checked upstream 2026-12-02):** the guard
+(`respondsToSelector(@selector(window))`) shipped in `@react-native-firebase`
+**27.1.1**, not in the last v26 release — 26.4.2's source still has the
+unguarded call. v27 is not a drop-in: 27.0.0 is “iOS: drop CocoaPods Firebase
+matrix; SPM-only”, requires `use_frameworks! :linkage => :dynamic` (this
+Podfile is static, and dynamic breaks reanimated), Firebase iOS 13, and Kotlin
+Gradle ≥ 2.4.0 on Android (this app is on 2.2.0). The upstream guard also
+leaves `rctRootView` nil, so the bridge is not worse for the `isHeadless`
+prop (upstream issue #9430 tracks that separately).
+
+**Remove when:** the app migrates to RNFB 27+ (SPM Firebase + dynamic
+frameworks + Kotlin 2.4), or messaging is dropped. Grep for
+`sharedApplication].delegate.window` in the pod before removing.
+Owner: dev. Trigger: next RNFB major upgrade.
+
+**Confirmed on xcode-27 (2026-12-02):** `ios-release.yml` run 46891725701 at
+`b9850df` installs pods, passes tests/version gates and archives until signing,
+where it stops only on the certificate cap. Nothing else in the iOS 27 archive
+path fails, so revoking stale certificates is the whole unblock.
+
+## Submit 1.4.12 for review after 1.4.11 clears (owner action)
+
+**State:** App Store version 1.4.11 is *Waiting for Review* with build 10411
+(uploaded before the iOS 27 migration, iOS 26 SDK). 1.4.12 (build 10412, iOS 27
+SDK) is uploaded to TestFlight only; uploading did not touch the pending
+submission.
+
+**Build 10412 (verified in App Store Connect, 2026-12-02):** upload Complete,
+status *Ready to Submit*, expires in 90 days, What to Test set. It has **no
+TestFlight group and no testers**, so it cannot be installed from TestFlight
+yet — `pilot upload` ran without `--groups`. Before the owner device pass, add
+build 10412 to an internal group (TestFlight offers "Create New Internal Group";
+automatic distribution can be enabled) or add an individual tester.
+
+**Action:** once 1.4.11 is approved and released, create the 1.4.12 version in
+App Store Connect, attach build 10412 and submit. Do **not** try to attach 10412
+to 1.4.11 — Apple requires removing a version from review first, and the
+marketing versions differ.
+
+**Why it matters:** builds uploaded from April 2027 must use the iOS 27 SDK
+(ITMS-90725); 10412 is the first build that satisfies it. 10411 is fine for the
+current review window. Owner: owner. Trigger: 1.4.11 approved.
+
+## Deferred from: code review of the console host split (2026-12-03)
+
+- **A session on `fenzit.com` is not a session on `console.fenzit.com`.** The token lives in `localStorage`, which is per origin, so a signed-in visitor follows the public header's Console link and meets the console's sign-in screen once. Owner accepted this when choosing to serve the console on its own host; the fix is a shared session (cookie scoped to `.fenzit.com`), which touches login, logout, the API client and every place the token is read. Owner: the next auth/session change. Trigger: any work on session storage or cross-host sign-in.
+- **The bare `https://console.fenzit.com` link depends on a zone redirect rule that is not in git.** The public header's signed-in entry points at the bare host, and only a Cloudflare redirect rule (`console.fenzit.com/` → `/admin`) makes that land on the console; delete or rescope the rule and the link serves the marketing home instead, with every test still green. Owner: the next `wrangler.jsonc` or zone-config change. Trigger: zone rebuild, or moving zone rules to Terraform/API management. Check: `curl -sI https://console.fenzit.com/ | grep -i '^location'` must show `/admin`.
+- **Some console deep links answer 404.** `scripts/prerender.ts`'s `CLIENT_ONLY_PATHS` omits routes that exist in `src/app/routes.tsx` — `/admin/reports`, `/admin/settings`, `/admin/company/payroll`, `/admin/company/leave`, `/admin/me/new-job` and the rest — so a refresh or shared link to them returns the shell with a 404 status (verified live on `fenzit.com` on 2026-12-03). Pre-dates the console host, and any route with a parameter can never be shelled this way, so the fix is a real list plus a build-time agreement check. Owner: the next prerender/console deep-link change. Trigger: the first time a console deep link is printed or shared.
+- **A production `CORS_ALLOWED_ORIGINS` that omits the console host silently breaks it.** The code default now lists both web hosts, but a value set in the BE environment replaces the defaults and nothing at boot checks that it kept the console host; the failure is a CORS block with no server-side diagnostic. `render.yaml` does not set the variable. Owner: the operator who next edits the BE environment. Trigger: any change to `CORS_ALLOWED_ORIGINS` on Render.
