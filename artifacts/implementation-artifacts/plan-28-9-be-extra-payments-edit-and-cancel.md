@@ -272,3 +272,31 @@ Other items the reviewed memo recorded, with their disposition:
 7. 28-4 is already built in the repo (`lock-gate.ts`, `payroll-owner.ts` exist; the lock service is 265 lines), so the stale lock copy at `:185` is the 28-4 text, not pre-28-4 text.
 8. `epics.md` has no per-story section for 28-9, only the story-table row, so the front-matter `story` link points at the row.
 9. The stale lock copy is not in `deferred-work.md` and the 28-11 epic row does not mention it; the orchestrator adds a ledger line (Done when) so 28-11 actually owns it.
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 10 patch (all applied), 3 defer (28-13/28-14, 28-18), 6 rejected.
+
+- [x] [Review][Patch] `assertEditableMonth` (and the payroll-local `tenantToday` only it used) survived the move as dead code carrying the retired future-month rule; deleted, with its imports. [src/payroll/offcycle-validation.ts:56]
+- [x] [Review][Patch] PATCH's Swagger listed the not-salary-month refusal under both 422 and 409 while the service answers 409; the 422 text no longer claims it. [src/payroll/payroll-offcycle.controller.ts:115]
+- [x] [Review][Patch] DELETE's contract omitted that the audit is now in-transaction, so a failed audit surfaces as the house 500 and rolls the delete back; documented. [src/payroll/payroll-offcycle.controller.ts:151]
+- [x] [Review][Patch] The acknowledgment rule keyed on "no amount sent", so re-sending an unchanged recovery re-asked; it now keys on an amount CHANGE, matching its documentation, and the fresh result is re-validated in the tx so a concurrent flip to negative cannot manufacture consent. [src/payroll/offcycle-update.service.ts:86]
+- [x] [Review][Patch] The edit audit's `old` block came from the stale pre-read, misattributing a concurrent amount/label change to this edit; it now comes from the locked fresh row. [src/payroll/offcycle-update.service.ts:160]
+- [x] [Review][Patch] The cancel audit's details came from the pre-delete read while the deleted row was discarded; it now describes the row actually deleted. [src/payroll/offcycle-cancel.service.ts:129]
+- [x] [Review][Patch] The jest test builder was compiled into the production build (dist shipped it); added to `tsconfig.build.json`'s exclude and verified absent from dist. [tsconfig.build.json:3]
+- [x] [Review][Patch] The shared test fake answered run lookups for every month and returned a one-column delete row; run rows are now month-aware and the delete returns the real column set, so the new assertions can fail. [src/payroll/offcycle-test-builder.ts:107]
+- [x] [Review][Patch] `RECOVERY_MORE_THAN_PAY`'s doc and the list summary still described only the old surface; both updated (cancel sentence; "extra payments"). [src/common/enums/error-code.enum.ts:190]
+- [x] [Review][Patch] Tests restored or added: in-tx lock on an in-place edit, foreign membership (422 not 404), a run in the source month, a run in an untouched month, the moved-employee bound parameters, a concurrent employee change on both routes, the cancel key's month, the cancel audit details, the acknowledgment family, zero, and the full-row recovery resend. [src/payroll/offcycle-update.service.spec.ts:120]
+- [x] [Review][Defer] "A failed audit rolls the cancel back" is only true of a real transaction; the fake has no rollback. **Owner: 28-18** (real-DB journey). [src/payroll/offcycle-cancel.service.ts:140]
+- [x] [Review][Defer] The real-DB journey still asserts the old applied/cancel copy (`already sits on`, `cannot be cancelled`). **Owner: 28-18** (ledger line 1797). [test/payroll-journey.e2e-spec.ts:4937]
+- [x] [Review][Defer] The removal refusal drops the computed maximum ("Cancel or reduce a recovery first"); naming the number is a wording call shared with 28-14. **Owner: 28-13/28-14.** [src/payroll/offcycle-rows.ts:39]
+
+**Rejected**
+
+- `false` — "An in-place edit of a line in a non-salary month should be refused": plan D3 keeps such a line editable except for lock/run (the orphan and wrong-employee remedies).
+- `false` — "Re-read the salary month inside the tx": plan D7 reads `facts()` once pre-tx; the pool is small and the tx holds the month keys.
+- `false` — "Locked must be checked before amount/acknowledgment too": plan B1's order validates the request first; only a month change gets the locked-before-salary ordering.
+- `false` — "Cancel should re-check amount/tag/label drift, not only month/employee": the cancel acts on the locked fresh row and audits the deleted row, so a concurrent non-identity edit is cancelled on its current truth.
+- `false` — "`rethrowRemovalRefusal`'s string matching is fragile": it is the contract 28-8 D3 promised 28-9 (no copy parameter); a typed error is a later change.
+- `false` — "Two audit shapes (edit post-commit, cancel in-tx)": deliberate — the edit is reversible and best-effort, the hard delete is not (plan A/B).
