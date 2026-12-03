@@ -80,5 +80,5 @@ Tax, 02 §5).
 - Migration touches the money path — bit-equality proof is the gate, not eyeballing.
 - Don't break the 23-3/23-5 web console contracts in the same commit; if the merged
   model changes shapes, that's a follow-up web story, not silent API drift.
-- Keep `payroll_state_rules` (CoW boolean) untouched — it's a labour-law flag, not a
-  component taxonomy concern.
+- `payroll_state_rules` is dropped by Epic 28 story 28-6 (2026-12-03) — do not read or
+  reference it.

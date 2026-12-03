@@ -12,7 +12,7 @@
 
 **No PT model anywhere** (grep across src/payroll + migrations): a flat deduction head
 can emulate a fixed monthly PT, but there are no state slabs, no half-yearly cycles,
-no February doubling, no per-state registration; `payroll_state_rules` is a single
+no February doubling, no per-state registration; `payroll_state_rules` (dropped by Epic 28 story 28-6, 2026-12-03; unrelated to this story's `payroll_pt_state_rules`) was a single
 CoW-notified boolean, not a rules engine (03 §10.B). PT is the highest-frequency small
 deduction in India — every tenant needs it on day 1.
 

@@ -62,8 +62,9 @@ the preview (overrides already exist via run_overrides).
    previews would pollute the append-only trail with noise).
 2. **Gate threshold**: default 3 unmarked days per employee to trigger the
    block-enqueue gate; tenant-configurable setting. Default gate mode = warn-only.
-3. **Preview validation scope**: preview validates month format + first-payroll-month
-   bound + future-month rejection only (fail fast on garbage input); cut-off and lock
+3. **Preview validation scope**: preview validates month format + first-salary-month
+   bound + future-month rejection only (fail fast on garbage input); the salary-month
+   (one month at a time, Epic 28) and lock
    checks stay at Commit — preview must preview, not gate-policy.
 4. **Absent-mode × checkout_missing**: `unmarked_days_as: absent` flips only genuinely
    unmarked days (no day-status row / no attendance facts); `checkout_missing`

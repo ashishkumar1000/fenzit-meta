@@ -6,7 +6,7 @@ Load-bearing legal citations, each verified by a dedicated internet deep-check i
 
 - Code on Wages s.50(3) mandates wage slips; the operative form is **Form V, rule 52, Code on Wages (Central) Rules, 2026** (notified in the Gazette 8 May 2026), read verbatim from the Gazette during the deep-check. 12 fields incl. father's/mother's/spouse name, UAN, bank account number. Electronic issuance permitted; issued **on or before payment of wages**.
 - The round-3 statutory digest's Q2 recorded the operative slip form as NOT FOUND (its "Form II" lead was wrong — Form II is a claims application). **Superseded by this verification** — CAP-7's field set traces to this section, which is why the companion set now includes it.
-- Finalised state rules adopt the identical model form → the product ships the central template + a per-state "rules notified?" switch (acceptance: CAP-7).
+- Finalised state rules adopt the identical model form → the product ships the central template for every state; the per-state "rules notified?" switch was removed 2026-12-03 (Epic 28) (acceptance: CAP-7).
 
 ## PF wage ceiling
 

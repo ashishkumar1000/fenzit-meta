@@ -72,7 +72,7 @@ surcharge engine beyond a nullable bands field (all deferred with triggers, 05 Â
 
 1. Seeded FY 2026-27 rows reproduce the canonical fixture **bit-for-bit** (every
    pinned money row unchanged: base 21,953.85, D-clamped 12,115.38, November
-   26,876.93, Sep PF ceiling 1,800.00).
+   27,960.00, Sep PF ceiling 1,800.00).
 2. A synthetic FY 2027-28 row is resolved for April 2027 months; the 2027-04 boundary
    is journey-pinned.
 3. Run month without a covering row â†’ run status failed, plain-English reason, no

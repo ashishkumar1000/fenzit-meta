@@ -52,7 +52,7 @@ views.
   statements — same shape here; one query per month-range, not per employee-day).
 - Column header row = dates (1..31 with weekday initials); day-status codes match the
   shared keys (src/common/day-status/keys.ts) so the export is unambiguous.
-- Scope = the same month window the run would use (payroll month, not calendar-first).
+- Scope = the calendar month, 1st to last day — the same window the run uses (Epic 28: no cut-off).
 
 ## Acceptance criteria
 
@@ -82,6 +82,4 @@ truth).
   engine's payable-days math applies the 26-5 `unmarked_days_as` setting — the summary
   columns must state which semantics they used, or the export will contradict the run
   (decide: show raw statuses + payable/LOP per current engine semantics, labelled).
-- Feb cut-off >28 is refused by the calendar — the export for such a month should
-  still exist (it's attendance, not payroll) unless the month matrix forbids it;
-  align with the calendar validation, don't invent a new rule.
+- (Removed 2026-12-03, Epic 28: there is no cut-off, so every month exports 1st to last day.)

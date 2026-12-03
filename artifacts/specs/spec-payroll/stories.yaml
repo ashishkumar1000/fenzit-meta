@@ -1,3 +1,5 @@
+# HISTORY (Epic 23, shipped). Cut-off, pay date, per-state switch and the first-payroll-month bound below are superseded by Epic 28 Part A (2026-12-03) — see SPEC.md CAP-3/4/8/9.
+
 # Epic 23 — Payroll. Derived from SPEC.md + canonical-fixture.md + statutory-verification.md
 # (memlog entries 1–84). Renumbered 2026-11-17 (was epic 24) — user decision: payroll first,
 # hierarchy becomes epic 24. Execution order = list order. Backend stories 1–9 first (fenzit-be
