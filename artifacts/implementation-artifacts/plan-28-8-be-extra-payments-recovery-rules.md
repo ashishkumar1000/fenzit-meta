@@ -437,3 +437,30 @@ Fresh-context adversarial review, 2026-12-03: no blockers, 14 findings, patches 
 | C-g | The memo said the helper "returns `{ grossPaise, otherRecoveriesPaise, maxPaise }`" and also that a positive-only set never reads the structure; both cannot hold unless something is returned when no check runs. | **Fix now**: D10 (returns `null` when no negative is in play; object otherwise). **Interplay note for 28-9 and 28-10, ask the orchestrator to confirm the sibling plans tolerate `null`.** |
 | C-h | 28-9's cancel needs its own copy but the memo's helper "throws the 422" with the add/edit sentence only. | **Accept with reason**: V2 closing paragraph: 28-9 catches the code and rethrows its own copy; no second error type here. Raise with the 28-9 author if they would rather have an option. |
 | C-i | Epic §28-8 (epics.md:42) and the memo list the PF tick box, but the BE already accepts both tags; only DTO text is needed. | **Accept with reason**: D1, D1 edit in group D. |
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 8 patch (all applied), 5 defer (28-9, 28-12, 28-18), 5 rejected.
+
+- [x] [Review][Patch] A positive add was refused when recoveries already exceeded pay, though it cannot worsen the breach; `create` now runs the recovery check only for a negative amount (and the "a positive add never reads the structure" claim is true again). [src/payroll/payroll-offcycle.service.ts:100]
+- [x] [Review][Patch] Amounts up to `numeric(18,2)` could push paise past 2^53; `assertAmount` now caps at ₹10,00,00,00,00,000 and the helper checks every sum for safe integers. Oversized input is a 422, never float drift or a DB 500. [src/payroll/offcycle-validation.ts:34]
+- [x] [Review][Patch] The unsafe-integer test never reached its guard (its amount was a safe integer); replaced with 1e16 paise and the exact `amount is too large` answer. [src/payroll/offcycle-recovery.spec.ts:193]
+- [x] [Review][Patch] A label-only PATCH stored `dto.label ?? line.label` from the stale pre-tx copy, silently reverting a concurrent rename; the locked fresh row now supplies the label. [src/payroll/payroll-offcycle.service.ts:360]
+- [x] [Review][Patch] The salary-could-not-be-worked-out sentence started with a lowercase fallback ("the employee's salary"); it is capitalised, the recovery sentence keeps the mid-sentence form. [src/payroll/offcycle-recovery.ts:40]
+- [x] [Review][Patch] The response `tag` and the update `acknowledged` properties did not state their rules (recovery always bonus; a new negative re-asks, an unchanged one keeps consent). [src/payroll/dto/payroll-offcycle.dto.ts:157]
+- [x] [Review][Patch] "A recovery is never stored as wage" was only a request rule; a DB check constraint now makes it an invariant for every writer (0 violating rows verified live before applying). [supabase/migrations/20261204000003_offcycle_recovery_tag_check.sql:1]
+- [x] [Review][Patch] The source-side retarget refusal, the fresh amount/tag under a concurrent edit, a structure that exists but does not evaluate, the month's revision choice, and the multi-amount contract had no test; added all five (plus a recovery→earning keeps-bonus case and a positive-add-under-breach case). [src/payroll/payroll-offcycle.service.spec.ts:860]
+- [x] [Review][Defer] The sums query's real filter (all statuses, this month, this tenant) is only provable against a real database; the opt-in journey owns it. **Owner: 28-18** (ledger line 1797). [src/payroll/offcycle-recovery.ts:61]
+- [x] [Review][Defer] The run still caps non-final deductions at 50% of gross and carries the rest, so "recover up to gross" is a staging promise; the run arithmetic is 28-12's (XP-3 knowingly allows no 50% cap at staging). **Owner: 28-12.** [src/payroll/payroll-offcycle.service.ts:103]
+- [x] [Review][Defer] Cancel does not re-check recoveries yet, so the DTO's flat promise is bypassable via DELETE until then. **Owner: 28-9** (its D5). [src/payroll/payroll-offcycle.service.ts:419]
+- [x] [Review][Defer] The service is 483 lines after the recovery wiring; 28-9 moves `update`/`remove` into their own services. **Owner: 28-9** (its D1). [src/payroll/payroll-offcycle.service.ts:1]
+- [x] [Review][Defer] The source-side refusal reuses the add sentence ("Add the rest to next month") for a move; 28-9 adds the removal copy for cancel, and a move-specific sentence is a wording call. **Owner: 28-9/28-13.** [src/payroll/payroll-offcycle.service.ts:336]
+
+**Rejected**
+
+- `false` — "Prorate gross for unpaid leave": plan D6 fixes the full monthly total; the run's net floor (28-12) is the safety net.
+- `false` — "Count `payroll_recovery_lines` too": XP-3's limit is about this month's extra payments; carried recovery rows are the run's own channel (28-12).
+- `false` — "Refuse a `wage` tag on a negative instead of normalising": plan D1 chose a single stored meaning; the DB check now backs it.
+- `false` — "Merge the missing-structure and non-evaluating-structure refusals": two different situations, both plain English; missing structure is refused earlier by `loadActiveEmployee`.
+- `false` — "The refusal states an uncollectable maximum": true of a staging limit by design (XP-3), and the 50% carry is recorded for 28-12.
