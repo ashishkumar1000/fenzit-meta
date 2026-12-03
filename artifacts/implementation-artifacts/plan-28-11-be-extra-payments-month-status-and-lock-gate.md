@@ -247,3 +247,29 @@ Fresh-context adversarial review, 2026-12-03: no blockers, 2 majors, 12 minors. 
 | 12 | The journey pins the old contract in more places than `:5322`. | **Accept with reason:** they are 28-18's (ledger ~1797), now named in the Ledger scan. |
 | 13 | Test-intent gaps. | **Fix now:** added (fail closed, tenant filter, order, boundaries, payslip path). |
 | 14 | The engine's flip leaves a captured amount if a line is edited or cancelled between its read and write. | **Accept with reason:** a one-transaction window already accepted in 28-9 D2 and 28-7 D4; the engine is not changed here. |
+
+## Code Review
+
+### 2026-12-04
+Code review complete: 0 decision-needed, 9 patch (all applied), 3 defer, 5 rejected.
+
+- [x] [Review][Patch] `StagedExtrasView` was inserted under the month-status class doc, leaving `PayrollMonthStatusView` undocumented; the comment moved back and the new view has its own field descriptions/examples. [src/payroll/dto/payroll-settings.dto.ts:55]
+- [x] [Review][Patch] `canLock` and the month-status route summary still described the old lock rule; both now name staged extra payments. [src/payroll/dto/payroll-settings.dto.ts:128]
+- [x] [Review][Patch] The staged count accepted a negative (reads as "nothing staged") and ignored extra rows; it now requires exactly one non-negative integer row or fails closed, and the failure message is required at every call. [src/payroll/staged-extras.ts:16]
+- [x] [Review][Patch] Neither call site had a count-failure test; the lock now asserts a 500 with nothing locked, and month status asserts a 500 when only the staged query fails. [src/payroll/payroll-lock.service.spec.ts:210]
+- [x] [Review][Patch] The count's SQL predicate was unpinned; the helper spec now asserts `status = 'staged'` and the tenant/month placeholders. [src/payroll/staged-extras.spec.ts:14]
+- [x] [Review][Patch] The non-owner 403 matrix never included a staged month; added, so the owner check provably outranks the staged refusal. [src/payroll/lock-gate.spec.ts:34]
+- [x] [Review][Patch] Month status only tested the salary month; added the asked-month count, a legacy locked month with a staged line, and the count-only failure. [src/payroll/payroll-month-status.service.spec.ts:245]
+- [x] [Review][Patch] Dead `stagedLines` fixture and the stale "both counts" / journey comments removed or corrected. [src/payroll/payroll-lock.service.spec.ts:25]
+- [x] [Review][Patch] An unrelated month-status validation test had been weakened during lint cleanup; restored its exception-type assertion (typed catch). [src/payroll/payroll-month-status.service.spec.ts:381]
+- [x] [Review][Defer] The `status = 'staged'` filter and the applied-line non-count are only provable against a real database. **Owner: 28-18** (journey lock legs). [src/payroll/staged-extras.ts:20]
+- [x] [Review][Defer] The blocking lines themselves are no longer returned (a count only), so the console cannot list which payments block the lock; 28-15 renders the notice and 28-18's journey covers the state. **Owner: 28-15.** [src/payroll/payroll-month-status.service.ts:202]
+- [x] [Review][Defer] The web error-message catalog has no entry for `PAYROLL_EXTRAS_NOT_IN_RUN`, so a fallback surface would show the generic sentence. **Owner: 28-15.** [src/common/enums/error-code.enum.ts:195]
+
+**Rejected**
+
+- `false` — "Use the plural template for one line": the plan's copy requires the singular form for 1; both are pinned.
+- `false` — "The staged sentence must outrank no-run/divisor/locked": D1 puts it last because "run again"/"run payroll first" also clear it; the plan review accepted this order.
+- `false` — "`notInLastRun` should equal count before the first run": accepted deviation D4 (0 before a run exists).
+- `false` — "Reword the cancel hint away from leavers": plan D7 keeps the XP-5 sentence; 28-15 may reword.
+- `false` — "Keep listing the blocking lines in the confirmation": the lock refuses before it and the key must stay empty for older consoles; the list belongs in the web notice (28-15).
