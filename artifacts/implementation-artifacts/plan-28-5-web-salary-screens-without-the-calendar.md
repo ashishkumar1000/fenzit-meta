@@ -217,3 +217,38 @@ Console-only change. **Deploy order:** BE 28-2, 28-3, 28-4 are live first, then 
 | — | 403 session-loss trap, field names, symbols, legacy audit rows, `useEffect` | Checked by the reviewer, no issue. GET-for-any-admin contract added to Step 0 |
 
 Reviewer: fresh-context subagent, 2026-12-03. Plan is `ready-for-dev`, to be built only after backend 28-2 to 28-4 are deployed.
+
+## Code Review
+
+### 2026-12-03
+Code review complete: 0 decision-needed, 12 patch (all applied), 5 defer, 8 rejected.
+
+- [x] [Review][Patch] The "Keep this month's slips" button had no style — `.quietButton` was referenced but absent from `RunsPanel.module.css`; added it. [src/features/admin/components/payroll/RunsPanel.module.css:139]
+- [x] [Review][Patch] New CSS used raw spacing — `RolePill` 3px/10px and `DivisorCard` 48px; switched to `--space-*` and `--touch-comfort`. [src/features/admin/components/RolePill.module.css:8]
+- [x] [Review][Patch] The lock card's doc comment said `isOwner` gates the button while the code gates on `canLock` (the BE answers true only for the owner); corrected the comment. [src/features/admin/components/payroll/RunsLockCard.tsx:12]
+- [x] [Review][Patch] `roleWord`'s docstring still promised "Owner" while the map now returns "Admin"; corrected. [src/features/admin/memberHierarchy.ts:75]
+- [x] [Review][Patch] A malformed `runnableMonth` from `GET /payroll/months/current` became the page's month; the loader now fails the tab and a test pins it. [src/features/admin/payrollRunLoaders.ts:84]
+- [x] [Review][Patch] `fmtMonthHead`/`fmtNextMonth` rolled a malformed month (`2026-13`, `2026-99`) into a distant date instead of passing it through; added `parseMonth` and `payrollFormat.test.ts`. [src/features/admin/payrollFormat.ts:52]
+- [x] [Review][Patch] The payroll loader's fallthrough rendered statutory data for an unknown tab; `statutory` is now explicit and the default is an honest failed tab. [src/features/admin/payrollLoaders.ts:161]
+- [x] [Review][Patch] The `(Owner)` chain mark was never tested for a company admin who is not the owner (flag false or absent); added both cases. [src/features/admin/memberHierarchy.test.ts:71]
+- [x] [Review][Patch] The shell's `isOwner` was only ever asserted true; added a second-admin case on the Company heading. [src/pages/AdminCompanyPage.test.tsx:279]
+- [x] [Review][Patch] The past month's lock and off-cycle reads were not tied to the viewed month by any test; the loader test now asserts both carry `2026-10`. [src/features/admin/payrollRunLoaders.test.ts:131]
+- [x] [Review][Patch] The roles test's comment claimed to cover an absent `isOwner` while the fixture always sends false; added a direct `RolePill` absent-flag test. [src/pages/AdminEmployeesPage.roles.test.tsx:16]
+- [x] [Review][Patch] Three D10 sites had no test: the profile badge, the Employees filter chip and the overdue notice on the page; added one each. [src/pages/AdminEmployeeProfilePage.test.tsx:47]
+- [x] [Review][Defer] `RunsPanel.tsx` is 574 lines against the ~300 guide — deferred: pre-existing split, ledger owner 28-13. [src/features/admin/components/payroll/RunsPanel.tsx:1]
+- [x] [Review][Defer] `firstSalaryMonth` is loaded from settings but shown nowhere now that the calendar is gone — deferred: the fact needs an owner-chosen home; no plan line names one. [src/features/admin/components/payroll/DivisorCard.tsx:46]
+- [x] [Review][Defer] The locked receipt never shows `lockedBy` — deferred: pre-existing omission, not introduced here. [src/features/admin/components/payroll/RunsLockCard.tsx:81]
+- [x] [Review][Defer] After a lock redirect, a failed receipt read shows the retry line and not the confirmation — deferred: plan D15's redirect design; a flash would need its own decision. [src/features/admin/payrollRunAction.ts:71]
+- [x] [Review][Defer] The reminder says "Run salary" while `canRun` is false and "Review and lock" for an owner whose `canLock` is false — deferred: plan D4 fixes the copy and the lock card states the reason; changing it is an owner wording call. [src/features/admin/components/payroll/RunsReminder.tsx:42]
+- [x] [Review][Defer] The divisor card lost the old calendar's worked example, and the statutory "7" is a literal in three lines — deferred: plan C5 copy; an example or a BE-owned deadline is a product decision. [src/features/admin/components/payroll/DivisorCard.tsx:49]
+
+**Rejected**
+
+- `false` — "`RunsPanel` drops `lock.ok`": the panel returns `LoadFailed` at line 99 when `lock.ok` is false, before `RunsLockCard` renders.
+- `false` — "The owner is told to lock when `canLock` is false": plan D4 requires the owner line unconditionally so the owner never sees their own name; the lock card shows the backend's reason below it.
+- `false` — "The lock button should gate on `isOwner` too": the 28-4 contract answers `canLock: true` only for the owner; adding a second gate would duplicate the backend rule.
+- `false` — "The web still reads its own clock": plan B2 keeps the stale-running clock read; it is about a run's age, not a payroll decision.
+- `false` — "The saved line over-promises": plan C5 fixes the sentence; the divisor-changed notice on Runs covers the completed-run case.
+- `false` — "A refused save leaves the rejected radio checked": the fieldset keyed on the saved value remounts on success; on refusal keeping the reader's choice is normal form behaviour and needed to retry.
+- `false` — "'26 days' should read 'Fixed 26 days'": plan A3 defines the short words exactly.
+- `false` — "A locked month is stated four times": the facts row and the receipt serve different readers; pre-existing structure.
