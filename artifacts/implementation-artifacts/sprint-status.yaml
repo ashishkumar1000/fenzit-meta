@@ -691,10 +691,10 @@ development_status:
   # release), 28-14, 28-16, APP 28-17, TEST 28-18. Story files/plans written per story.
   epic-28: backlog
   28-1-docs-update-the-payroll-contract: done  # plan: implementation-artifacts/plan-28-1-docs-update-the-payroll-contract.md (reviewed 2026-12-03); built 2026-12-03, code review clean after 7 patch findings
-  28-2-be-one-owner-per-company: ready-for-dev  # plan: implementation-artifacts/plan-28-2-be-one-owner-per-company.md (reviewed 2026-12-03)
-  28-3-be-run-the-salary-month-first-to-last-day: ready-for-dev  # plan: implementation-artifacts/plan-28-3-be-run-the-salary-month.md (reviewed 2026-12-03)
+  28-2-be-one-owner-per-company: done  # plan: implementation-artifacts/plan-28-2-be-one-owner-per-company.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE 2a2fcb1), live backfill 45 owners, real-DB suite green
+  28-3-be-run-the-salary-month-first-to-last-day: done  # plan: implementation-artifacts/plan-28-3-be-run-the-salary-month.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE f287472, with 28-4), payroll_settings live, unit suites green
   # also owns (from 28-1): every payroll-journey.e2e-spec.ts assertion derived from the old fixture-G November row (~:3996-4007, :4722-4732, :4884-4900; old PF 2538.46) → new row (gross 30800.00, PF 2640.00, net 27960.00) + the Oct-27 October row (net 20969.22), and the cut-off legs
-  28-4-be-only-the-owner-locks-the-salary-month: ready-for-dev  # plan: implementation-artifacts/plan-28-4-be-only-the-owner-locks-the-salary-month.md (reviewed 2026-12-03)
+  28-4-be-only-the-owner-locks-the-salary-month: done  # plan: implementation-artifacts/plan-28-4-be-only-the-owner-locks-the-salary-month.md (reviewed 2026-12-03); built+committed 2026-12-03 (BE f287472), issued_on live, lock-gate/lock-service suites green
   28-5-web-salary-screens-without-the-calendar: ready-for-dev  # plan: implementation-artifacts/plan-28-5-web-salary-screens-without-the-calendar.md (reviewed 2026-12-03)
   28-6-be-remove-the-old-calendar: backlog  # only after 28-5 is live; scope shrank in 28-3 (D12): only drop payroll_calendar + payroll_state_rules tables and the 4 legacy routes
   28-7-be-extra-payments-table-change-and-add: backlog
