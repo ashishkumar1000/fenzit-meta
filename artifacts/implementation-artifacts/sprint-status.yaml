@@ -22,7 +22,7 @@
 # - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 generated: 09-05-2026 12:00
-last_updated: 12-03-2026 14:00
+last_updated: 12-04-2026 18:00
 project: Fenzo
 project_key: NOKEY
 tracking_system: file-system
@@ -703,9 +703,9 @@ development_status:
   28-10-be-extra-payments-repeat-every-month: done  # plan: implementation-artifacts/plan-28-10-be-extra-payments-repeat-every-month.md (reviewed 2026-12-03); built+reviewed 2026-12-04 (BE b26f738, pushed), migration 20261204000004 applied live, smoke green; 1342 unit tests; 4-lens review 7 patches, 4 defer, 5 rejected
   28-11-be-extra-payments-month-status-and-lock-gate: done  # plan: implementation-artifacts/plan-28-11-be-extra-payments-month-status-and-lock-gate.md (reviewed 2026-12-03); built+reviewed 2026-12-04 (BE 5ffd74c, pushed), smoke green (count 0→1→0); 1356 unit tests; 4-lens review 9 patches, 3 defer (28-15, 28-18), 5 rejected
   28-12-be-extra-payments-in-the-run-and-payslip: done  # plan: implementation-artifacts/plan-28-12-be-extra-payments-in-the-run-and-payslip.md (reviewed 2026-12-04); built+reviewed 2026-12-04 (BE 9154c5e, pushed), extras_note migration applied live, live run verified and restored; 1380 unit tests; 4-lens review 10 patches, 3 defer (28-15, 28-18), 5 rejected
-  28-13-web-extra-payments-tab-add-recover-edit-cancel: backlog  # same web release as 28-15
-  28-14-web-extra-payments-repeat-every-month: backlog
-  28-15-web-salary-runs-and-payslip-show-extras: backlog
-  28-16-web-extras-card-on-employee-profile: backlog
+  28-13-web-extra-payments-tab-add-recover-edit-cancel: done  # code review triaged 2026-12-04 (see plan); web a9fd5d7 pushed; BE tests c673eec; plan: implementation-artifacts/plan-28-13-to-28-16-web-extra-payments.md (one plan, one web release, reviewed 2026-12-04); built 2026-12-04 (web uncommitted); BE runSkipReason prerequisite reviewed + pushed (BE 636707a); waiting on owner browser check, then tests, one web code review, web commit
+  28-14-web-extra-payments-repeat-every-month: done  # code review triaged 2026-12-04 (see plan); web a9fd5d7 pushed; BE tests c673eec; same plan and release as 28-13; built 2026-12-04 (web uncommitted); BE runSkipReason prerequisite reviewed + pushed (BE 636707a); waiting on owner browser check, then tests, one web code review, web commit
+  28-15-web-salary-runs-and-payslip-show-extras: done  # code review triaged 2026-12-04 (see plan); web a9fd5d7 pushed; BE tests c673eec; same plan and release as 28-13; built 2026-12-04 (web uncommitted); BE runSkipReason prerequisite reviewed + pushed (BE 636707a); waiting on owner browser check, then tests, one web code review, web commit
+  28-16-web-extras-card-on-employee-profile: done  # code review triaged 2026-12-04 (see plan); web a9fd5d7 pushed; BE tests c673eec; same plan and release as 28-13; staged-line skip reason via BE 636707a; built 2026-12-04 (web uncommitted); BE runSkipReason prerequisite reviewed + pushed (BE 636707a); waiting on owner browser check, then tests, one web code review, web commit
   28-17-app-extra-payments-on-payslip: backlog
   28-18-test-prove-the-money-rules: backlog  # after the owner confirms 28-2..28-17
