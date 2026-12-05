@@ -14,7 +14,7 @@ Category: cross-layer (BE, DB, WEB, APP). Not a test story. Tests are written af
 1. Payroll, attendance and leave cover every **active** membership **except the owner** (`memberships.is_owner = true`): roles `employee`, `company_admin` (non-owner) and `viewer`. "Tracked member" below means exactly this.
 2. Payroll opt-in is a salary structure in effect. No new setting. No structure → skipped and flagged, as today.
 3. Admins and viewers mark attendance and apply for leave like employees (real LOP, no "full month" shortcut).
-4. **Leave** for an admin/viewer subject is decided by **the nearest active manager above them (never the subject), plus the owner** (decisions A, F). Higher managers see it but do not decide. Inactive links are skipped up the chain to the owner; if the owner is also disabled the request waits (decision B).
+4. **Leave** for an admin/viewer subject is decided by **the nearest active manager above them (never the subject), plus the owner** (decisions A, F). Higher managers neither see nor decide it (owner decision 2026-12-05, confirmed in review): the request is visible only to the subject, the filer, the nearest active manager (resolved approvers), the owner and platform staff. Inactive links are skipped up the chain to the owner; if the owner is also disabled the request waits (decision B).
 5. **Pay edits, attendance/leave-balance writes, manager pointer, employment fields and role/active/removal changes** for an admin/viewer subject are done only by the **authority set = the first active admin above them in the chain ∪ the active owner**, never the subject (decisions C, D, E, G). A plain employee/viewer manager in the chain approves leave only.
 6. Employee subjects: every rule unchanged.
 7. The app: admins and viewers keep their current shell and gain self screens under the **Account tab** (the four tabs do not change). Viewers get the same self-service as admins; their console rights stay read-only.
@@ -136,7 +136,7 @@ Done: no item in `deferred-work.md` is owned by this story. CI-has-no-DB is alre
 - **C** — nobody edits their own pay; an admin's/viewer's pay is edited up the chain.
 - **D** — a plain employee/viewer manager approves leave only; pay and attendance writes go to the first admin above or the owner.
 - **E** — manager pointer and employment fields follow the pay rule.
-- **F** — leave is decided by the nearest active manager plus the owner; higher managers do not decide.
+- **F** — leave is decided by the nearest active manager plus the owner; higher managers do not decide and do not see it (inbox, counts, coverage and revoke preview all hide it, 404 like a missing id). The filer of an on-behalf request always sees their own filing.
 - **G** — role change, deactivate, remove and any re-parent that changes an admin's/viewer's first-admin-above are gated by that person's authority set.
 - **H** — accept admin pay visibility and company-wide pay-rule edits by payroll admins.
 - **I** (2026-12-05, build) — decision G is relaxed: a caller who is in the subject's authority set and is at or above every affected admin/viewer's chain (already an ancestor of the reports whose first-admin-above would change) may act. Callers outside those chains stay refused. Closes demote→edit→promote and re-parent-above without making the owner the only one who can demote/remove an admin that has admin reports.
@@ -207,3 +207,31 @@ Four layers (Blind Hunter, Edge Case Hunter, Verification Gap, Acceptance Audito
 - Service-level denial tests with the real guard (six specs mock the guard; `write-guard` wiring is a source-text check): owner next time those services' specs are touched, or the 28-20 WEB slice test pass.
 - Real-DB suites are not part of `bun run test`: run `bun run test:e2e:real -- tracked leave-approvers-parity attendance-reminder-routing` before release (56/56 passed 2026-12-05 after these fixes).
 - `getMine` / `getMyProfile` owner all-true app-modules map has no test: owner next time `app-modules` or `users.service` is touched.
+
+## QA run, fixes and tests (2026-12-05, WEB + APP sheet, 189 cases: 143 Pass / 15 Fail / 28 Blocked / 3 Skipped)
+
+Fixed across layers: web write paths show the BE's 403 sentence (`refusalMessage`) without signing out; owner profile skips pay/punch reads and shows "Not tracked"; extras gated per action; pay pickers and statutory/structure panels list active members only and the BE refuses pay writes for non-active subjects (422, `requireActive`); leave inbox, counts, coverage and revoke preview hide an admin's/viewer's request from non-approvers (`hiddenPairs`, `leave-visibility.ts`); approved rows now carry `decision` (`canDecide` = may revoke); app payslip report rows render "Payslip" for a null range; app hides Approve/Decline/Revoke when the caller cannot decide.
+- **A3-05** test-doc expectation corrected: an employee's request can be decided by any admin; an admin's/viewer's only by the nearest active manager and the owner.
+- **W2-15** (distant-past effective date) accepted, no code.
+
+## BMAD code review, BE + WEB + APP, after the QA fixes (2026-12-05)
+
+**Fixed now**
+- BE: the filer of an on-behalf request could not see their own filing; `callerSees` is now one helper for list, counts, coverage and revoke preview (also removes the all-pairs read from `assertNotHidden` and the second tree load on the list path). `requireActive` now runs after the authority check, so an out-of-authority caller gets 403, not an inactive-status probe. The decision on an approved row answers the same walk as revoke.
+- WEB: `refusalMessage` no longer shows the guard's own 403 texts ("Insufficient permissions", the X-Company-Id text) — those still sign out; a 403 with a mapped `error_code` keeps FE copy. Extras: Cancel gated only on pay-edit authority (deactivated/removed people's staged lines stay cancellable, empty roster allows Cancel); Edit and Fix keep the active rule. Selected styling for a disabled current dropdown value; neutral style for the owner's "Not tracked" notes.
+- APP: Revoke hidden when an approved row is `higher_manager`/`unresolved`; `attendance.fake_location` stays generic (only holiday events and check-in/out reminders route to a tracked member's own attendance); `MyAttendance` has empty and error-with-Retry states; formatting-only churn reverted, `RootNavigator` diff +65/-1.
+- Tests: rewrote tests that were wrong about the requirement (filer-cannot-see, tree-read counts, extras deactivated Cancel, 403 body sentence, approved rows `not_pending`, made-up `attendance.checked_in`).
+
+**Consciously accepted (reason)**
+- Deactivated people drop out of the structure and statutory pickers (owner: active only); their old structure is not viewable there.
+- "On leave today" dashboard still names admins/viewers on leave to non-approvers: presence, not request detail.
+- Extra tree/pair reads on list/summary (about two round trips, pre-launch); hidden pairs and rows are two statements, a millisecond window on a read; a disabled owner sees nothing for tracked subjects; `requireActive` means membership status only and is deliberately absent on cancel/re-target paths and `updateEmployment`.
+- Dropdown: Enter on a disabled row is silent (reason text is already announced). Caller cannot cancel own staged line: BE refuses.
+- First-run tour may briefly show owner wording before `isOwner` syncs; an owner demoted in place keeps owner-era caches (support runbook); a drifted own-leave payload falls back to the owner leave screen.
+- Real flaky tests under load (`AdminHolidayUploadPage`, `AdminCustomersPage` bulk import, profile tabs fetch, `check-store-downgrade`, `pre-commit`): pass alone, untouched.
+
+**Ledger (named owner)**
+- Real allow-list for authority refusals on web: the BE throws plain `FORBIDDEN` from `write-guard.ts`/`authority-set.ts`; give them their own `error_code`. Owner: next time either file is touched.
+- Oversize files: `leave-read.service.ts` (~900), `leave.repository.ts` (~1000) — move more visibility code out next time `leave-read.service.ts` is touched; web `AdminEmployeeProfilePage.tsx` (405) — extract the tab switch next time it is touched; app `AttendanceTabScreen.tsx` (~450) — extract history-only and active blocks next time it is touched.
+- Web `ProfileExtrasCard` still offers Cancel without a roster (outside the extras list): next time the profile extras card is touched.
+- `leave.read_team` owner question, `payroll-journey` stale suite: unchanged, already ledgered.
