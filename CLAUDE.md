@@ -41,7 +41,9 @@ Control-plane meta-repo. Two child repos, each with its own git history and remo
 - Files under `workspace/core/frontend/fenzit-app/` → run git with that directory as cwd (or `git -C workspace/core/frontend/fenzit-app ...`), push to its own remote. Same for `workspace/core/backend/fenzit-be/`.
 - Files under `docs/`, `artifacts/`, `_bmad/custom/`, or other meta-repo-only paths → commit here in `fenzit-meta`.
 - Never `git add -A && git commit` from the meta-repo root — `workspace/core/*` is gitignored here on purpose. A change spanning both repos = two commits in two repos (optionally noted together under `docs/initiatives/`).
+
 <!-- Why: each child repo has its own .git, so a root-level add/commit can never capture their changes. -->
+
 - Last-resort net: `hooks/pre-commit` (installed via the husky `prepare` script) rejects commits here touching `workspace/core/**` or `workspace/external/**` — but don't rely on it; get the cwd right.
 
 ## Bun only
@@ -76,6 +78,7 @@ This repo and both child repos use **bun** — never npm, yarn, or pnpm (enforce
 
 - Android needs JDK 17 — system JDK 26 breaks the build.
 - Supabase MCP for DB — use MCP tools, not CLI scripts.
+- No new RPCs — hard rule. Never add a new database function/RPC or a new `.rpc(...)` call; use plain table queries or the BE's existing pg-transaction code instead. Existing functions and their current calls stay as they are. If a task seems to need a new one, stop and ask the owner. Carry this into every subagent dispatch that touches the DB.
 
 ## Cross-repo change ordering
 

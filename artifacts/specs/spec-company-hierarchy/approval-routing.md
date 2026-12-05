@@ -1,6 +1,6 @@
 # Approval routing
 
-Companion to `SPEC.md`. Routing rules and notification recipients only; the capability contracts are in SPEC.md. Decisions D11–D14 (see `.decision-log.md`) govern the cases below.
+Companion to `SPEC.md`. Routing rules and notification recipients only; the capability contracts are in SPEC.md. Decisions D11–D14 (see `.decision-log.md`) govern the cases below. **Story 28-20 (D18) amends rule 1 and the admin override:** for an admin/viewer requester the walk uses a leave-only resolver — nearest active manager above the subject (never the subject), inactive links skipped, falling to the owner; owner disabled means the request waits; the owner may also decide. Employee requesters and jobs keep the walk below.
 
 ## Resolved approver (computed at action time)
 

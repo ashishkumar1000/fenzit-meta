@@ -14,6 +14,8 @@ sources:
 
 **A pain to solve + an opportunity.** Attendance is the owner's daily ritual — who's in, who's on leave, who's late — yet it currently sits three taps deep (Account → Attendance → tile). Customers, by contrast, is consulted occasionally and already has a second entry point on the Account tab. Promoting Attendance to a first-class footer tab puts the daily answer one tap away, and the freed slot restructures the footer to Home, Jobs, Attendance, Account — while every attendance setup and management surface keeps its existing home.
 
+> **Amendment (story 28-20, 2026-12-05).** Non-owner admins and viewers are tracked members (attendance, leave, payroll) and get their own self screens — My payslips, Apply leave, My month, attendance intro and check-in/out — under the **Account tab**, via the module-gate wrappers. The four tabs (Home, Jobs, Attendance, Account) do not change. The owner has no self screens (403 `ATTENDANCE_NOT_TRACKED`).
+
 ## Capabilities
 
 - **CAP-1 — Four-item footer**

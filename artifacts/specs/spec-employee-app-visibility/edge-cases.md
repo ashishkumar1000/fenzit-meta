@@ -50,7 +50,7 @@ Every row is a decision the build and the tests must honour.
 | Wrong value type | `enabled` is not a boolean or null | 422 `VALIDATION_ERROR`; nothing is written | — |
 | No-op save | Same value as stored | 200 with the stored value; no audit row | — |
 | Concurrent saves | Two owners change the same key | Last committed write wins; both audit rows exist with their old and new values | Neither write half-applies |
-| Target is the owner | A per-person override names a company admin | 400 `NOT_AN_EMPLOYEE`; every company admin is exempt, not just the owner | — |
+| Target is the owner | A per-person override names the owner | 400 `NOT_AN_EMPLOYEE`; only the owner (`is_owner`) is exempt — non-owner admins and viewers are configurable (story 28-20) | — |
 | Target is invited or deactivated | Membership is not active | Allowed: the owner may set or clear a value before the person joins or while they are away; the row applies when they are active. The console says so beside the value | — |
 | Target is removed | Membership is removed | 404 with a plain reason; no row is written | — |
 
@@ -60,7 +60,7 @@ Every row is a decision the build and the tests must honour.
 |---|---|---|---|
 | Owner opens Settings | Owner session | Employee app tab loads; nested settings are reachable | Forbidden role is redirected with a reason, matching the other owner pages |
 | Employee opens Settings URL | Employee session | Redirected out of the console section; no settings data is fetched | — |
-| Employee profile door | Owner opens a person who is not an employee | App access block explains it is not configurable for owners | — |
+| Employee profile door | Owner opens a person who is not an employee | App access block explains it is not configurable for the owner | — |
 | Long roster | 200 employees | Search and paging keep the page fast; only the current page is read | — |
 | Save fails | Network or 5xx | The switch returns to its stored value and the error appears beside it | Retry is a user action |
 | Two tabs open in the same console | Owner changes the same value elsewhere | The stale tab shows the server value after its next load | Dirty-state guard warns before discarding |

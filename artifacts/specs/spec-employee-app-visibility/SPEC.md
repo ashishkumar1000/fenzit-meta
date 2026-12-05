@@ -81,7 +81,7 @@ An owner opens Settings, turns Payslips off for the company, then turns it on fo
 
 ## Assumptions
 
-- Owner means the `company_admin` membership role; platform staff hold no company and only read the audit trail.
+- Owner means the `company_admin` membership role; platform staff hold no company and only read the audit trail. **Amended (story 28-20):** only the one `is_owner` member is exempt from the switches; non-owner admins are tracked members and configurable like viewers (per-person overrides allowed), and the copy no longer calls every admin "the company owner".
 - Viewers are covered by the switches, but a module that inherently needs a write (Create jobs) has no effect on them.
 - Hidden means absent, matching the app's existing absent-not-disabled posture.
 - The app's boot profile read carries the resolved map, so first paint needs no extra round trip.
