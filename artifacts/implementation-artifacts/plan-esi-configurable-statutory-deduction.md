@@ -114,7 +114,7 @@ Additive: `esiEmployee`, `esiEmployer` in `src/services/resources/payrollPayslip
 ### ESI-5 — Tests — BUILT 2026-12-09 (see "Code review triage — ESI-5"; story file `story-esi-5-be-real-db-journey.md`)
 Tester mindset, requirement-first: ceiling boundary (₹21,000 vs ₹21,001) on **contract wage**, LOP never changes coverage, wage extra never changes coverage, ₹20,000 × 0.75% = ₹150.00 exactly, each rounding mode, exemption boundary (₹176 vs ₹176.01 by paid days), effective-dated switch across a month boundary, exclusions, missing IP number, override never creates eligibility, head named "ESI" rejected, payslip ESI row not rendered twice, net-floor shortfall warning, tenant isolation (cross-tenant userId), malformed config (rates <0 or >100, ceiling 0), repeated PUT idempotency, locked payslip unchanged after config edit. Add a **new real-DB ESI journey file**; do not extend the stale `payroll-journey.e2e-spec.ts` (deferred-work :1797-1819).
 
-### ESI-6 — ESIC monthly return (MC) export — separate plan (D10)
+### ESI-6 — ESIC monthly return (MC) export — BE BUILT 2026-12-09 (see "ESI-6 build and review triage" at the end); web button not built
 Starts with a spike: fetch the real ESIC sample template; confirm accepted formats (the repo's `exceljs` ^4.4.0 writes .xlsx/.csv, not legacy .xls — verify); confirm the "days" definition (likely paid days); get the numeric reason codes; ask the owner before adding any new library; settle the 500-rows-per-file split.
 
 ## Review triage (reviewer: fresh context, 2026-12-09)
@@ -210,3 +210,23 @@ Four layers ran (blind, edge-case, verification-gap, acceptance). No production 
 - Test-order coupling in the run journey: it is one sequential month-to-month story by design (stated in the file header); the config and access files restore state after each test.
 - `esi-run.e2e-spec.ts` is 374 lines (cap ~300): one sequential journey; the world setup is already extracted to `helpers/esi-run-world.ts`.
 - Tests skip silently without a real database (`IS_REAL_DB`): house idiom, same as the other real-DB suites.
+
+
+## ESI-6 build and review triage (BE only), 2026-12-09
+
+Built in fenzit-be: `GET /payroll/esi/mc-export?month=YYYY-MM` (company admin, `payroll.config`) returns a real Excel 97-2003 `.xls` (SheetJS `xlsx` 0.20.3, write-only, from the SheetJS CDN; owner approved the new dependency). Six Text columns: IP Number, IP Name, days (paid days rounded up), Total Monthly Wages (payslip `esi_wages`), reason code `0`, blank Last Working Day. Built from payslip snapshots, any month state. Left-out people are named in the `x-esi-mc-warnings` header (URI-encoded JSON; names capped at 10 then "and N more"); `x-esi-mc-rows` is the count; `Cache-Control: no-store`; the three headers are CORS-exposed.
+
+Owner decisions: file `.xls`; people with no or malformed 10-digit IP number left out and named; zero-paid-day people with an IP number are not listed but warned by name (version 1 does not guess reason codes or last working days); excluded people never listed.
+
+**Source caveat.** The layout comes from a vendor guide (payrolltool.in, reviewed Oct 2026) and the PocketHRMS docs, not from the portal's own "Sample MC Excel Template". Before the first real filing, download the portal's template and compare the headers, the order and the reason codes.
+
+**Fixed after review:** payslip read is paged (PostgREST 1000-row cap) and id lookups are chunked at 100; warnings header capped; `no-store`; Text number format asserted (`z = '@'`) and the sixth column asserted; vacuous e2e assertion replaced; warning names asserted; missing-month 422; CORS spec title.
+
+**Consciously accepted**
+- IP number and exclusion are read live, not from the payslip snapshot: editing an IP number after the run changes the file. Wanted for a filing (the portal needs the current number); stated here.
+- `xlsx` is a CDN tarball with no integrity hash (fenzit-be has no committed lockfile): write-only use, pinned to a version past the known CVEs.
+- Blank Last Working Day cells may be dropped by the BIFF8 writer: harmless to the portal; the sixth header is asserted.
+- `Number(esi_wages)` NaN guard: the column is NOT NULL numeric, unreachable.
+- Over 500 people: only a warning, no split; the 500-row limit is unverified (D10 spike).
+- "Nobody insured" 422 and the zero-day warning have unit coverage, not an e2e case.
+- Local note: `bun add` on a repo with no lockfile re-resolved the whole tree and broke jest on ESM-only packages (pdfkit/fontkit, path-to-regexp). Fixed locally by pinning pdfmake 0.3.11 and removing the nested `@fastify/middie` path-to-regexp. A fresh install may resolve newer versions; nothing in `package.json` changed except the `xlsx` line.
