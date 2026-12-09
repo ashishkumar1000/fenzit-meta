@@ -224,7 +224,7 @@
     number, wage-rate break-up via components, total attendance paid days / days worked,
     overtime ₹0.00, gross wages payable, deductions PF / ESI / others, net wages paid) plus
     product extras (employee code, PAN, date of joining, slip number, payment date); the ESI
-    line renders the admin-head value or ₹0.00 — no ESI computation; missing PAN renders blank
+    line renders the system-computed ESI employee share or ₹0.00 (ESI is configured in Government Rules, owner decision D3); missing PAN renders blank
     with an admin-visible warning, never a fabricated value. PDF rides the existing report
     pipeline (request → worker → pdfmake → R2 → presigned URL). Payslip visibility: admin
     previews pre-lock; employee-visible only after the month is locked; access is
