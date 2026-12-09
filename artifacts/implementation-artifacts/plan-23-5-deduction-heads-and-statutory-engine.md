@@ -108,3 +108,18 @@ The story text's "a 2026-09 run resolves ₹15,000 (PF 1,800.00)" is asserted he
 **Deferred** (ledgered in deferred-work.md): empty-string UAN/PF-account data hygiene (23-1 employment save); roundMoney epsilon-comment overclaim (shipped 23-3 code).
 
 **Verification after all patches:** 267/267 payroll unit tests (11 suites), 42/42 journey legs (real DB), typecheck clean, eslint clean on touched files, full suite at baseline reds only (sync/users 6). Story-6 handoff notes: everMember derivation lives inline in pf-exclusion.service (export it when the run engine consumes it); resolveEffective tie rule is last-in-array-wins (documented in effective-dating.ts).
+
+### 2026-12-09 — row actions: edit, resume, delete (owner request on the merged Deductions tab)
+
+The Deductions tab's head table now carries per-row icon actions instead of a lone "Stop" link, and the BE grew the verbs those actions need rather than reusing create-or-replace as a workaround:
+
+- `PUT /payroll/deduction-heads/:headId` — edit one saved revision in place (`PatchDeductionHeadDto`: kind, amount, basis). The name and effective date identify the revision and are not accepted. An edit that changes nothing writes nothing and audits nothing. Audit: `payroll.head_updated` with `previous` and `saved` figures.
+- `PUT /payroll/deduction-heads/:headId/resume` — set a retired revision active again. Idempotent for an already active revision (no write, no audit). Audit: `payroll.head_resumed`.
+- `DELETE /payroll/deduction-heads/:headId?confirm=true` — remove one dated revision. Effective-dated history means an older same-name revision governs again from its own date (only while that revision is active — the resolver never falls back to a retired one, which the dialog now says); settled payslips keep their stored amounts. Audit: `payroll.head_deleted` with the row snapshot.
+- `PUT /payroll/deduction-heads/:headId/deactivate` keeps its row and is the safe retirement; the console offers it as **Stop** beside Edit and Delete (owner asked for the stop action back).
+- `DELETE` requires `?confirm=true` at the API, matching the deactivate route's explicit confirm.
+- The "a head cannot be named ESI" refusal now points at the Deductions tab's ESI card instead of the retired Government Rules tab.
+
+Web: `HeadForm` takes an optional head and prefills; edit mode locks the name and start date (read-only rows + hidden inputs) and saves through `head-update`; delete posts `head-delete` behind the confirm checkbox; resume posts `head-resume` from the row. Icon-only actions carry `aria-label`/`title` ("Edit <name>", "Resume <name>", "Delete <name>"). `AuditPanel` labels/details cover the three actions; the delete dialog warns when an older revision of the same name will apply again.
+
+Tests: BE service spec (edit normalises and audits, no-op edit, figure refusal before any read, unknown id 404, resume + idempotent resume + 404, delete snapshot audit + 404 + 500, no-tenant 400); e2e journey (edit → resume → delete leg, second delete 404, audit count 7, staff 403 on all four write routes). Web page tests (flat edit, percent edit with basis, refusal shown verbatim, resume route, delete confirm gate, older-revision hint). Verified: BE payroll suites 796/796, web full suite 2,615/2,615 (later re-run after the review patches), typecheck and lint clean both repos.

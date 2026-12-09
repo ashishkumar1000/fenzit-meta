@@ -1,5 +1,5 @@
 ---
-status: building (owner go-ahead 2026-12-09); ESI-0, ESI-1, ESI-2a, ESI-2b built in fenzit-be (uncommitted, awaiting code review); ESI-3 built in fenzit-web (uncommitted; owner browser check passed); ESI-4 built + reviewed in fenzit-app (committed a661ed7)
+status: ESI-0/1/2a/2b/3 shipped 2026-12-09 (fenzit-be 69f4e94, fenzit-web 60fd7a2); ESI-4 committed in fenzit-app a661ed7; ESI-5 + ESI-6 BE shipped (971666b, 845694e)
 baseline_commit: TBD  # record fenzit-be / fenzit-web / fenzit-app HEADs when building starts
 context:
   - artifacts/implementation-artifacts/plan-23-5-deduction-heads-and-statutory-engine.md
@@ -266,7 +266,7 @@ Four lenses (blind, edge-case, verification-gap, intent alignment). Findings tri
 **Fixed in the change**
 - Owner feedback (round 2, 2026-12-09): the section cards were compacted (icon and title on one line, smaller padding/glyph/badge, one-line footer); "Editing Now" and "Turned Off" were removed as labels — the selected card is the blue one with the notch, and a section whose deductions are all off simply recedes; the copy is plain English ("Your own deductions", "Showing below"); the "Active Section" wording is gone.
 - Owner feedback: the rules table and its sentence are hidden while ESI is off; both PF and ESI now carry an Enabled/Disabled tag beside the title; the chip reads "ESI rules and settings"; the Government Rules tab is merged into Deductions as two leave-settings-style section cards ("Statutory Deductions" + "Non-Statutory Deductions", Editing Now / Click to Edit, summary + chip, footer switch, notch), with `?tab=statutory` aliasing to the merged tab.
-- Effective dating matches the engine: `esiPolicyForMonth` compares against the salary month's first day, a first switch save dates the current month start (not today), a scheduled future revision is labelled "scheduled" instead of "in force", the dialog shows "In force today", and the date hint shows the resolved month start (a 19 Dec date reads 1 Jan).
+- Effective dating matches the engine: `esiPolicyForMonth` compares against the salary month's first day, every save (first switch, later switch, rules dialog) is stored at the resolved month start, a scheduled future revision is labelled "scheduled" instead of "in force", and the dialog shows "In force today" plus "Scheduled from".
 - The switch saves the defaults when no revision has started; it never borrows a scheduled future revision's figures.
 - The rules dialog locks Esc, backdrop and the close button while its save posts, so a refusal cannot land in a closed box.
 - The ESI number field no longer truncates a long paste at ten digits; the inline error and the disabled Save surface it instead.
@@ -286,3 +286,30 @@ Four lenses (blind, edge-case, verification-gap, intent alignment). Findings tri
 - The roster markup mirrors the PF roster: ESI-3 was scoped to a new section without refactoring the shipped PF panel; a shared roster is a later refactor, not this story.
 - `AdminPayrollPage.esi.test.tsx` is a single sequential page suite (about 520 lines) and `EsiExclusionSection.tsx` is 308 lines: the same acceptance as the ESI-5 journey file.
 - `AdminEmployeeProfilePage.test.tsx` is flaky in this environment (the employment read sometimes misses the 5-second test budget); it is pre-existing and unrelated to ESI. The suite passed on rerun; the only ESI change there is the copy-all fixture/assertion.
+
+## Final delta review — head row actions + the quick review's open findings, 2026-12-09
+
+Three lenses on the delta (BMAD edge-case-hunter, BMAD verification-gap, ponytail) plus a fresh-context quick review of the whole ESI diff. Findings triaged below; all patches applied before the commit.
+
+**Fixed**
+- The rules dialog now **saves** the date the run will use: `esiDraftToBody` resolves a mid-month pick to the next month's first day via `esiEffectiveStart` (a 19 Dec pick is stored as 1 Jan), so the card, the history and the audit all name the date the engine applies. Test: mid-month dating in `esiForm.test.ts`.
+- The company switch now dates **this month's start**, not the revision it is leaving. Turning ESI off in December no longer rewrites the September revision; the September policy keeps its history and a December row records the change. Test updated in `AdminPayrollPage.esi.test.tsx`.
+- A scheduled revision is named while one is in force ("New rules are scheduled from …"), the card and the dialog prefill the **earliest** upcoming revision (not the furthest), and the dialog gains a "Scheduled from" row beside "In force today".
+- The ESI number's inline error waits until the field is left (a `TextInput` `onBlur` prop); the save guard still refuses a partial number. Tests updated in `EsiNumberField.test.tsx` and `AdminEmployeesPage.employment.test.tsx`.
+- The "a head cannot be named ESI" refusal points at the Deductions tab's ESI card, not the retired Government Rules tab.
+- Comment drift fixed (`EmploymentForm` field count, `EsiSection`/`EsiExclusionSection`/`StatutoryPanel` tab names, a CSS comment with no rule).
+- Delete's warning tells the truth: the nearest older revision is named only when it is **active** (the resolver never falls back to a retired one), a newer revision gets "Months before … will no longer deduct it", and otherwise "No rule with this name will apply". Tests: the older-active hint and the older-stopped case.
+- Row actions are labelled with the start date (`Edit Professional tax from 2026-11-01`), so two revisions of one name are distinguishable to assistive tech.
+- **Stop is back** (owner: "i cannot see stop action"): active rows show Edit, Stop and Delete; stopped rows show Resume and Delete. Stop keeps the dated row and posts the BE's confirm-guarded deactivate; the panel comment and the web test that pinned the stop flow are restored.
+- Delete is confirm-guarded end to end: the web action refuses `head-delete` without the checkbox, and the BE `DELETE …/:headId` requires `?confirm=true` (422 otherwise) like the sibling deactivate route.
+- Edit and resume answer 404 (not 500) when the row vanishes between the read and the write.
+- The audit line for an edit shows both figures (`₹200.00 → ₹250.00`), which is why the BE stores `previous`.
+
+**Verification added after review**
+- BE unit: delete-without-confirm 422 before any query, edit/resume vanished-row 404, edit/resume write-failure 500 without DB text and with no audit, edit read-failure 500 (61 cases in the heads spec).
+- BE e2e: two dated revisions of one name — delete the newer, the older survives with its amount; DELETE without confirm 422; another company's owner gets 404 on edit, resume and delete; staff 403 on all four head write routes; audit count reconciled to 9.
+- Web: stop (confirm gate + request), edit flat/percent, edit refusal verbatim, resume, delete confirm gate, older-active hint, older-stopped hint, audit labels/details for updated/resumed/deleted.
+
+**Consciously accepted**
+- Delete removes the dated row while Stop keeps it; both are offered because the owner asked for delete and the stop path is the safe, resumable retirement. The BE keeps both verbs for API clients.
+- The override surface still does not show ESI coverage (D5's "stored but ignored" case): out of ESI-3's scope; recorded for the runs-tab follow-up.
