@@ -42,12 +42,13 @@ iOS 27 proves the app starts. Only then flip the release workflow to `xcode-27`.
 |---|---|---|
 | JS behaviour unchanged | `bun run test` (376 suites / 4932 tests) | pass |
 | Typecheck | `bunx tsc --noEmit` | only 2 pre-existing test-only errors |
-| Pods resolve on 0.88 | CI `pod install` (xcode-27) | pending |
-| Archive on current toolchain | `ios-release.yml` on `macos-26` | pending |
-| **Launch under iOS 27 SDK** | `ios-sdk-verify.yml` runner `xcode-27` | pending |
-| Archive under Xcode 27 | `ios-release.yml` after runner flip | pending |
-| Android unaffected | `android-release.yml` on `main` (publish stays gated) | pending |
-| Push / deep link / maps / splash on a real device | owner device pass after TestFlight build | pending |
+| Pods resolve on 0.88 | CI `pod install` (xcode-27) | pass (runs 46881395508, 46910158133) |
+| Archive on current toolchain | `ios-release.yml` on `macos-26` | superseded by the `xcode-27` archive below |
+| **Launch under iOS 27 SDK** | `ios-sdk-verify.yml` runner `xcode-27` | pass (runs 46881395508, 46881377285) |
+| Archive + sign + export under Xcode 27 | `ios-release.yml` from `release` | pass (runs 46891725701 unsigned, 46910158133 signed IPA) |
+| Android unaffected | `android-release.yml` on `main` (publish stays gated) | pass (run 46870621088, APKs + AAB) |
+| Ship 1.4.12 to TestFlight | `ios-release.yml` from `release` | pass — build 10412 processed, Ready to Submit (run 46910158133) |
+| Push / deep link / maps / splash on a real device | owner device pass on TestFlight build 10412 | pending |
 
 ## Order
 
@@ -87,3 +88,82 @@ through TestFlight without the owner-approved environment gate.
 - **Archive signing is blocked by an Apple account certificate limit**, not by
   this migration: see `deferred-work.md`. Device compile is proven unsigned in
   `ios-sdk-verify.yml` instead.
+
+- **RNFB messaging crashes a scene-based app at launch.** 26.4.1 sends
+  `-window` to the app delegate unguarded on
+  `UIApplicationDidFinishLaunchingNotification`; the template's `AppDelegate`
+  has no window, so launch dies with `unrecognized selector`. Fixed by keeping
+  a mirrored `window` on `AppDelegate` (documented compatibility bridge); see
+  `deferred-work.md` for removal. reanimated 4.8.0 guards the same pattern.
+- **Launch failures are diagnosed by evidence, not guesses:** the verify step
+  now records the built Info.plist manifest, the bundle contents, the
+  unfiltered app/system log, simulator crash reports, and a
+  `--console-pty` relaunch when liveness fails.
+
+### Upstream check on the RNFB crash (2026-12-02)
+
+- `RNFBMessaging+NSNotificationCenter.m` sends `-window` to the app delegate
+  without `respondsToSelector`; upstream issue **#8796** describes exactly this
+  and the RN 0.88 template's window-less `AppDelegate`.
+- The guard shipped in **27.1.1** ("messaging, ios: guard AppDelegate window
+  access for UIScene apps"), *not* in 26.4.2 — checked the v26.4.2 tag source.
+- 27.x is not a drop-in: SPM-only Firebase, dynamic frameworks, Kotlin 2.4 on
+  Android (`migrating-to-v27.mdx`), so the documented interim bridge
+  (`AppDelegate.window` mirrored from the scene) is used instead.
+- Independently reproduced pattern in other libraries (background-geolocation
+  #2675); reanimated 4.8.0 already guards it.
+
+## Result (2026-12-02)
+
+Green on both runners at `3a11bbc`, without Firebase changes:
+
+| run | runner | outcome |
+|---|---|---|
+| [46881395508](https://github.com/ashishkumar1000/fenzit-app/actions/runs/46881395508) | `xcode-27` | all steps success |
+| [46881377285](https://github.com/ashishkumar1000/fenzit-app/actions/runs/46881377285) | `macos-26` | all steps success |
+
+Evidence: unsigned `iphoneos` Release build compiles; arm64 simulator Release
+build installs; the launched process has a numeric PID 30 s later; the
+screenshot shows the real onboarding screen (JS booted, splash hidden, React
+rendering); no `UIScene life cycle is required` line; zero crash reports.
+
+`ios-release.yml` moved both jobs to `xcode-27` at `b9850df`. The signed
+archive still cannot be proven here: Apple's account is at its distribution
+certificate cap (`Choose a certificate to revoke`), which is independent of
+this migration — see `deferred-work.md`. Owner device pass (ios27-4) remains.
+
+### Release archive on xcode-27 (2026-12-02)
+
+Dispatched `ios-release.yml` at `b9850df` (run
+[46891725701](https://github.com/ashishkumar1000/fenzit-app/actions/runs/46891725701)).
+Pods, tests and version gates pass on the new runner; `Archive` fails only with
+`Choose a certificate to revoke. Your account has reached the maximum number of
+certificates.` and the resulting missing `com.fenzit` profile. No other error on
+the iOS 27 toolchain, so the remaining blocker is the Apple account certificate
+cap, not the migration.
+
+## 1.4.12 on TestFlight (2026-12-02)
+
+Dispatched `ios-release.yml` on `release` at `e1c64ff` (run
+[46910158133](https://github.com/ashishkumar1000/fenzit-app/actions/runs/46910158133)):
+`Archive App Store IPA` green through Import distribution certificate → Archive
+→ Export, then `Publish to TestFlight (beta)` green — uploaded, waited for
+processing, set the changelog from `release-notes/1.4.12.txt`, and fastlane
+reported success. The TestFlight job sat queued for a macOS runner for ~36 min
+(15:45 → 16:21 UTC); nothing failed.
+
+App Store Connect, TestFlight → iOS, checked directly:
+
+| Field | Value |
+|---|---|
+| Build upload | Version 1.4.12, Build 10412 — **Complete**, created 2 Dec 2026 9:54 PM |
+| Build status | **Ready to Submit**, expires in 90 days (no installs/crashes yet) |
+| What to Test | set, 465 chars (same release notes text) |
+| Groups / individual testers | **0 / 0 — none added** |
+
+**Caveat: the build is not installable yet.** `pilot upload` has no `--groups`
+argument here, so its "Successfully distributed build to Internal testers" line
+is cosmetic; ASC shows no group attached. TestFlight also has no groups on this
+app, and the page still invites "create a group and invite testers". For the
+owner device pass (ios27-4), create an internal group (or add an individual
+tester) on build 10412 first, otherwise the TestFlight app will not offer it.

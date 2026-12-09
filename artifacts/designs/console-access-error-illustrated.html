@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fenzit — Access Check</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#ffffff",
+            "inverse-primary": "#b5c4ff",
+            "tertiary": "#723b00",
+            "background": "#f8f9ff",
+            "on-surface-variant": "#434654",
+            "error-container": "#ffdad6",
+            "on-secondary": "#ffffff",
+            "on-primary": "#ffffff",
+            "surface-container-highest": "#d9e3f4",
+            "on-surface": "#121c28",
+            "primary-container": "#1a56db",
+            "surface-dim": "#d1dbec",
+            "surface-container-low": "#eef4ff",
+            "primary-fixed": "#dbe1ff",
+            "on-tertiary-container": "#ffd5b6",
+            "surface-tint": "#1353d8",
+            "surface-container": "#e5eeff",
+            "on-background": "#121c28",
+            "outline-variant": "#c3c5d7",
+            "on-secondary-container": "#007354",
+            "secondary": "#006c4f",
+            "surface-container-high": "#dfe9fa",
+            "tertiary-fixed-dim": "#ffb77d",
+            "on-tertiary-fixed": "#2f1500",
+            "on-secondary-fixed": "#002116",
+            "inverse-surface": "#27313e",
+            "secondary-fixed-dim": "#69dbb0",
+            "on-error": "#ffffff",
+            "secondary-container": "#86f8cb",
+            "tertiary-container": "#954f00",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed-variant": "#00513b",
+            "secondary-fixed": "#86f8cb",
+            "surface-variant": "#d9e3f4",
+            "inverse-on-surface": "#eaf1ff",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#00174d",
+            "surface-bright": "#f8f9ff",
+            "on-primary-fixed-variant": "#003dab",
+            "outline": "#737686",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed": "#ffdcc3",
+            "primary": "#003fb1",
+            "on-primary-container": "#d4dcff",
+            "primary-fixed-dim": "#b5c4ff",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "surface": "#f8f9ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "gutter": "1rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Inter"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-md": ["Inter"],
+            "body-sm": ["Inter"],
+            "title-md": ["Inter"],
+            "title-sm": ["Inter"],
+            "headline-sm": ["Inter"],
+            "label-sm": ["Inter"],
+            "title-lg": ["Inter"],
+            "headline-lg-mobile": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "label-md": ["12px", { lineHeight: "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }],
+            "title-sm": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { lineHeight: "14px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-background text-on-background flex flex-col font-body-md antialiased">
+<!-- Slim Top Navigation Bar -->
+<header class="docked full-width top-0 bg-surface-container-lowest border-b border-outline-variant flex items-center justify-between w-full px-6 h-14">
+<a class="flex items-center gap-2 focus:outline-none" href="#">
+<span class="material-symbols-outlined text-primary-container text-[22px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="text-title-lg font-title-lg text-on-surface tracking-tight font-bold">Fenzit</span>
+</a>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex items-center justify-center p-4 sm:p-6">
+<div class="w-full max-w-[760px] bg-surface-container-lowest border border-outline-variant rounded-[20px] shadow-sm overflow-hidden flex flex-col md:flex-row">
+<!-- Left Column: Illustration Panel -->
+<div class="md:w-[42%] bg-surface-container-low p-6 sm:p-8 flex items-center justify-center">
+<img alt="Illustration of a doodle character beside a disconnected smartphone" class="w-full max-w-[260px] h-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACDpYsuTvbZ7SF6cd7g5Lst_lgb1Xu6Q5nSovVHiGRkNxAHKx9yv9uZirOTOCJtN2xDIpn-OTgZ411ddPW6HCeG01Yg8VwTHJAlCT2sGs7FCk13lQuJ-BXhPE4NhZXRQ5UmIV2tRVq3Ga6ofgXifuzvLMcxiq3Nk5LEoz9nH4ioqjdjOvAKSBXjFnDuDVvINCbwLcarz-dTakzRPABvEjs4C_ViBsrSTftbcI0r7DqntUERmjUpvpj99VIW1aY63s"/>
+</div>
+<!-- Right Column: Recovery Copy & Actions -->
+<div class="md:w-[58%] p-6 sm:p-8 md:p-10 flex flex-col justify-center">
+<!-- Status Pill Badge -->
+<div class="inline-flex items-center gap-1.5 self-start px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant mb-4">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+<span class="font-label-md text-label-md text-on-surface-variant">Access check</span>
+</div>
+<!-- Heading -->
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">
+          We couldn't check your access
+        </h1>
+<!-- Body Copy -->
+<p class="font-body-md text-body-md text-on-surface-variant mb-5">
+          We could not check your access. Please check your internet connection and try again.
+        </p>
+<!-- Quiet Hints -->
+<ul class="space-y-2.5 mb-6">
+<li class="flex items-center gap-2.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-outline">wifi</span>
+<span>Check that Wi-Fi or mobile data is on.</span>
+</li>
+<li class="flex items-center gap-2.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-outline">verified_user</span>
+<span>You stay signed in while you retry.</span>
+</li>
+</ul>
+<!-- Primary & Ghost Actions -->
+<div class="flex flex-col gap-2.5 mb-6">
+<button class="w-full h-10 px-4 rounded-lg bg-primary-container text-on-primary font-title-sm text-title-sm flex items-center justify-center gap-2 hover:bg-primary transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-primary-fixed" onclick="window.location.reload()" type="button">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+<span>Try Again</span>
+</button>
+<button class="w-full h-9 px-4 rounded-lg bg-transparent text-on-surface-variant font-title-sm text-title-sm flex items-center justify-center gap-1.5 hover:bg-surface-container-low hover:text-primary transition-colors duration-150 focus:outline-none" type="button">
+<span>Log in again</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Divider -->
+<hr class="border-t border-outline-variant mb-5"/>
+<!-- Support Row & Safety Note -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary-container">call</span>
+<span>Still not working? Call <a class="font-semibold text-primary-container hover:underline" href="tel:+919279230451">+91 92792 30451</a></span>
+</div>
+<p class="font-label-sm text-label-sm text-outline">
+            Your data is safe — nothing was changed.
+          </p>
+</div>
+</div>
+</div>
+</main>
+</body></html>
