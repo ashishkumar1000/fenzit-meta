@@ -1,5 +1,5 @@
 ---
-status: building (owner go-ahead 2026-12-09); ESI-0, ESI-1, ESI-2a, ESI-2b built in fenzit-be (uncommitted, awaiting code review)
+status: building (owner go-ahead 2026-12-09); ESI-0, ESI-1, ESI-2a, ESI-2b built in fenzit-be (uncommitted, awaiting code review); ESI-3 built in fenzit-web (uncommitted; owner browser check passed); ESI-4 built + reviewed in fenzit-app (committed a661ed7)
 baseline_commit: TBD  # record fenzit-be / fenzit-web / fenzit-app HEADs when building starts
 context:
   - artifacts/implementation-artifacts/plan-23-5-deduction-heads-and-statutory-engine.md
@@ -101,15 +101,20 @@ Run `bmad-spec` to amend `SPEC.md:56` and `:116` and `stories.yaml:225-227` ("no
 - `payslip.template.ts`: **delete the name-match fallback**, read `esi_employee`; add `esi_employee` to `COLUMN_RENDERED_SOURCES` (:172) so it does not render twice under "others". `payslip.data.ts`, `payroll-payslips.service.ts` select lists and DTOs expose `esiEmployee`, `esiEmployer`.
 - Honest scope note: the repo has no run-totals or CTC surface for employer PF either; ESI employer share is stored on the payslip and exposed on the payslip API only, like `pf_employer`.
 
-### ESI-3 — Web settings (fenzit-web) — M
-- "ESI Deduction" section beside PF in the Government Rules tab: toggle; **Rules & Coverage dialog** (government defaults pre-filled, every field editable, "Reset to default", effective-from date; text states that changes apply from the next month start, and that coverage is checked every month); **Manage exclusions** dialog (search, scope filter, count pill, locked rows "Missing ESI number").
-- New `EsiSection.tsx` and `EsiExclusionSection.tsx`; do not grow `StatutoryPanel.tsx` (578 lines). Data layer additions in `payrollApi.ts`, `payrollViews.ts`, `payrollLoaders.ts`, `payrollAction.ts`; audit labels in `AuditPanel.tsx`; `OverrideDialog.tsx` gains ESI.
-- ESI number field as a small extracted component (do not grow `EmploymentForm.tsx`, 496 lines), with a hint ("ESI is deducted only when…").
-- Plain English, "Employee" not "Technician"; skeleton, error and empty states; network timeout/offline handled. Per CLAUDE.md, web UI work: retrieve modern-web-guidance guides at build-plan time for dialogs/forms/tables and record the IDs.
-- ESI number masking on the payroll sheet: deferred-work :1690 owns PAN/PF/UAN masking; ESI number is a fourth identifier — mask it consistently or record acceptance at build time.
+### ESI-3 — Web settings (fenzit-web) — M — BUILT 2026-12-09 (uncommitted, awaiting review + owner consent)
+- "ESI Deduction" section beside PF in the Government Rules tab — **merged into the Deductions tab by owner request (2026-12-09)**, presented in the leave-settings master-detail idiom: two compact section cards ("Statutory Deductions", "Non-Statutory Deductions") with the tile icon and title on one line, a plain summary + rule chip, and a Showing below / Switch-to footer (the unselected card keeps "Click to Edit"; the selected card has no badge, only the border, notch and footer arrow). A section whose deductions are all off recedes as a whole (no "Turned Off" label); it stays clickable, because that is how it comes back. The retired `?tab=statutory` address resolves to Deductions so old links still land. Each statute card title carries an Enabled/Disabled tag (`StatuteStateChip`, shared with PF); the toggle; the six rules and the in-force/scheduled date shown **only while ESI is on**; **Rules & Coverage dialog** (government defaults pre-filled, every field editable, "Reset to default", effective-from date; text states that changes apply from the next month start, and that coverage is checked every month); **Manage exclusions** dialog (search, scope filter, count pill, locked rows "Missing ESI number").
+- New `EsiSection.tsx` (card + toggle + dialog shell), `EsiRulesForm.tsx` (the editor), `EsiExclusionSection.tsx` (roster), `esiExclusionCopy.ts` (filter/empty-state copy), `StatuteStateChip.tsx` (the shared Enabled/Disabled tag) and `DeductionSections.tsx` (the merged tab's two sections); `StatutoryPanel.tsx` grew only by the chip + heading level. Data layer: `payrollApi.ts` (`fetchEsiConfig`, `saveEsiConfig`, `fetchEsiExclusions`, `saveEsiExclusion`), `payrollViews.ts` (ESI views + `esiNumber` on `EmploymentView`), `payrollLoaders.ts` (the Deductions tab fetches the heads and the statutory data; `statutory` is an alias), `payrollAction.ts` (`esi-config-save`, `esi-exclusions-save`), shared `esiForm.ts` (checks + wire body), `AuditPanel.tsx` labels/details, `OverrideDialog.tsx` + `payrollRunAction.ts` accept `esi_employee`, and the import review screen gained the ESI column.
+- ESI number: small extracted `EsiNumberField.tsx` (10-digit check, hint "ESI is deducted only when the employee has an ESI number and is covered."), rendered in `EmploymentForm.tsx` without growing its body; contract snapshot copied from fenzit-be and `bun run sync:employment-contract` regenerated. Shown on the master record and the self payroll sheet.
+- Modern Web Guidance (2026-12-09, `bunx modern-web-guidance@latest`): guide IDs **`dialog`**, **`forms`**, **`validate-input-after-interaction`**. Applied: native modal `<dialog>` with `showModal`, no hand-rolled focus trap, `overscroll-behavior` containment, first field focused after open, inline validation after submit/blur, `aria-invalid` + `aria-describedby`, 16px controls and 44px targets.
+- ESI number masking on the payroll sheet: **consciously accepted, not masked** — PAN/PF/UAN are already shown verbatim there by owner choice (deferred-work :1690), and ESI is a fourth identifier on the same read-only sheet, so masking only ESI would be inconsistent. :1690 still owns the masking decision for all of them.
+- Browser check 2026-12-09 (local dev, live data): card shows the government defaults with ESI off; rules dialog pre-fills every field, reset restores them, a 150% share shows the inline error and sends nothing, an unchanged save writes one dated row and shows "ESI settings saved."; exclusions roster locks every employee with no ESI number, the "With ESI number" filter shows the honest empty state; employment form shows the ESI field and blocks Save on 9 digits. No console errors.
+- Browser re-check after the owner's feedback (2026-12-09): the merged Deductions tab shows two compact section cards in the leave-settings style — Statutory (PF + ESI, both with an Enabled/Disabled tag) and Non-Statutory (the existing heads) — with the icon and title on one line, a one-click switch, the active card's notch, and a greyed state when everything in that section is off; with ESI off only the switch and tag remain; the rules dialog still opens from "ESI rules and settings". No console errors.
 
-### ESI-4 — App payslip fields (fenzit-app) — S
+
+### ESI-4 — App payslip fields (fenzit-app) — S — DONE 2026-12-09
 Additive: `esiEmployee`, `esiEmployer` in `src/services/resources/payrollPayslips.ts` (:121) and `payslipModel.ts` ("ESI — employee share" row, hidden when 0 and not covered), with the four existing payslip tests updated. Deploys after BE.
+
+Built: the type pair (the service pins a missing pair to 0 at the wire boundary — an older BE omits them); `deductionLabel` maps `esi_employee`; `deductionRows()` drops a zero-amount `esi_employee` line because the BE's net-floor emits that line on **every** slip (0 when not covered / exempt / no IP number), so the row would otherwise read "₹0". Employer share stays typed only. Four payslip fixtures + a service test + model tests; bun fmt clean, tsc only pre-existing unrelated errors, lint clean on touched paths, payslip + service suites 6/121 green, full suite 387/5,107 green. Committed + pushed: fenzit-app `a661ed7`.
 
 ### ESI-5 — Tests — BUILT 2026-12-09 (see "Code review triage — ESI-5"; story file `story-esi-5-be-real-db-journey.md`)
 Tester mindset, requirement-first: ceiling boundary (₹21,000 vs ₹21,001) on **contract wage**, LOP never changes coverage, wage extra never changes coverage, ₹20,000 × 0.75% = ₹150.00 exactly, each rounding mode, exemption boundary (₹176 vs ₹176.01 by paid days), effective-dated switch across a month boundary, exclusions, missing IP number, override never creates eligibility, head named "ESI" rejected, payslip ESI row not rendered twice, net-floor shortfall warning, tenant isolation (cross-tenant userId), malformed config (rates <0 or >100, ceiling 0), repeated PUT idempotency, locked payslip unchanged after config edit. Add a **new real-DB ESI journey file**; do not extend the stale `payroll-journey.e2e-spec.ts` (deferred-work :1797-1819).
@@ -212,8 +217,31 @@ Four layers ran (blind, edge-case, verification-gap, acceptance). No production 
 - Tests skip silently without a real database (`IS_REAL_DB`): house idiom, same as the other real-DB suites.
 
 
-## ESI-6 build and review triage (BE only), 2026-12-09
+## Code review triage — ESI-4 (app payslip), 2026-12-09
 
+Five lenses (blind hunter, edge case, verification gap, intent alignment, plan conformance). The headline finding was found independently by four of them and is fixed: the BE's net-floor emits `{ source: "esi_employee", amount: 0 }` on **every** slip (`payroll-run-engine.service.ts` stores the lines verbatim), so the app would have printed "ESI — employee share ₹0" for every not-covered, exempt, over-ceiling or ESI-off employee — exactly what the story forbids. Its tests passed only because the fixture omitted the line the wire always sends.
+
+**Fixed in the change**
+- `deductionRows()` in `payslipModel.ts` drops a zero-amount `esi_employee` line; the screen renders the filtered list (and the "No deductions this month." branch follows it). Rule chosen: ESI only — zero `pf_employee`/`tds` rows are pre-existing behaviour and out of this story's scope (see accepted below).
+- The doc comments no longer claim a BE behaviour that is false: the deduction-line comment now states that `pf_employee`, `esi_employee` and `tds` are emitted on every slip (0 = "nothing deducted"), and the model comment says the BE sends the line at 0.
+- The "older backend" promise is now real code: `withEsiShares()` pins a missing/null `esiEmployee`/`esiEmployer` to 0 at the wire boundary in both `/me` reads, with a new `payrollPayslips.test.ts` (present values pass through, missing and null pin to 0, list pins row by row, empty stays empty).
+- The ESI screen fixture now matches the wire: the base detail fixture carries `esi_employee: 0` and `tds: 0` lines, and the ESI cases build their own consistent figures. The positive case sets a BE total (₹2,100) that deliberately differs from the row sum (₹2,050) and asserts the hero net pay, so a client-side recompute would fail.
+- New cases: a zero-amount ESI line shows no ESI row while PF and the BE total still render; an ESI figure with no line never invents a row; `deductionRows` unit cases (zero dropped, positive kept, other zero lines untouched, order kept, input not mutated); condition-free removal of the `esi_employer` assertion in the unknown-token test so no raw employer token is enshrined as expected copy.
+- Removed a pre-existing unused `TechnicianRootStackParamList` import in `PayslipsScreen.test.tsx` (the only lint error in a touched file).
+
+**Consciously accepted (reason)**
+- Zero `pf_employee` / `tds` rows still render on the payslip: pre-existing surface behaviour, unchanged by this story, and the story scopes the "no zero row" rule to ESI. If owners want all-zero statutory rows hidden, that is one deliberate follow-up for the whole card, not an ESI-only edit.
+- App label "ESI — employee share" vs the PDF's "ESI": the story dictates the app's wording, and it matches the existing PF row ("PF — employee share" vs the PDF's "Employee PF contribution"). Internally consistent; the two documents' vocabularies stay as they are.
+- `esiEmployee`/`esiEmployer` are declared required: the DTO serves them after the BE deploy, the service pins the older-BE case at the boundary, and the screen never reads them (rows come from `deductionLines`). Documented on the fields.
+- An ESI figure with no line is shown as-is, never repaired or turned into a row: the app displays BE numbers only, and a column/line mismatch is a BE defect to fix there.
+- Exact-token matching in `deductionLabel` (no case/whitespace normalisation): the stored `source` is the raw lower-case token the BE writes, same idiom as `pf_employee` and `head:`.
+- `PayslipDetailScreen.test.tsx` is ~520 lines against the ~300 guide (430 before this story): it was already over, the three ESI cases are screen-composition acceptance cases the story names explicitly, and the wire-shape logic now has its own unit tests in `payslipModel.test.ts`.
+- Release-note line for the employee payslip ESI row: not written here because no release cycle/version bump is declared; it is owed in `release-notes/<version>.txt` at the next app release (CLAUDE.md release-notes rule).
+
+**Owned by a story**
+- Nothing. The canvas/PDF divergence for non-covered employees (PDF always prints an ESI row at ₹0.00, app prints none) is the contract this story sets, not a defect.
+
+## ESI-6 build and review triage (BE only), 2026-12-09
 Built in fenzit-be: `GET /payroll/esi/mc-export?month=YYYY-MM` (company admin, `payroll.config`) returns a real Excel 97-2003 `.xls` (SheetJS `xlsx` 0.20.3, write-only, from the SheetJS CDN; owner approved the new dependency). Six Text columns: IP Number, IP Name, days (paid days rounded up), Total Monthly Wages (payslip `esi_wages`), reason code `0`, blank Last Working Day. Built from payslip snapshots, any month state. Left-out people are named in the `x-esi-mc-warnings` header (URI-encoded JSON; names capped at 10 then "and N more"); `x-esi-mc-rows` is the count; `Cache-Control: no-store`; the three headers are CORS-exposed.
 
 Owner decisions: file `.xls`; people with no or malformed 10-digit IP number left out and named; zero-paid-day people with an IP number are not listed but warned by name (version 1 does not guess reason codes or last working days); excluded people never listed.
@@ -230,3 +258,31 @@ Owner decisions: file `.xls`; people with no or malformed 10-digit IP number lef
 - Over 500 people: only a warning, no split; the 500-row limit is unverified (D10 spike).
 - "Nobody insured" 422 and the zero-day warning have unit coverage, not an e2e case.
 - Local note: `bun add` on a repo with no lockfile re-resolved the whole tree and broke jest on ESM-only packages (pdfkit/fontkit, path-to-regexp). Fixed locally by pinning pdfmake 0.3.11 and removing the nested `@fastify/middie` path-to-regexp. A fresh install may resolve newer versions; nothing in `package.json` changed except the `xlsx` line.
+
+## Code review triage — WEB (ESI-3, fenzit-web), 2026-12-09
+
+Four lenses (blind, edge-case, verification-gap, intent alignment). Findings triaged against the plan and the shipped code. The owner's browser feedback landed during the review and is folded in as fixed.
+
+**Fixed in the change**
+- Owner feedback (round 2, 2026-12-09): the section cards were compacted (icon and title on one line, smaller padding/glyph/badge, one-line footer); "Editing Now" and "Turned Off" were removed as labels — the selected card is the blue one with the notch, and a section whose deductions are all off simply recedes; the copy is plain English ("Your own deductions", "Showing below"); the "Active Section" wording is gone.
+- Owner feedback: the rules table and its sentence are hidden while ESI is off; both PF and ESI now carry an Enabled/Disabled tag beside the title; the chip reads "ESI rules and settings"; the Government Rules tab is merged into Deductions as two leave-settings-style section cards ("Statutory Deductions" + "Non-Statutory Deductions", Editing Now / Click to Edit, summary + chip, footer switch, notch), with `?tab=statutory` aliasing to the merged tab.
+- Effective dating matches the engine: `esiPolicyForMonth` compares against the salary month's first day, a first switch save dates the current month start (not today), a scheduled future revision is labelled "scheduled" instead of "in force", the dialog shows "In force today", and the date hint shows the resolved month start (a 19 Dec date reads 1 Jan).
+- The switch saves the defaults when no revision has started; it never borrows a scheduled future revision's figures.
+- The rules dialog locks Esc, backdrop and the close button while its save posts, so a refusal cannot land in a closed box.
+- The ESI number field no longer truncates a long paste at ten digits; the inline error and the disabled Save surface it instead.
+- The card shows all six rules when ESI is on (rounding and the daily-wage exemption were missing).
+- Audit copy names the effective date, employee share and covered state; an unknown override field gets neutral copy and the action refuses an unknown field instead of defaulting to PF.
+- The dead `fetchEsiExclusion` client was removed.
+- Copy/comments updated for the sixth identifier, the ESI override placeholder, the deduction named on the success screen, and the master-record group renamed "Statutory identifiers".
+- Import review gained the ESI column (key, label, issue column, help text, width), so a BE ESI issue has a cell to fix.
+- Tests added: mid-month dating, effective-start resolution, scheduled revision + switch defaults, two-change save success, first-refusal stop, ESI number clear, missing-number fallback, copy-all six identifiers, profile ESI row, audit ESI lines, ESI override, import ESI cell.
+
+**Consciously accepted (reason)**
+- Contract snapshot sync also narrows UAN (12 digits) and bank account (9–18 digits): the web snapshot is generated from the BE DTO, the BE already enforces those shapes, and ESI-3 must copy the current schema. The form reads only `maxLength`; `pattern` metadata was never consumed by this screen.
+- `esiNumber` stays out of the `statutory` completeness banner: ESI is optional, and a PF-only company must not be nagged to add one. It is displayed under "Statutory identifiers".
+- Saving unchanged rules writes a new dated revision when the owner presses Save: the dialog states that it adds a revision, and the BE's no-op covers identical same-date saves.
+- The company-wide switch has no confirmation dialog: same idiom as PF, owner-only screen, and the card now shows the in-force/scheduled state; the exclusion dialog's disabled Save is the PF idiom with the live count beside it.
+- Loading is the shared page-level region skeleton; the ESI surfaces add no separate skeleton, matching PF. Offline/timeout rides the shared 30-second `apiFetch` and `messageForError` path.
+- The roster markup mirrors the PF roster: ESI-3 was scoped to a new section without refactoring the shipped PF panel; a shared roster is a later refactor, not this story.
+- `AdminPayrollPage.esi.test.tsx` is a single sequential page suite (about 520 lines) and `EsiExclusionSection.tsx` is 308 lines: the same acceptance as the ESI-5 journey file.
+- `AdminEmployeeProfilePage.test.tsx` is flaky in this environment (the employment read sometimes misses the 5-second test budget); it is pre-existing and unrelated to ESI. The suite passed on rerun; the only ESI change there is the copy-all fixture/assertion.
