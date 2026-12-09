@@ -111,7 +111,7 @@ Run `bmad-spec` to amend `SPEC.md:56` and `:116` and `stories.yaml:225-227` ("no
 ### ESI-4 — App payslip fields (fenzit-app) — S
 Additive: `esiEmployee`, `esiEmployer` in `src/services/resources/payrollPayslips.ts` (:121) and `payslipModel.ts` ("ESI — employee share" row, hidden when 0 and not covered), with the four existing payslip tests updated. Deploys after BE.
 
-### ESI-5 — Tests (after the owner confirms the feature works)
+### ESI-5 — Tests — BUILT 2026-12-09 (see "Code review triage — ESI-5"; story file `story-esi-5-be-real-db-journey.md`)
 Tester mindset, requirement-first: ceiling boundary (₹21,000 vs ₹21,001) on **contract wage**, LOP never changes coverage, wage extra never changes coverage, ₹20,000 × 0.75% = ₹150.00 exactly, each rounding mode, exemption boundary (₹176 vs ₹176.01 by paid days), effective-dated switch across a month boundary, exclusions, missing IP number, override never creates eligibility, head named "ESI" rejected, payslip ESI row not rendered twice, net-floor shortfall warning, tenant isolation (cross-tenant userId), malformed config (rates <0 or >100, ceiling 0), repeated PUT idempotency, locked payslip unchanged after config edit. Add a **new real-DB ESI journey file**; do not extend the stale `payroll-journey.e2e-spec.ts` (deferred-work :1797-1819).
 
 ### ESI-6 — ESIC monthly return (MC) export — separate plan (D10)
@@ -183,3 +183,30 @@ Four layers (blind, edge-case, verification-gap, acceptance). Acceptance auditor
 **Owned by a story**
 - Run-engine ESI path (insert positions, warnings, population select, override read) and the import-row mapping have no unit test; they need a real-DB flow: ESI-5 journey file.
 - `esi_number` masking on the payroll sheet: ESI-3.
+
+## Code review triage — ESI-5 (real-DB journey tests), 2026-12-09
+
+Four layers ran (blind, edge-case, verification-gap, acceptance). No production code changed. Result: 52 real-DB tests in `test/esi-config.e2e-spec.ts`, `test/esi-access.e2e-spec.ts`, `test/esi-run.e2e-spec.ts` (helpers `esi-world.ts`, `esi-run-world.ts`); green twice in a row, zero leftover rows; unit suite unchanged (270 suites, 5,201 tests). A mutation check (removing "an override clears the exempt flag") is caught by the override test.
+
+**Fixed in the tests**
+- DB constraint test now asserts SQLSTATE `23514` and the constraint name, with a valid control insert and the one-row-per-date key (`23505`); the cross-tenant key asserts `23503`.
+- Cross-tenant calls assert exactly 404 and that nothing was written; the other company saves *different* rules and both lists are read back; their exclusion list never carries our ids; run-override cross-tenant covered.
+- Forbidden writes (employee token) are shown to write nothing; 401 on four routes; single-employee GET in the 403 sweep.
+- Removed employee: exact 422, nothing written, status restored in `finally`.
+- Audit payload read back (actor, new and `previous` values); every config field tested as the changed field; accepted edges (rate 0 and 100, ceiling exactly 1 crore); concurrent same-date saves leave one row; more malformed inputs (numeric JSON, exponent, comma, negatives, missing date).
+- Head named "ESI": nothing written, and an ordinary name ("Canteen") is accepted (positive control).
+- ESI number: Arabic-Indic digits, trailing newline, JSON number refused; '' read back as null from the database; non-admin and other-company PATCH refused.
+- Import: a bad number sent straight to commit is not stored; the good row ends `done`; a blank cell never wipes a stored number; cleanup in `finally`; mobiles are per-run unique.
+- Run: warnings asserted per employee (names), the excluded employee is not warned; override on an exempt employee clears the flag; override on an excluded, no-number or over-ceiling employee is stored but ignored; override validation (no acknowledgment, negative, unknown field) writes nothing; the capped employee is not carried into month 2; bonus excluded from a Gross-base wage in month 2; `esi_wages` asserted for the bonus; employer share asserted for `nearest` and `none`; re-run compares all 19 slips; month 1 re-run while a month-2 revision exists is unchanged; running a locked month is refused (409) and its slips do not move; switching ESI off checks every employee and that net pay rises by the old share.
+- Helper hardening: non-JSON bodies stay visible, `paise()` is exact string maths and rejects garbage, `setEsiNumber` checks a row matched, `esiSlip` fails on duplicate rows; the `up()` helper is exact integer maths with no fudge.
+
+**Consciously accepted (reason)**
+- PDF "ESI row renders once" (story case 20, PDF half): the template is unit-tested (`payslip.template.spec.ts`); a real PDF needs the object store. The payslip API half is covered here.
+- Exemption boundary ₹176.00 vs ₹176.01 per paid day: depends on the paid-days divisor, covered exactly by the `esiDeduction` unit tests; the journey proves the two sides well away from it.
+- Real unpaid-leave (LOP) days, leavers, zero paid days, a run with no ESI config at all, a mid-month revision date: the late-joiner case exercises the same contract-versus-earned split; the others have unit coverage or are D2/D8 behaviour already pinned; mid-month dating is normalised by month-start effective dating.
+- TDS in the net-floor order (case 16): TDS needs a taxable salary; the PF-then-ESI-then-TDS order is pinned in `net-floor.spec.ts`.
+- Roles other than company admin and employee: the permission is `payroll.config`; the employee role is the only non-admin role that exists in these worlds.
+- Duplicate ESI numbers across employees: no uniqueness rule was ever specified.
+- Test-order coupling in the run journey: it is one sequential month-to-month story by design (stated in the file header); the config and access files restore state after each test.
+- `esi-run.e2e-spec.ts` is 374 lines (cap ~300): one sequential journey; the world setup is already extracted to `helpers/esi-run-world.ts`.
+- Tests skip silently without a real database (`IS_REAL_DB`): house idiom, same as the other real-DB suites.
