@@ -116,6 +116,8 @@ Additive: `esiEmployee`, `esiEmployer` in `src/services/resources/payrollPayslip
 
 Built: the type pair (the service pins a missing pair to 0 at the wire boundary — an older BE omits them); `deductionLabel` maps `esi_employee`; `deductionRows()` drops a zero-amount `esi_employee` line because the BE's net-floor emits that line on **every** slip (0 when not covered / exempt / no IP number), so the row would otherwise read "₹0". Employer share stays typed only. Four payslip fixtures + a service test + model tests; bun fmt clean, tsc only pre-existing unrelated errors, lint clean on touched paths, payslip + service suites 6/121 green, full suite 387/5,107 green. Committed + pushed: fenzit-app `a661ed7`.
 
+Device check 2026-12-09 (owner-directed, prod DB): Pixel 6, `com.fenzit` 1.4.12 debug on Metro. Amit Sharma's Nov 2026 slip (`PS-2026-11-0004`) was temporarily edited in prod and restored to the exact backup (all values + `updated_at`; backup SQL kept outside the repos). Verified: old-shape slip (no ESI line) → no ESI row; line `esi_employee 150.00` → "ESI — employee share ₹150" between PF and TDS with the BE's total ₹250 and hero net ₹3,211.54; line `esi_employee 0.00` → no ESI row and the untouched ₹100 total. All three render paths confirmed live.
+
 ### ESI-5 — Tests — BUILT 2026-12-09 (see "Code review triage — ESI-5"; story file `story-esi-5-be-real-db-journey.md`)
 Tester mindset, requirement-first: ceiling boundary (₹21,000 vs ₹21,001) on **contract wage**, LOP never changes coverage, wage extra never changes coverage, ₹20,000 × 0.75% = ₹150.00 exactly, each rounding mode, exemption boundary (₹176 vs ₹176.01 by paid days), effective-dated switch across a month boundary, exclusions, missing IP number, override never creates eligibility, head named "ESI" rejected, payslip ESI row not rendered twice, net-floor shortfall warning, tenant isolation (cross-tenant userId), malformed config (rates <0 or >100, ceiling 0), repeated PUT idempotency, locked payslip unchanged after config edit. Add a **new real-DB ESI journey file**; do not extend the stale `payroll-journey.e2e-spec.ts` (deferred-work :1797-1819).
 
@@ -313,3 +315,7 @@ Three lenses on the delta (BMAD edge-case-hunter, BMAD verification-gap, ponytai
 **Consciously accepted**
 - Delete removes the dated row while Stop keeps it; both are offered because the owner asked for delete and the stop path is the safe, resumable retirement. The BE keeps both verbs for API clients.
 - The override surface still does not show ESI coverage (D5's "stored but ignored" case): out of ESI-3's scope; recorded for the runs-tab follow-up.
+
+### Live verification (production, 2026-12-09)
+
+fenzit-be 69f4e94 live on Render (render/deploy success) before the web deploy; fenzit-web 60fd7a2 + 98f8c7b + 97787a2 live on Cloudflare. On fenzit.com/admin/company/payroll?tab=deductions the section cards, Enabled/Disabled tags and the row actions render; a throwaway head was created, edited (₹100 → ₹150), stopped, resumed and deleted through the real API with no console errors. The rules dialog reads "In force today 1 Dec 2026 / Scheduled from 1 Jan 2027" — the legacy 9 Dec row now names the month the engine applies. The shared PageHeader band puts the breadcrumb 8px above the title.
