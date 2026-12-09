@@ -22,7 +22,7 @@
 # - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 generated: 09-05-2026 12:00
-last_updated: 12-09-2026 18:00
+last_updated: 12-09-2026 19:05
 project: Fenzo
 project_key: NOKEY
 tracking_system: file-system
@@ -716,8 +716,9 @@ development_status:
   # artifacts/implementation-artifacts/plan-esi-configurable-statutory-deduction.md
   # (reviewed 2026-12-09; owner decisions D1-D13). Cross-repo order: fenzit-be
   # first (additive), then fenzit-web, then fenzit-app. fenzit-be is built and
-  # pushed (d146db2); the web settings are built and waiting for the owner's
-  # commit consent; the app payslip fields (ESI-4) are committed a661ed7.
+  # pushed (69f4e94); the web settings are shipped (ESI-3) and the ESIC download
+  # button is shipped (ESI-7, e667261); the app payslip fields (ESI-4) are
+  # committed a661ed7.
   epic-esi-configurable-statutory-deduction: in-progress
   esi-0-spec-amendment: done  # SPEC CAP-7/Non-goals + stories.yaml amended 2026-12-09
   esi-1-be-config: built  # fenzit-be: dated config + exclusions tables, PUT writes the whole row, tenant isolation, audit old+new; uncommitted in the ESI-1/2 batch, review triaged in the plan
@@ -726,4 +727,5 @@ development_status:
   esi-3-web-settings: done  # shipped + live-checked 2026-12-09: fenzit-be 69f4e94 (edit/resume/stop/delete verbs, confirm-gated delete, audits), fenzit-web 60fd7a2 (ESI settings, merged Deductions tab, head row actions incl. restored Stop, month-start dating, truthful delete hint, date-qualified labels), follow-ups 98f8c7b (legacy mid-month ESI date reads as the month the run applies) and 97787a2 (shared PageHeader band: breadcrumb-to-title gap 36px → 8px). Full suites 5,235 BE + 2,620 web green; live production pass created/edited/stopped/resumed/deleted a head with no console errors.
   esi-4-app-payslip-fields: done  # fenzit-app a661ed7 (pushed, main): PayslipView esiEmployee/esiEmployer (+ service pins a missing pair to 0), deductionLabel esi_employee "ESI — employee share", deductionRows drops the zero-amount ESI line the BE always emits (no ₹0 row; employer share never shown); 4 payslip fixtures + service/model tests, payslip+service suites 121/121, full suite 387/5,107, fmt/tsc/lint clean on touched paths; 5-lens BMAD review, findings fixed or accepted in the plan; deploys after the BE ESI change
   esi-5-tests: done  # 52 real-DB journey tests in fenzit-be (esi-config/esi-access/esi-run e2e), green twice, zero leftover rows; review triaged in the plan
-  esi-6-esic-monthly-return: ready-for-dev  # separate plan (D10): starts with an ESIC template spike; no new library without owner consent
+  esi-6-esic-monthly-return: done  # fenzit-be 845694e: GET /payroll/esi/mc-export?month=YYYY-MM, real .xls (SheetJS 0.20.3), six Text columns, x-esi-mc-rows / x-esi-mc-warnings (CORS-exposed), 404/422; web button delivered under ESI-7
+  esi-7-web-esic-download: done  # fenzit-web e667261 (pushed 2026-12-09): esiMcExportApi.ts (binary download, defensive headers, ApiError codes), RunsEsiExportCard.tsx + CSS in the Runs tab after the salary summary, persistent warning notice, 404/422/non-Excel copy, hidden by the page's payroll.config gate; 33 new tests, full web suite 2,653 green; real browser download + SheetJS cell read verified (six columns, leading-zero IP as Text, named warnings); review triaged in the plan
