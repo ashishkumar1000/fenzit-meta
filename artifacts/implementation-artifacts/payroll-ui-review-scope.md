@@ -21,15 +21,18 @@ unless noted. `[x]` = reviewed by Sally (UX) and John (PM); `[ ]` = not yet revi
 
 ## 2. Components tab
 
-- [ ] Component list/table + status chips
+- [x] Component list/table + status chips — second pass 2026-12-10: card head,
+      Basic pill on the name, anchor strip, count footer, no-Basic warning
 - [ ] Create component dialog
 - [ ] Edit component dialog
-- [ ] Archive / delete confirmation
-- [ ] Empty state
+- [ ] Archive / delete confirmation (there is no delete; deactivate lives in Edit)
+- [x] Empty state — second pass 2026-12-10: kept, copy aligned to "Basic salary"
 
 ## 3. Structure tab
 
-- [ ] Structure list and employee picker/search
+- [x] Structure list and employee picker/search — second pass 2026-12-10:
+      revision strip (dated radio blocks, Current/Past/Scheduled), gross
+      headline, line table; picker unchanged
 - [ ] Structure editor: component rows, amounts, save/disable
 - [ ] Add-component picker dialog
 - [ ] Employment details dialog(s)
@@ -37,10 +40,11 @@ unless noted. `[x]` = reviewed by Sally (UX) and John (PM); `[ ]` = not yet revi
 
 ## 4. Revisions tab
 
-- [ ] Revision timetable and month navigation
-- [ ] Revision rows, effective dates, chips
-- [ ] No-revisions empty state
-- [ ] Any revision detail/diff popup
+- [x] Revision timetable and month navigation — second pass 2026-12-10
+- [x] Revision rows, effective dates, chips — plus the month summary band
+      (counts, net change, unknown net)
+- [x] No-revisions empty state — second pass 2026-12-10
+- [ ] Any revision detail/diff popup (none exists; rows link to Structure)
 
 ## 5. Deductions tab
 
@@ -129,3 +133,25 @@ Known smells:
 - Tab labels never change weight between active and idle.
 - Buttons are 12/500 while table cells and hints are 14/400.
 - `font-variant-numeric: tabular-nums` is applied to KPI values and money, not consistently to all money columns.
+
+## 11. Second pass — Components, Structure, Revisions (2026-12-10)
+
+Reviewed by John (scope, no invented data) and Sally (interaction, states) from
+four Stitch screens in project `9361633733849287746`; local copies and the
+design-to-data map live in `artifacts/designs/salary-setup-tabs-2026-12-10/`
+(meta repo). Implemented, tested and rendered at 1056px in the in-app browser.
+
+- Components: card head (icon chip, title, info tip, lede), Basic-anchor strip,
+  Basic pill moved onto the name, three-column list, count footer, no-Basic
+  warning, empty state.
+- Structure: revision dropdown replaced by a dated radio strip (Current first,
+  then scheduled, then history), "Starts from" vs "In force from", monthly
+  gross headline, per-line money with one precedence, no duplicate total row.
+- Revisions: card head, month summary band, unchanged table and footnote.
+- Copy: one sentence per failure ("This salary does not add up."), one
+  spelling of the component name, sentence case in every new label.
+
+Still open on these three tabs: the create/edit component dialogs, the
+structure editor's own rows, the employment dialogs, and a real 360/390px
+browser pass (this environment renders one desktop viewport; the layout rules
+are mobile-first and were read, not measured).
