@@ -22,7 +22,7 @@
 # - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 generated: 09-05-2026 12:00
-last_updated: 12-09-2026 19:05
+last_updated: 12-10-2026 09:10
 project: Fenzo
 project_key: NOKEY
 tracking_system: file-system
@@ -728,4 +728,4 @@ development_status:
   esi-4-app-payslip-fields: done  # fenzit-app a661ed7 (pushed, main): PayslipView esiEmployee/esiEmployer (+ service pins a missing pair to 0), deductionLabel esi_employee "ESI — employee share", deductionRows drops the zero-amount ESI line the BE always emits (no ₹0 row; employer share never shown); 4 payslip fixtures + service/model tests, payslip+service suites 121/121, full suite 387/5,107, fmt/tsc/lint clean on touched paths; 5-lens BMAD review, findings fixed or accepted in the plan; deploys after the BE ESI change
   esi-5-tests: done  # 52 real-DB journey tests in fenzit-be (esi-config/esi-access/esi-run e2e), green twice, zero leftover rows; review triaged in the plan
   esi-6-esic-monthly-return: done  # fenzit-be 845694e: GET /payroll/esi/mc-export?month=YYYY-MM, real .xls (SheetJS 0.20.3), six Text columns, x-esi-mc-rows / x-esi-mc-warnings (CORS-exposed), 404/422; web button delivered under ESI-7
-  esi-7-web-esic-download: done  # fenzit-web e667261 (pushed 2026-12-09): esiMcExportApi.ts (binary download, defensive headers, ApiError codes), RunsEsiExportCard.tsx + CSS in the Runs tab after the salary summary, persistent warning notice, 404/422/non-Excel copy, hidden by the page's payroll.config gate; 33 new tests, full web suite 2,653 green; real browser download + SheetJS cell read verified (six columns, leading-zero IP as Text, named warnings); review triaged in the plan
+  esi-7-web-esic-download: done  # fenzit-web e667261 (pushed 2026-12-09): esiMcExportApi.ts (binary download, defensive headers, ApiError codes), RunsEsiExportCard.tsx + CSS in the Runs tab after the salary summary, persistent warning notice, 404/422/non-Excel copy, hidden by the page's payroll.config gate; 33 new tests, full web suite 2,653 green; real browser download + SheetJS cell read verified (six columns, leading-zero IP as Text, named warnings); review triaged in the plan; follow-up Runs-tab redesign 2026-12-10: fenzit-be b9bdde4 (stable employee id on run skips) then fenzit-web 9627b24 (month workspace + finish rail, stable-id fix links, completed-run confirmation, 2,668 web tests green)
