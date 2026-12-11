@@ -132,7 +132,7 @@ context:
 - list() unbounded growth [edge-case-hunter + blind-hunter] — rejected low: admin-curated catalog; a 500-type company is not a real state.
 - setRequestType ignores request state (cancelled/revoked typable) [edge-case-hunter] — planned semantics: the run joins approved-only, so typing dead requests is inert; the plan froze no state coupling.
 - Audit changed_fields on create/delete are decorative [blind-hunter] — false: by design the audit carries field NAMES + paid flags only, never values ("never the type names" is the frozen privacy rule).
-- Redundant leave_types_tenant_name_idx [blind-hunter] — rejected low: harmless on a tiny config table; removing it now means editing an applied migration (DB/file drift).
+- Redundant leave_types_tenant_name_idx [blind-hunter] — rejected low: harmless on a tiny config table; removing it now means editing an applied migration (DB/file drift). **Superseded 2026-12-11** by `supabase/migrations/20261211000002_notifications_tenant_idx_and_dupe_index_drop.sql`: the drop ships as a new migration, which removes the index without editing the applied `20261117110000` — the drift this rejection was guarding against.
 - Journey happy-path coverage gaps (list/DELETE-204/rename/clear at e2e level) [blind-hunter] — covered at unit level except the apply leg, which is patched above.
 - Journey legs order-dependent via shared mutable state [blind-hunter] — house idiom (23-1 suite identical); single sequential runner.
 - leaveTypeExistsInTenant serial before Promise.all + error precedence [blind-hunter] — rejected low: one extra indexed point query in a tx is noise; either error order is defensible.
