@@ -22,7 +22,7 @@
 # - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
 # - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
 generated: 09-05-2026 12:00
-last_updated: 12-10-2026 09:10
+last_updated: 12-15-2026 12:00
 project: Fenzo
 project_key: NOKEY
 tracking_system: file-system
@@ -729,3 +729,30 @@ development_status:
   esi-5-tests: done  # 52 real-DB journey tests in fenzit-be (esi-config/esi-access/esi-run e2e), green twice, zero leftover rows; review triaged in the plan
   esi-6-esic-monthly-return: done  # fenzit-be 845694e: GET /payroll/esi/mc-export?month=YYYY-MM, real .xls (SheetJS 0.20.3), six Text columns, x-esi-mc-rows / x-esi-mc-warnings (CORS-exposed), 404/422; web button delivered under ESI-7
   esi-7-web-esic-download: done  # fenzit-web e667261 (pushed 2026-12-09): esiMcExportApi.ts (binary download, defensive headers, ApiError codes), RunsEsiExportCard.tsx + CSS in the Runs tab after the salary summary, persistent warning notice, 404/422/non-Excel copy, hidden by the page's payroll.config gate; 33 new tests, full web suite 2,653 green; real browser download + SheetJS cell read verified (six columns, leading-zero IP as Text, named warnings); review triaged in the plan; follow-up Runs-tab redesign 2026-12-10: fenzit-be b9bdde4 (stable employee id on run skips) then fenzit-web 9627b24 (month workspace + finish rail, stable-id fix links, completed-run confirmation, 2,668 web tests green)
+
+  # Epic WEB: Public website revamp (fenzit.com, repo fenzit-web) — plan only, no code written yet.
+  # Epic + stories: artifacts/website-redesign/epic-website-revamp.md and stories/WEB-1..WEB-16.md
+  # (WEB-8 has sub-steps 8a-8e). Two adversarial plan reviews done (plan-review.md, plan-review-2.md);
+  # all blockers and patches folded in; owner approved the corrected plan 2026-12-15.
+  # Release: build locally on main, owner reviews in dev, then two pushes (Push 1: header, Home,
+  # Features, Attendance, Payroll, Pricing; Push 2: the rest). No per-story pushes. Tests only after the
+  # owner confirms each feature. Open human gates: CA check of the PF/ESI boxes (before WEB-6 commit),
+  # owner/lawyer read of the privacy policy (before WEB-11 commit), owner read of the payroll copy.
+  # Build order: WEB-1, 2, 8a, 16, 12a, 7, 6, 3, 4, 5, 12b-1, 12c-1, 9, 10, 11, 8b-e, art swaps, 13, 14, 15.
+  epic-web-revamp: backlog  # plan approved 2026-12-15; build starts at WEB-1 once the Bash and Agent tools work again
+  web-1-foundation: backlog
+  web-2-header-footer-cta: backlog
+  web-3-home: backlog
+  web-4-features: backlog
+  web-5-attendance: backlog
+  web-6-payroll: backlog
+  web-7-pricing-trial: backlog
+  web-8-use-cases: backlog
+  web-9-forms: backlog
+  web-10-page: backlog
+  web-11-legal-and-partners: backlog
+  web-12-art: backlog
+  web-13-seo-and-llms: backlog
+  web-14-checks: backlog
+  web-15-release: backlog
+  web-16-screens: backlog
