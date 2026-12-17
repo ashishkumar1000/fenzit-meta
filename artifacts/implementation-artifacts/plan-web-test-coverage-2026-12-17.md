@@ -1,7 +1,7 @@
 # Plan — fenzit-web test coverage uplift (2026-12-17)
 
-Status: COMPLETE 2026-12-17 — all 9 workstreams built, reviewed (BMAD + ponytail per group), fixed and re-reviewed.
-Changes are uncommitted on `main`, awaiting owner review and commit consent (no commit/push made).
+Status: COMPLETE 2026-12-17 — all 9 workstreams built, reviewed (BMAD + ponytail per group + final whole-diff review), fixed and re-reviewed.
+Changes committed and pushed on `main` for both repos (web `5db9acf` + CI follow-up `203df5c`; plan record in meta).
 
 Repo: `workspace/core/frontend/fenzit-web` (main only; no branches/worktrees). Do not commit or push without owner consent.
 Test-only work: agents write tests only; production/CSS fixes are reported with a failing test + minimal diff and applied
@@ -457,9 +457,9 @@ Format: `missed-lines path`. Own these files and new tests in the same area. Lea
 
 - Line coverage: **99.77%** (50,013 / 50,130 lines) vs 87.62% refreshed baseline / 87.61% committed baseline — **+12.16 points**.
 - Remaining uncovered: **117 lines across 34 files** (from 6,170 missed across 225 files; 6,053 new lines covered).
-- Suite: **4,766 tests across 432 files, 0 failed** (from 3,432 tests across 273 files; +1,334 tests; 21,204 expect calls).
-- Changed in `fenzit-web` (uncommitted, main working tree only): **230 files** = 66 tracked modified (54 existing
-  test files + 12 production source files) + 164 untracked (160 new test files, 3 local test-support modules,
+- Suite: **4,766 tests across 432 files, 0 failed** (from 3,432 tests across 273 files; +1,334 tests; 21,205 expect calls).
+- Changed in `fenzit-web` (cumulative vs `100e6e2`): **232 files** = 68 tracked modified (55 existing
+  test files + 13 production source files) + 164 untracked (160 new test files, 3 local test-support modules,
   1 production helper `src/features/admin/meRetryFocus.ts`).
 - Root `fenzit-meta` change: this plan document only. P0 gauntlet: `coverage-baseline.json` untouched (still 87.61),
   `coverage:bump` never run, no commits/pushes. Both repos' indexes are unstaged (`git diff --cached` empty).
@@ -528,6 +528,22 @@ Changed scope re-reviewed by the same reviewer: all findings closed, no new bloc
 ("Looks good. Ship."). Full gates rerun after the fixes: `test:cov` (4,766/0), `coverage:check`, `typecheck`, `lint`,
 `format:check`, `check:styles`, `check:web-type`, `check:design-system`, and `build` all pass.
 
+### Post-push CI follow-up
+
+The first push (`5db9acf` web, `a539f38` meta) worked locally but the GitHub Deploy workflow failed on the newer
+Bun 1.5 canary with two order-dependent tests from shared module state:
+- `router.home.test.tsx` asserted the module-singleton browser router after an earlier test file had already cached it
+  with Bun's default `/test` location. Exported `hydrationFor` from `router.tsx` and tested the pure helper directly
+  (stubbing `fetch` offline) for `/` and `/features`.
+- `toastStore.test.ts` lacked a `beforeEach(resetToastsForTests)` so leftover toasts from `ToastHost.test.tsx` leaked
+  into its first test. Added `beforeEach` reset and added `afterEach(resetToastsForTests)` cleanup to
+  `ToastHost.test.tsx`.
+
+Fixed in follow-up web commit `203df5c` (`test(web): make router hydration and toast tests order-independent`);
+`test:cov` (4,766 pass / 0 fail), `coverage:check`, `typecheck`, `lint`, `format:check`, style/design checks and `build`
+all pass again. Final cumulative `fenzit-web` change: **232 files** (215 test files + 3 support modules + 14 production
+source/helper files).
+
 ### Production defects found by tests and fixed serially (12 modified files + 1 helper)
 
 1. **AdminMePage retry focus race** — stale idle render could settle retry early and focus old alert; extracted
@@ -580,8 +596,8 @@ Changed scope re-reviewed by the same reviewer: all findings closed, no new bloc
 
 ### Follow-ups for owner
 
-- Review the 230 changed `fenzit-web` files (13 production source/helper files + 217 test/support files) and consent
-  to commit/push (nothing committed or pushed).
+- Website change is committed and pushed (web `5db9acf`, follow-up `203df5c`); confirm the rerun of the Deploy workflow
+  is green and watch for the coverage-baseline bot commit.
 - Optional cleanup: delete dead `ForceUpdateFields.tsx` and pre-existing source-text CSS assertions in
   HolidayModal/Skeleton tests; decide "was: same name" copy wording; consider a final small test pass for the residual
   low-risk UI branches if the team wants 99.9%+.
