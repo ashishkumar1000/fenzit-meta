@@ -74,6 +74,16 @@ This repo and both child repos use **bun** — never npm, yarn, or pnpm (enforce
 - **BMAD** — web stories run search/retrieve at plan time and record the guide IDs in the plan; build and review dispatches name "modern-web-guidance" (subagents do not inherit skills); review checks the diff against the retrieved guides. The guide's `### Modern Web Guidance` disclosure belongs in the delivery reply.
 - **Out of scope** — `fenzit-app` (React Native, no DOM), backend/SQL, and tooling work.
 
+## Working-tree, concurrency and review hygiene (observed issues, 2026-12-17)
+
+Rules below come only from issues actually observed in our overnight fix run (background: `artifacts/planning-artifacts/research/technical-ai-coding-agent-orchestration-and-review-2026-12-17/research.md`; do not add unobserved research scenarios as extra rules):
+
+- **Keep the index/worktree clean.** Observed: 394 mixed entries, 27 `AM` stale staged copies, staged `AD` deletion, 52 staged paths across workstreams, 10 deletions, 11 untracked files. Don't mix workstreams in staged files; keep logical workstream/commit groups ready; avoid stale staged copies/deletions; no untracked temp artifacts in the repo. No commit/push/merge without owner consent; when approved, commit coherent workstream groups serially on `main`.
+- **Limit and isolate concurrent writers.** Observed: shared files had to wait for owners; in-progress untracked files broke typecheck; concurrent TSX/CSS edits caused transient test failures/flakes. Default one writer/fixer per task; cap concurrent writers so their files/modules are disjoint, with explicit scope + do-not-touch list; one writer per file; serialize shared files, shared types/contracts, tests and CSS modules; wait for the owning agent to finish before editing. Read-only reviewers/QA may run in parallel.
+- **Avoid redundant reviewer loops.** Observed: pricing through 5 reviewers + 2 fix rounds + re-reviews; mobile nav through 5 reviewers + fix + re-reviews + compat follow-ups; late reviews found extra clipping/contrast overlaps. Route reviews by concern (code/tests, design/UX fidelity, a11y/axe, browser QA) instead of overlapping personas on every change; consolidate findings into one fixer pass per round; re-review only changed scope. Keep independent review — it caught real issues.
+- **Don't treat typecheck/tests/axe as proof.** Observed: passes missed forced-colors CTA visibility, a 120ms transition flash, public skip-link orange ring, 768+200% overflow, 200% footer overflow, leave-calendar text overlaps, clipping, and holiday focus-ring clipping — found later by live/reviewer checks. Verify UI live (real viewport, 200% text/spacing, focus rings, forced-colors, keyboard, overflow) and keep one independent reviewer; add a regression test/guard for each defect found.
+- **Limit WIP to what can be reviewed/integrated next day.** Observed: review/integration volume outgrew integration with a large uncommitted tree. Finish and close existing streams before opening new ones; consolidate reports in the ledger rather than spawning more parallel fixes.
+
 ## Tech constraints
 
 - Android needs JDK 17 — system JDK 26 breaks the build.

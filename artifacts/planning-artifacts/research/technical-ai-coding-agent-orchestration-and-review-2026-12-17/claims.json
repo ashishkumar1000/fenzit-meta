@@ -1,0 +1,18 @@
+[
+ {"claim":"Claude Code natively supports read-only reviewer subagents, worktree isolation, deterministic hooks, headless/parallel runs and spend/turn caps","class":"tool-capability","pub_date":"2026-12"},
+ {"claim":"Agent teams are experimental/off by default and use ~7x tokens in plan mode; guidance recommends simple patterns over orchestration frameworks","class":"official-guidance","pub_date":"2026-12"},
+ {"claim":"Cursor flat lock-coordination collapsed 20 agents to 2-3 effective throughput; planner/worker/judge + fresh cycles worked","class":"case-study","pub_date":"2026-01"},
+ {"claim":"27.67% of 107K+ merge-simulated agent PRs conflicted (AgenticFlict)","class":"benchmark","pub_date":"2026-04"},
+ {"claim":"Worktrees share metadata and can lose uncommitted/gitignored work; single-writer + clean-context reviewers is the durable pattern; Anthropic research eval 90.2% at ~15x tokens","class":"official-guidance","pub_date":"2026-12"},
+ {"claim":"Kim et al Nature MI: on SWE-bench Verified all multi-agent architectures slightly degrade vs single-agent (SAS 0.488; -1.3% to -12.8%); ~45% rule is empirical selection rule","class":"benchmark","pub_date":"2026-07"},
+ {"claim":"JSAI 30-item review study: multi-run aggregation F2 0.602 > single 0.536 > aspect-parallel 0.514 > adversarial 0.479","class":"benchmark","pub_date":"2026-08"},
+ {"claim":"Read-only ephemeral delegate subagents cut median cost 13-14% issue resolution and 45-83% review with no significant quality change","class":"empirical","pub_date":"2026-12"},
+ {"claim":"DORA 2025: AI adoption ~+0.03 throughput and ~+0.10 instability; small batches/version control/automated testing are capabilities/moderators","class":"survey","pub_date":"2025-09"},
+ {"claim":"CodeReviewBench: 11-subagent reviewer harness ~22% F1 at $87-$491/50 PRs vs commercial median 44%; F1 drops 27.7pp on large PRs; >half bot-reviewed PRs no human activity","class":"benchmark","pub_date":"2026-11"},
+ {"claim":"axe-core detects ~57% of WCAG issues by volume but only 16/50 WCAG 2.1 AA criteria","class":"tool-capability","pub_date":"2021-03"},
+ {"claim":"METR 2025 RCT: experienced devs 19% slower with AI despite believing faster; 2026 follow-up very weak evidence","class":"empirical","pub_date":"2025-07"},
+ {"claim":"Stack Overflow 2026: 83% use AI tools; 48% trust only when easily verified; usage highest familiar code/tests/debugging, lowest security/production","class":"survey","pub_date":"2026-12"},
+ {"claim":"OWASP Agentic Top 10 2026 + DevLicOps: least-privilege sandbox, scoped tokens, audit logs, human approval, AI IP/licensing policy + SCA/SBOM","class":"governance","pub_date":"2025-12"},
+ {"claim":"SWE-bench Pro initial: top frontier models <=23.3% public (JS/TS lower) vs >70% Verified","class":"benchmark","pub_date":"2025-09"},
+ {"claim":"AI reviewers add real signal in niche review but hallucinate/miss RCE; AI-generated sites showed 308 accessibility errors; tests/axe not complete oracles","class":"methodology","pub_date":"2025-10"}
+]
