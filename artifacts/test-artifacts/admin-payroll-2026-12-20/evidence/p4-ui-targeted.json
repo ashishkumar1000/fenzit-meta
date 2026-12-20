@@ -1,0 +1,41 @@
+{
+  "componentsTail": "tra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nSalary components\n\nThe parts that make up a salary. Every structure starts with Basic salary.\n\nAdd Salary Component\n\nBasic salary is the main part of your salary. PF and other amounts that depend on a percentage of Basic salary are calculated using this amount. You can have only one Basic salary component.\n\nCOMPONENT\tSTATUS\tACTIONS\nBasic\nBasic\n\tActive\tEdit\nQA PAYROLL — Allowance Renamed\tActive\tEdit\n2 components · 2 active · Basic: 1\nA turned-off component keeps its name on old payslips and revisions.",
+  "structureCancel": {
+    "dialogs": 0,
+    "beforePreview": "Monthly gross\n₹9,999.00",
+    "afterHas8600": true,
+    "reopenedValue": "8600.00"
+  },
+  "overrideReset": {
+    "toast": true,
+    "toastSnippet": "All changes removed for December 2026.",
+    "dialog": "Modify deductions – December 2026\n\nChange one employee’s deduction for December 2026.\n\nThe next calculation will use the amount you enter, not the calculated one.\n\nEmployee\nSelect employee...\nWhich amount do you want to change?\nPF – Employee's Share\nAmount per month\n₹\nAlready changed for December 2026\n\nNothing changed this month — every amount follows the company rule.\n\nI understand the company must make up any difference from the government amount.\nCancel\nSave changes"
+  },
+  "addValidation": {
+    "text": "Add extra payment\nEmployee\n\nChoose an employee.\n\nMonth: December 2026\n\nRepeat every month\nReason\n\nEnter a reason.\n\nAmount (₹)\n\nEnter an amount, like 5000 or -500. It cannot be zero.\n\nCancel\nSave",
+    "stillOpen": true,
+    "nonGetRequests": [
+      "POST https://console.fenzit.com/cdn-cgi/rum?"
+    ]
+  },
+  "historyOverrideCleared": {
+    "lines": [
+      "SUN, 20 DEC, 2026",
+      "· 43 events",
+      "Run override cleared",
+      "Test Admin made a change for TestTech",
+      "9:56 pm",
+      "Government deduction amount changed",
+      "Test Admin made a change for TestTech: Employee's PF amount changed to ₹75.00 for 2026-12",
+      "9:55 pm",
+      "Run override cleared",
+      "Test Admin made a change for Test Employee"
+    ]
+  },
+  "historyRawMonthExamples": [
+    "Test Admin made a change for TestTech: Employee's PF amount changed to ₹75.00 for 2026-12",
+    "Test Admin made a change for Test Employee: Employee's PF amount changed to ₹50.00 for 2026-12",
+    "Test Admin made a change for TestTech: Employee's PF amount changed to ₹125.00 for 2026-12",
+    "Test Admin made a change for TestTech: Employee's PF amount changed to ₹100.00 for 2026-12"
+  ]
+}

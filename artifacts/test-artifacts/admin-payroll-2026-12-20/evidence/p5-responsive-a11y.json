@@ -1,0 +1,402 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "tab": "components",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "tab": "structures",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "tab": "revisions",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "tab": "deductions",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "tab": "runs-nov",
+      "sw": 486,
+      "iw": 320,
+      "bw": 486,
+      "overflow": true
+    },
+    {
+      "width": 320,
+      "tab": "extras",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "tab": "audit",
+      "sw": 320,
+      "iw": 320,
+      "bw": 320,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "components",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "structures",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "revisions",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "deductions",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "runs-nov",
+      "sw": 518,
+      "iw": 360,
+      "bw": 518,
+      "overflow": true
+    },
+    {
+      "width": 360,
+      "tab": "extras",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "tab": "audit",
+      "sw": 360,
+      "iw": 360,
+      "bw": 360,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "components",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "structures",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "revisions",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "deductions",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "runs-nov",
+      "sw": 541,
+      "iw": 390,
+      "bw": 541,
+      "overflow": true
+    },
+    {
+      "width": 390,
+      "tab": "extras",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "tab": "audit",
+      "sw": 390,
+      "iw": 390,
+      "bw": 390,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "components",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "structures",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "revisions",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "deductions",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "runs-nov",
+      "sw": 824,
+      "iw": 768,
+      "bw": 824,
+      "overflow": true
+    },
+    {
+      "width": 768,
+      "tab": "extras",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "tab": "audit",
+      "sw": 768,
+      "iw": 768,
+      "bw": 768,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "components",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "structures",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "revisions",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "deductions",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "runs-nov",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "extras",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "tab": "audit",
+      "sw": 1280,
+      "iw": 1280,
+      "bw": 1280,
+      "overflow": false
+    }
+  ],
+  "overflow": [
+    {
+      "width": 320,
+      "tab": "runs-nov",
+      "sw": 486,
+      "iw": 320,
+      "bw": 486
+    },
+    {
+      "width": 360,
+      "tab": "runs-nov",
+      "sw": 518,
+      "iw": 360,
+      "bw": 518
+    },
+    {
+      "width": 390,
+      "tab": "runs-nov",
+      "sw": 541,
+      "iw": 390,
+      "bw": 541
+    },
+    {
+      "width": 768,
+      "tab": "runs-nov",
+      "sw": 824,
+      "iw": 768,
+      "bw": 824
+    }
+  ],
+  "console": [],
+  "axe": [
+    {
+      "tab": "components",
+      "violations": []
+    },
+    {
+      "tab": "structures",
+      "violations": []
+    },
+    {
+      "tab": "revisions",
+      "violations": []
+    },
+    {
+      "tab": "deductions",
+      "violations": []
+    },
+    {
+      "tab": "deductions-own",
+      "violations": []
+    },
+    {
+      "tab": "runs-nov",
+      "violations": []
+    },
+    {
+      "tab": "extras",
+      "violations": []
+    },
+    {
+      "tab": "audit",
+      "violations": []
+    }
+  ],
+  "media": {
+    "forcedColors": {
+      "dims": {
+        "sw": 1280,
+        "iw": 1280
+      },
+      "reducedMotion": true,
+      "forcedColors": true
+    },
+    "print": {
+      "dims": {
+        "sw": 1280,
+        "iw": 1280
+      },
+      "text": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nGovernment"
+    },
+    "coarsePointer": {
+      "matches": true,
+      "controlsUnder44": 5,
+      "samples": [
+        {
+          "tag": "A",
+          "text": "Console",
+          "w": 54,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Previous month",
+          "w": 98,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "Next month",
+          "w": 72,
+          "h": 42
+        },
+        {
+          "tag": "BUTTON",
+          "text": "What does Staged mean?",
+          "w": 24,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "What does Staged mean?",
+          "w": 24,
+          "h": 24
+        }
+      ]
+    }
+  }
+}

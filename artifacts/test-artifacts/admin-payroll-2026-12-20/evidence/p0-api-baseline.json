@@ -1,0 +1,1360 @@
+{
+  "me": {
+    "status": 200,
+    "body": {
+      "id": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+      "employeeCode": "EMP-003",
+      "name": "Test Admin",
+      "email": null,
+      "countryCode": "+91",
+      "phoneNumber": "9999900020",
+      "status": "active",
+      "employment": {
+        "userId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "employeeCode": "EMP-003",
+        "joinDate": "2026-10-21",
+        "exitDate": null,
+        "pan": null,
+        "dateOfBirth": null,
+        "fatherName": null,
+        "motherName": null,
+        "spouseName": null,
+        "pfAccountNumber": null,
+        "uanNumber": null,
+        "esiNumber": null,
+        "designation": null,
+        "department": null,
+        "bankAccountNumber": null,
+        "ifscCode": null,
+        "bankName": null
+      },
+      "avatarUrl": null,
+      "tenant": {
+        "id": "90ce5b2a-79e7-44f5-a286-bb52f6d92ae9",
+        "companyName": "TestOwnerWorks",
+        "gstin": null,
+        "address": "Mumbai",
+        "stateCode": "MH",
+        "upiVpa": null,
+        "logoUrl": null,
+        "businessTypes": []
+      },
+      "platformAdmin": false,
+      "isOwner": false,
+      "subscription": {
+        "validUntil": "2027-05-30T03:32:42.956Z",
+        "planName": "Enterprise",
+        "billingCycle": "Annual",
+        "autoRenews": true,
+        "access": "active",
+        "daysLeft": 161,
+        "renewalDue": false,
+        "trial": {
+          "endsAt": "2027-05-30T03:32:42.956Z",
+          "welcomeSeen": true
+        }
+      },
+      "team": {
+        "managerId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "managerName": "TestOwner",
+        "chain": [
+          {
+            "userId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+            "name": "TestOwner"
+          }
+        ],
+        "headcount": 1,
+        "directReports": 1,
+        "members": []
+      },
+      "appModules": {
+        "apply_leave": true,
+        "shift_location_policy": true,
+        "my_month": true,
+        "leave_history": true,
+        "payslips": true,
+        "your_team": true,
+        "create_jobs": false
+      },
+      "role": "company_admin",
+      "technicians": [
+        {
+          "id": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "employeeCode": "EMP-002",
+          "name": "TestTech",
+          "countryCode": "+91",
+          "phoneNumber": "9999900011",
+          "status": "active",
+          "skills": [
+            "Pipe Leak Repair"
+          ],
+          "skillIds": [
+            "34d565e9-0619-4614-a83f-d38b8caea613"
+          ],
+          "createdAt": "2026-10-20T19:15:41.390305+00:00",
+          "avatarUrl": "https://fenzit-storage.4246497484e03b8f88a7b3bb1c6e2cea.r2.cloudflarestorage.com/avatars/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/2e532be1-5b75-4791-95b7-63fb0785dbc3.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=bca22076937990a38cb1bdb20cbbd0c9%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T160816Z&X-Amz-Expires=3600&X-Amz-Signature=cda10c5fbe1a0df4bfcfda821f0497bda6a35fd32ba670a75154ca4c9dc0507a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"
+        },
+        {
+          "id": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+          "employeeCode": "EMP-004",
+          "name": "Test Employee",
+          "countryCode": "+91",
+          "phoneNumber": "9999900021",
+          "status": "active",
+          "skills": [
+            "AC General Service"
+          ],
+          "skillIds": [
+            "f10601f0-5af2-48d3-a787-f01af9d75405"
+          ],
+          "createdAt": "2026-10-20T19:27:11.736526+00:00",
+          "avatarUrl": null
+        },
+        {
+          "id": "fe79676f-6152-4348-b31b-d6c43e12893d",
+          "employeeCode": "EMP-005",
+          "name": "invite live-verify probe",
+          "countryCode": "+91",
+          "phoneNumber": "9399990214",
+          "status": "invited",
+          "skills": [],
+          "skillIds": [],
+          "createdAt": "2026-11-25T02:32:28.553118+00:00",
+          "avatarUrl": null
+        },
+        {
+          "id": "82c18c2a-0590-4996-a0a8-c41612ab08b8",
+          "employeeCode": "EMP-010",
+          "name": null,
+          "countryCode": "+91",
+          "phoneNumber": "0000000000",
+          "status": "invited",
+          "skills": [],
+          "skillIds": [],
+          "createdAt": "2026-12-19T13:38:38.995065+00:00",
+          "avatarUrl": null
+        },
+        {
+          "id": "54b809b5-9fa8-4e57-9ad0-526c665a9614",
+          "employeeCode": "EMP-011",
+          "name": "No Write",
+          "countryCode": "+91",
+          "phoneNumber": "9876543210",
+          "status": "invited",
+          "skills": [],
+          "skillIds": [],
+          "createdAt": "2026-12-19T13:42:06.651656+00:00",
+          "avatarUrl": null
+        },
+        {
+          "id": "6d420a9c-f3ed-4a63-b8da-ed3720a045bb",
+          "employeeCode": "EMP-013",
+          "name": "QA EMP Active",
+          "countryCode": "+91",
+          "phoneNumber": "9999900052",
+          "status": "active",
+          "skills": [],
+          "skillIds": [],
+          "createdAt": "2026-12-19T13:42:45.591444+00:00",
+          "avatarUrl": null
+        }
+      ],
+      "technicianCount": 6,
+      "customerCount": 0,
+      "customers": {
+        "data": [],
+        "nextCursor": null,
+        "hasMore": false
+      },
+      "jobs": {
+        "data": [],
+        "nextCursor": null,
+        "hasMore": false
+      },
+      "jobCounts": {
+        "today": 0,
+        "upcoming": 0,
+        "overdue": 0,
+        "completed": 0,
+        "cancelled": 0,
+        "pending": 0
+      },
+      "attendance": {
+        "attendanceEnabled": true,
+        "attendanceAccess": "none",
+        "attendanceStartDate": null,
+        "onboardedAt": null,
+        "pendingLeaveRequests": 0
+      }
+    }
+  },
+  "components": {
+    "status": 200,
+    "body": [
+      {
+        "id": "f6f89207-f3a9-453a-8635-50129519c162",
+        "name": "Basic",
+        "isBasic": true,
+        "active": true,
+        "createdAt": "2026-11-25T06:49:39.447651+00:00",
+        "updatedAt": "2026-11-25T06:49:39.447651+00:00"
+      }
+    ]
+  },
+  "settings": {
+    "status": 200,
+    "body": {
+      "divisorConvention": "fixed-26",
+      "firstSalaryMonth": "2026-11",
+      "updatedAt": "2026-12-04T14:23:55.102586+00:00"
+    }
+  },
+  "monthCurrent": {
+    "status": 200,
+    "body": {
+      "month": "2026-12",
+      "runnableMonth": "2026-12",
+      "canRun": false,
+      "runBlockedReason": "You can run December from 1 January",
+      "reminderPhase": null,
+      "pendingLeaveRequests": 0,
+      "missingCheckouts": 0,
+      "divisorConvention": "fixed-26",
+      "lastRunDivisor": null,
+      "approval": {
+        "state": "none",
+        "approvedAt": null,
+        "approvedByName": null,
+        "canApprove": false
+      },
+      "canLock": false,
+      "lockBlockedReason": "Only TestOwner can lock salary",
+      "stagedExtras": {
+        "count": 0,
+        "notInLastRun": 0
+      },
+      "ownerName": "TestOwner",
+      "cutoffDay": null,
+      "payDate": null,
+      "effectiveFrom": null,
+      "locked": false,
+      "firstPayrollMonth": "2026-11",
+      "notRunnableReason": null
+    }
+  },
+  "month2026-12": {
+    "status": 200,
+    "body": {
+      "month": "2026-12",
+      "runnableMonth": "2026-12",
+      "canRun": false,
+      "runBlockedReason": "You can run December from 1 January",
+      "reminderPhase": null,
+      "pendingLeaveRequests": 0,
+      "missingCheckouts": 0,
+      "divisorConvention": "fixed-26",
+      "lastRunDivisor": null,
+      "approval": {
+        "state": "none",
+        "approvedAt": null,
+        "approvedByName": null,
+        "canApprove": false
+      },
+      "canLock": false,
+      "lockBlockedReason": "Only TestOwner can lock salary",
+      "stagedExtras": {
+        "count": 0,
+        "notInLastRun": 0
+      },
+      "ownerName": "TestOwner",
+      "cutoffDay": null,
+      "payDate": null,
+      "effectiveFrom": null,
+      "locked": false,
+      "firstPayrollMonth": "2026-11",
+      "notRunnableReason": null
+    }
+  },
+  "month2026-11": {
+    "status": 200,
+    "body": {
+      "month": "2026-11",
+      "runnableMonth": "2026-12",
+      "canRun": false,
+      "runBlockedReason": "November 2026 is locked — its payslips are final and cannot be re-run",
+      "reminderPhase": null,
+      "pendingLeaveRequests": 0,
+      "missingCheckouts": 0,
+      "divisorConvention": "fixed-26",
+      "lastRunDivisor": "fixed-26",
+      "approval": {
+        "state": "approved",
+        "approvedAt": "2026-12-11T03:39:21.779058+00:00",
+        "approvedByName": "TestOwner",
+        "canApprove": false
+      },
+      "canLock": false,
+      "lockBlockedReason": "Only TestOwner can lock salary",
+      "stagedExtras": {
+        "count": 0,
+        "notInLastRun": 0
+      },
+      "ownerName": "TestOwner",
+      "cutoffDay": null,
+      "payDate": null,
+      "effectiveFrom": null,
+      "locked": true,
+      "firstPayrollMonth": "2026-11",
+      "notRunnableReason": null
+    }
+  },
+  "lock2026-11": {
+    "status": 200,
+    "body": {
+      "month": "2026-11",
+      "lockedAt": "2026-12-11T03:42:09.904253+00:00",
+      "lockedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+      "confirmation": {
+        "remedy": "If anything is missed, you can add it to the next month's salary. It will be paid along with the next month's salary.",
+        "statement": "You cannot make any changes to salary, deductions or attendance for this month.",
+        "permanence": "Once the month is locked, it cannot be opened again. You cannot run the salary again or change any payslip.",
+        "stagedOffCycleLines": []
+      }
+    }
+  },
+  "lock2026-12": {
+    "status": 404,
+    "body": {
+      "statusCode": 404,
+      "error_code": "RESOURCE_NOT_FOUND",
+      "message": "December 2026 is not locked"
+    }
+  },
+  "runs": {
+    "status": 200,
+    "body": [
+      {
+        "id": "d3f5fdcd-9011-4748-8428-64841b1a8dba",
+        "month": "2026-11",
+        "status": "completed",
+        "summary": {
+          "month": "2026-11",
+          "skips": [
+            {
+              "detail": "no salary structure is effective for this month",
+              "reason": "not_configured",
+              "userId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+              "employee": "Test Admin"
+            }
+          ],
+          "totals": {
+            "netPay": "14384.61",
+            "grossEarnings": "14384.61",
+            "totalDeductions": "0.00"
+          },
+          "divisor": "fixed-26",
+          "offCycle": {
+            "staged": 0,
+            "applied": 0,
+            "orphaned": []
+          },
+          "payslips": 2,
+          "recovery": {
+            "raisedThisRun": "0.00",
+            "outstandingAfter": "0.00",
+            "outstandingBefore": "0.00"
+          },
+          "warnings": [
+            "TestTech: no PAN on the employment record",
+            "Test Employee: no PAN on the employment record"
+          ],
+          "employees": 3
+        },
+        "errorMessage": null,
+        "startedAt": "2026-12-11T03:38:04.988+00:00",
+        "finishedAt": "2026-12-11T03:38:09.228931+00:00",
+        "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "approvedByName": "TestOwner",
+        "approvedAt": "2026-12-11T03:39:21.779058+00:00",
+        "monthLocked": true
+      },
+      {
+        "id": "1390624b-28dc-4ed1-8fa1-3f485f034745",
+        "month": "2026-11",
+        "status": "completed",
+        "summary": {
+          "month": "2026-11",
+          "skips": [],
+          "divisor": "fixed-26",
+          "offCycle": {
+            "staged": 0,
+            "applied": 0,
+            "orphaned": []
+          },
+          "payslips": 2,
+          "recovery": {
+            "raisedThisRun": "0.00",
+            "outstandingAfter": "0.00",
+            "outstandingBefore": "0.00"
+          },
+          "warnings": [
+            "TestTech: no PAN on the employment record",
+            "Test Employee: no PAN on the employment record"
+          ],
+          "employees": 2,
+          "totals": null
+        },
+        "errorMessage": null,
+        "startedAt": "2026-12-04T14:46:19.974+00:00",
+        "finishedAt": "2026-12-04T14:46:22.239988+00:00",
+        "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "approvedByName": "TestOwner",
+        "approvedAt": "2026-12-04T14:46:22.239988+00:00",
+        "monthLocked": true
+      },
+      {
+        "id": "302bcff7-749b-45a2-8a03-1811db5c68bd",
+        "month": "2026-11",
+        "status": "completed",
+        "summary": {
+          "month": "2026-11",
+          "skips": [],
+          "divisor": "fixed-26",
+          "offCycle": {
+            "staged": 0,
+            "applied": 0,
+            "orphaned": []
+          },
+          "payslips": 2,
+          "recovery": {
+            "raisedThisRun": "0.00",
+            "outstandingAfter": "0.00",
+            "outstandingBefore": "0.00"
+          },
+          "warnings": [
+            "TestTech: no PAN on the employment record",
+            "Test Employee: no PAN on the employment record"
+          ],
+          "employees": 2,
+          "totals": null
+        },
+        "errorMessage": null,
+        "startedAt": "2026-12-04T14:28:49.138+00:00",
+        "finishedAt": "2026-12-04T14:28:51.563425+00:00",
+        "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "approvedByName": "TestOwner",
+        "approvedAt": "2026-12-04T14:29:48.033266+00:00",
+        "monthLocked": true
+      },
+      {
+        "id": "f7dc83d3-6e69-451e-b5a4-f02e8b89dadc",
+        "month": "2026-11",
+        "status": "completed",
+        "summary": {
+          "month": "2026-11",
+          "skips": [],
+          "divisor": "fixed-26",
+          "offCycle": {
+            "staged": 0,
+            "applied": 0,
+            "orphaned": []
+          },
+          "payslips": 2,
+          "recovery": {
+            "raisedThisRun": "0.00",
+            "outstandingAfter": "0.00",
+            "outstandingBefore": "0.00"
+          },
+          "warnings": [
+            "TestTech: no PAN on the employment record",
+            "Test Employee: no PAN on the employment record"
+          ],
+          "employees": 2,
+          "totals": null
+        },
+        "errorMessage": null,
+        "startedAt": "2026-12-04T14:27:40.195+00:00",
+        "finishedAt": "2026-12-04T14:27:42.891475+00:00",
+        "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "approvedByName": "TestOwner",
+        "approvedAt": "2026-12-04T14:28:23.12052+00:00",
+        "monthLocked": true
+      }
+    ]
+  },
+  "audit": {
+    "status": 200,
+    "body": [
+      {
+        "id": "90e6a546-6590-4fce-8695-0ff36a7a2919",
+        "createdAt": "2026-12-16T17:51:49.812457+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.pf_config_saved",
+        "targetUserId": null,
+        "details": {
+          "covered": true,
+          "effective_from": "2026-12-16"
+        }
+      },
+      {
+        "id": "7b0e9fc0-b7ed-4f54-8db6-0f65803575f6",
+        "createdAt": "2026-12-11T03:42:10.692244+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_locked",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "issuedOn": "2026-12-11"
+        }
+      },
+      {
+        "id": "a23c3994-e365-4dfe-8b98-fe9a937459fe",
+        "createdAt": "2026-12-11T03:41:10.068373+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.offcycle_cancelled",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "id": "5c64255a-9467-48e2-99eb-23a8e8f7c24b",
+          "tag": "bonus",
+          "label": "QA approval gate test",
+          "month": "2026-11",
+          "amount": 500,
+          "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+        }
+      },
+      {
+        "id": "0bef2cd6-2ff9-4b28-b4b9-9d34ed4d9916",
+        "createdAt": "2026-12-11T03:40:43.134272+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_staged",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "tag": "bonus",
+          "label": "QA approval gate test",
+          "month": "2026-11",
+          "amount": 500,
+          "acknowledged": false
+        }
+      },
+      {
+        "id": "4b01bf48-8fd0-46ce-84c5-5629c57be75b",
+        "createdAt": "2026-12-11T03:39:22.510119+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba"
+        }
+      },
+      {
+        "id": "d2fc8fcf-a1bf-4760-a6ff-497ee91dba8a",
+        "createdAt": "2026-12-11T03:38:10.374312+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "3d58a90d-ec37-4cc1-bbc4-c7405c5452a8",
+        "createdAt": "2026-12-04T14:46:22.751895+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "autoApproved": true
+        }
+      },
+      {
+        "id": "22366e89-65ed-49ca-8545-ed6f8f64edb0",
+        "createdAt": "2026-12-04T14:29:48.352458+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "302bcff7-749b-45a2-8a03-1811db5c68bd"
+        }
+      },
+      {
+        "id": "8013e59c-a7da-4d64-a84f-607fe8980077",
+        "createdAt": "2026-12-04T14:28:52.258789+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "7356474b-19f2-4329-97a4-90ad3c18bda1",
+        "createdAt": "2026-12-04T14:28:23.37852+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "f7dc83d3-6e69-451e-b5a4-f02e8b89dadc"
+        }
+      },
+      {
+        "id": "460d9473-dfd3-4305-9a71-45aad45d1077",
+        "createdAt": "2026-12-04T14:27:43.516313+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "0fb6f7cb-bbe6-4bbb-83c9-5f59fef4ceba",
+        "createdAt": "2026-12-04T14:27:01.456773+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "68d5e8db-4067-48d8-a761-fc519bdc3f78"
+        }
+      },
+      {
+        "id": "37df3616-f77c-4cd7-9ae5-4c0b1dea3c39",
+        "createdAt": "2026-12-04T14:26:48.408483+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "014a5829-f207-4895-b5f5-8c24f9c6be0c",
+        "createdAt": "2026-12-04T14:26:37.195935+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "379d4b8e-1624-4e89-878d-9faa0699f9f6"
+        }
+      },
+      {
+        "id": "245ddaac-c018-4a96-86b8-8f3aab89de54",
+        "createdAt": "2026-12-04T14:25:39.684858+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "f047afa9-3bfa-4896-8c4f-8c1bcdf6c789",
+        "createdAt": "2026-12-04T14:24:57.670413+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "d3eb7e87-ad70-413a-9475-446b899b8dc3",
+        "createdAt": "2026-12-04T14:24:24.889017+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "dd244ff5-ab68-49b5-b711-38749bb32060"
+        }
+      },
+      {
+        "id": "cde8d88c-ebbc-49c8-a41e-e99e6e7e668b",
+        "createdAt": "2026-12-04T14:23:55.353537+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.divisor_saved",
+        "targetUserId": null,
+        "details": {
+          "new": "fixed-26",
+          "old": "fixed-30"
+        }
+      },
+      {
+        "id": "c9e1b069-4ebe-48e2-84cc-1d86437102f5",
+        "createdAt": "2026-12-04T14:23:53.910931+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.divisor_saved",
+        "targetUserId": null,
+        "details": {
+          "new": "fixed-30",
+          "old": "fixed-26"
+        }
+      },
+      {
+        "id": "a8119b44-a587-47d4-a60e-8fd808df6021",
+        "createdAt": "2026-12-04T14:23:41.874916+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "eaa2dec0-c613-4731-9687-2ae047169794",
+        "createdAt": "2026-12-04T14:22:59.755627+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_updated",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "id": "87f8d29c-130e-4f62-9442-8f0d4d43f014",
+          "new": {
+            "tag": "bonus",
+            "label": "E4 extra",
+            "month": "2026-11",
+            "amount": 900,
+            "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+          },
+          "old": {
+            "tag": "bonus",
+            "label": "E4 extra",
+            "month": "2026-11",
+            "amount": 800,
+            "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+          }
+        }
+      },
+      {
+        "id": "f19d2cf5-481f-4d19-a41e-d20652f088a7",
+        "createdAt": "2026-12-04T14:22:58.321468+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_staged",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "tag": "bonus",
+          "label": "E4 extra",
+          "month": "2026-11",
+          "amount": 800,
+          "acknowledged": false
+        }
+      },
+      {
+        "id": "5f1e7634-fe91-49b7-a8f8-e7e8727fa4a7",
+        "createdAt": "2026-12-04T14:22:52.009169+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "f8bfef61-91b3-4243-b427-003a27784906"
+        }
+      },
+      {
+        "id": "379343ad-e10c-4033-83b5-74a4c0c9685f",
+        "createdAt": "2026-12-04T14:22:39.808597+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "f4855ade-bdac-47e5-ae30-1ff8bdf216e7",
+        "createdAt": "2026-12-04T14:22:35.510253+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_staged",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "tag": "bonus",
+          "label": "E3 extra",
+          "month": "2026-11",
+          "amount": 700,
+          "acknowledged": false
+        }
+      },
+      {
+        "id": "40ea0fd0-42bf-4fdf-a3e6-4fec99263326",
+        "createdAt": "2026-12-04T14:22:18.224188+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_cancelled",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "id": "183d98d0-c8cb-466d-9737-e8ce40d876a4",
+          "tag": "bonus",
+          "label": "E1 extra",
+          "month": "2026-11",
+          "amount": 500,
+          "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+        }
+      },
+      {
+        "id": "f0596c3b-c4e7-4fec-8f72-d713802b20c7",
+        "createdAt": "2026-12-04T14:21:50.135228+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_staged",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "tag": "bonus",
+          "label": "E1 extra",
+          "month": "2026-11",
+          "amount": 500,
+          "acknowledged": false
+        }
+      },
+      {
+        "id": "a6c17d43-2e05-4966-a16d-38c9f9feeacc",
+        "createdAt": "2026-12-04T14:21:49.153304+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "45e87ab6-0aad-4af1-85c9-3b6784f90ab5"
+        }
+      },
+      {
+        "id": "5a16dfcb-0d85-46bd-bbff-f010fba4dbf8",
+        "createdAt": "2026-12-04T14:21:36.928362+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "57b84045-6fb2-4b07-a70a-22fddd846a19",
+        "createdAt": "2026-12-04T14:21:12.407548+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_locked",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "issuedOn": "2026-12-04"
+        }
+      },
+      {
+        "id": "2aaa7e2b-1466-459d-88da-a0af09c6882d",
+        "createdAt": "2026-12-04T14:21:06.562593+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "11f9da3c-3037-44bd-a475-1857b85b08fb"
+        }
+      },
+      {
+        "id": "34f739fb-583c-4a8b-add4-82b2dabf5133",
+        "createdAt": "2026-12-04T14:21:04.949719+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_cancelled",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "id": "8be47994-b890-47c6-b00f-70cf4e28bc39",
+          "tag": "bonus",
+          "label": "C5 extra",
+          "month": "2026-11",
+          "amount": 1000,
+          "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+        }
+      },
+      {
+        "id": "cc13fd08-9a46-4c73-968b-769d7a97a740",
+        "createdAt": "2026-12-04T14:20:58.324384+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.offcycle_staged",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "tag": "bonus",
+          "label": "C5 extra",
+          "month": "2026-11",
+          "amount": 1000,
+          "acknowledged": false
+        }
+      },
+      {
+        "id": "249439c9-e416-438b-9e64-332fb1882b70",
+        "createdAt": "2026-12-04T14:20:52.369665+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.divisor_saved",
+        "targetUserId": null,
+        "details": {
+          "new": "fixed-26",
+          "old": "fixed-30"
+        }
+      },
+      {
+        "id": "3f3d156e-072b-401f-ad92-7da168365fbe",
+        "createdAt": "2026-12-04T14:20:51.180012+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.divisor_saved",
+        "targetUserId": null,
+        "details": {
+          "new": "fixed-30",
+          "old": "fixed-26"
+        }
+      },
+      {
+        "id": "49b749e6-e943-4086-b306-cf5c2a785d5f",
+        "createdAt": "2026-12-04T14:20:33.527246+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "73a40121-657c-4e6c-870f-3b57ec49aed3",
+        "createdAt": "2026-12-04T14:20:18.449363+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "6811222e-aad0-4d99-a660-405ec9b07506",
+        "createdAt": "2026-12-04T14:19:35.780129+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_locked",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "issuedOn": "2026-12-04"
+        }
+      },
+      {
+        "id": "90bda5b3-e9df-4fe1-8d37-e6d195323ba7",
+        "createdAt": "2026-12-04T14:18:34.428938+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "6edf9469-6575-4fab-9d89-a5bc736ad1ff"
+        }
+      },
+      {
+        "id": "c25c5041-03ad-48cd-87a8-4e3d0dcd0438",
+        "createdAt": "2026-12-04T14:17:45.005172+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "b6ee9272-b6c9-492c-8a86-ccc1edb31d60",
+        "createdAt": "2026-12-04T14:17:21.113924+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "d348f49b-5601-4e9a-8445-6d0f34191601",
+        "createdAt": "2026-12-04T14:17:01.312361+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "493963ed-5870-4516-a028-0640ccef4588",
+        "createdAt": "2026-12-04T14:16:48.483979+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "5a9fbf50-81dd-464b-83c9-404c53aeaa26"
+        }
+      },
+      {
+        "id": "d64d0ebf-8db3-40dc-885b-37f181bb2de7",
+        "createdAt": "2026-12-04T14:16:35.866854+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "92313f3f-adb6-44cf-ba4c-ac6a668f6598",
+        "createdAt": "2026-12-04T14:15:53.705178+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "7ea21a4c-9f23-45cb-be08-fc5099f96b23",
+        "createdAt": "2026-12-04T14:15:39.241143+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "349675e7-603f-490b-b27b-2d2680803343"
+        }
+      },
+      {
+        "id": "faf553ac-da19-4c7b-bb51-d2881d85b6e3",
+        "createdAt": "2026-12-04T14:15:08.206321+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "47c8420b-b7f0-498f-bfde-8df2f10ff767",
+        "createdAt": "2026-12-04T14:14:48.447379+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": true
+        }
+      },
+      {
+        "id": "552d2e41-7085-4b32-8551-d477bdc21f7c",
+        "createdAt": "2026-12-04T14:14:33.22364+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "726fe161-03b4-4987-9f1f-3673873892a2"
+        }
+      },
+      {
+        "id": "53c856d4-03a0-4abd-ba14-8ba070d157da",
+        "createdAt": "2026-12-04T14:13:54.358244+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "a02ad83f-d9dc-471d-a6bf-8f5a687d2e96",
+        "createdAt": "2026-12-04T14:13:37.006614+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_approved",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "runId": "24db960d-0756-4db4-8134-afdd12381df2"
+        }
+      },
+      {
+        "id": "4867ebe1-7839-4780-96cf-60672ffa49d7",
+        "createdAt": "2026-12-04T14:11:53.719628+00:00",
+        "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": false
+        }
+      },
+      {
+        "id": "527a4241-5778-4db9-a6f9-cbab43442add",
+        "createdAt": "2026-12-04T14:11:10.437042+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.month_locked",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "issuedOn": "2026-12-04"
+        }
+      },
+      {
+        "id": "e363a940-d4fa-4f90-bb03-c2b8afbc0c22",
+        "createdAt": "2026-12-04T14:09:47.076814+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.run_completed",
+        "targetUserId": null,
+        "details": {
+          "month": "2026-11",
+          "payslips": 2,
+          "autoApproved": true
+        }
+      },
+      {
+        "id": "8a2f1666-dada-43d2-bc8e-d594605456ff",
+        "createdAt": "2026-11-25T06:51:10.339815+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.structure_saved",
+        "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "details": {
+          "changed_fields": [
+            "lines"
+          ],
+          "effective_from": "2026-11-01"
+        }
+      },
+      {
+        "id": "f972222b-299b-4104-bc19-bef407b87d94",
+        "createdAt": "2026-11-25T06:49:39.603506+00:00",
+        "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "action": "payroll.component_created",
+        "targetUserId": null,
+        "details": {
+          "changed_fields": [
+            "name",
+            "isBasic"
+          ]
+        }
+      }
+    ]
+  },
+  "heads": {
+    "status": 200,
+    "body": []
+  },
+  "pfConfig": {
+    "status": 200,
+    "body": [
+      {
+        "effectiveFrom": "2026-12-16",
+        "covered": true,
+        "updatedAt": "2026-12-16T17:51:49.528+00:00"
+      }
+    ]
+  },
+  "pfExclusions": {
+    "status": 200,
+    "body": {
+      "membershipIds": [],
+      "configuredMembershipIds": [],
+      "missingPfAccountMembershipIds": [],
+      "missingUanMembershipIds": [],
+      "missingBothMembershipIds": [
+        "a77fe2b6-5f72-4002-bd22-f30dde579473",
+        "6b767b00-5bdc-4ee4-9819-ac212097d558",
+        "f670c830-c2bf-43d7-a484-bee9ffb654cf",
+        "218bb2d3-a96c-4278-be1c-563389f66cb7",
+        "d16cf2be-baac-4abd-8de4-021d8c40e71b"
+      ]
+    }
+  },
+  "esiConfig": {
+    "status": 200,
+    "body": {
+      "rows": [],
+      "defaults": {
+        "employeeRate": "0.7500",
+        "employerRate": "3.2500",
+        "wageCeiling": "21000.00",
+        "dailyWageExemption": "176.00",
+        "wageBase": "basic",
+        "rounding": "up"
+      }
+    }
+  },
+  "esiExclusions": {
+    "status": 200,
+    "body": {
+      "membershipIds": [],
+      "configuredMembershipIds": [],
+      "missingEsiNumberMembershipIds": [
+        "a77fe2b6-5f72-4002-bd22-f30dde579473",
+        "6b767b00-5bdc-4ee4-9819-ac212097d558",
+        "f670c830-c2bf-43d7-a484-bee9ffb654cf",
+        "218bb2d3-a96c-4278-be1c-563389f66cb7",
+        "d16cf2be-baac-4abd-8de4-021d8c40e71b"
+      ]
+    }
+  },
+  "tdsConfig": {
+    "status": 200,
+    "body": {
+      "taxYear": "FY 2026-27",
+      "regime": "new",
+      "standardDeduction": "75000.00",
+      "slabs": [
+        {
+          "upto": 400000,
+          "ratePercent": 0
+        },
+        {
+          "upto": 800000,
+          "ratePercent": 5
+        },
+        {
+          "upto": 1200000,
+          "ratePercent": 10
+        },
+        {
+          "upto": 1600000,
+          "ratePercent": 15
+        },
+        {
+          "upto": 2000000,
+          "ratePercent": 20
+        },
+        {
+          "upto": 2400000,
+          "ratePercent": 25
+        },
+        {
+          "upto": null,
+          "ratePercent": 30
+        }
+      ],
+      "rebate": {
+        "section": "s.157",
+        "threshold": 1200000,
+        "residentOnly": true,
+        "description": "No tax on income up to ₹12 lakh; above it, marginal relief caps the payable tax at the amount exceeding ₹12 lakh"
+      },
+      "cessRatePercent": 4
+    }
+  },
+  "overrides": {
+    "status": 200,
+    "body": {
+      "month": "2026-12",
+      "overrides": []
+    }
+  },
+  "extras": {
+    "status": 200,
+    "body": []
+  },
+  "revisions": {
+    "status": 200,
+    "body": {
+      "month": "2026-12",
+      "rows": []
+    }
+  },
+  "revisions11": {
+    "status": 200,
+    "body": {
+      "month": "2026-11",
+      "rows": [
+        {
+          "userId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+          "employeeName": "Test Employee",
+          "employeeCode": "EMP-004",
+          "effectiveFrom": "2026-11-01",
+          "monthlyGross": "9000.00",
+          "previousFrom": null,
+          "previousGross": null
+        },
+        {
+          "userId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "employeeName": "TestTech",
+          "employeeCode": "EMP-002",
+          "effectiveFrom": "2026-11-01",
+          "monthlyGross": "8000.00",
+          "previousFrom": null,
+          "previousGross": null
+        }
+      ]
+    }
+  },
+  "structuresTestTech": {
+    "status": 200,
+    "body": [
+      {
+        "effectiveFrom": "2026-11-01",
+        "lines": [
+          {
+            "componentId": "f6f89207-f3a9-453a-8635-50129519c162",
+            "componentName": "Basic",
+            "amount": "8000.00",
+            "computedAmount": "8000.00"
+          }
+        ],
+        "createdAt": "2026-11-25T06:51:10.189423+00:00",
+        "updatedAt": "2026-11-25T06:51:10.129+00:00"
+      }
+    ]
+  },
+  "structuresTestEmployee": {
+    "status": 200,
+    "body": [
+      {
+        "effectiveFrom": "2026-11-01",
+        "lines": [
+          {
+            "componentId": "f6f89207-f3a9-453a-8635-50129519c162",
+            "componentName": "Basic",
+            "amount": "9000.00",
+            "computedAmount": "9000.00"
+          }
+        ],
+        "createdAt": "2026-12-04T14:09:11.06004+00:00",
+        "updatedAt": "2026-12-04T14:09:11.06004+00:00"
+      }
+    ]
+  },
+  "structuresTestAdmin": {
+    "status": 200,
+    "body": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "capturedAt": "2026-12-20T17:21:28.071Z",
+  "tabs": [
+    {
+      "tab": "components",
+      "violations": []
+    },
+    {
+      "tab": "structures",
+      "violations": []
+    },
+    {
+      "tab": "revisions",
+      "violations": []
+    },
+    {
+      "tab": "deductions",
+      "violations": []
+    },
+    {
+      "tab": "runs",
+      "violations": []
+    },
+    {
+      "tab": "extras",
+      "violations": []
+    },
+    {
+      "tab": "audit",
+      "violations": []
+    }
+  ]
+}

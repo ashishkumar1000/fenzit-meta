@@ -1,0 +1,123 @@
+{
+  "checks": [
+    {
+      "name": "PF card resolves December salary month start (baseline 2026-12-16 row not in force)",
+      "pass": true,
+      "detail": {
+        "off": "true",
+        "checked": false,
+        "text": "PF Deduction\nNot deducting\nPF rules"
+      }
+    },
+    {
+      "name": "PF rules dialog shows month-start date",
+      "pass": true,
+      "detail": "PF deduction\n12% of Basic Salary\nSalary limit\nAs per government rules\nNeeds a PF account number and a UAN\nBoth, or no PF is deducted\nWho pays PF?\nEmployees covered\nNo one\nStarts from\n1 Dec 2026\n\nNobody pays PF in the next salary payment, even employees who have a PF account number and a UAN.\n\nGot it"
+    },
+    {
+      "name": "HeadForm percent validation blocks 0 / 150 / 1.234 without posting",
+      "pass": true,
+      "detail": {
+        "saveDisabled": true,
+        "err0": "art. It applies from the first salary month whose first day is on or after that date (1 Jan 2027).\nIf you save another deduction with the same name and date, the old one will be replaced.\n\nCancel\nSave"
+      }
+    },
+    {
+      "name": "HeadForm copy resolves mid-month date to 1 Jan 2027 and enables Save",
+      "pass": true,
+      "detail": "Add Deduction\nDeduction name\nDeduction type\nFixed Amount Every Month\nPercentage of Salary\nPercentage\n\nEnter a percentage more than 0 and up to 100, with up to 2 decimal places.\n\nCalculate Percentage On\nTotal Salary\nBasic Salary\nStarts from\n\nChoose the date from which this deduction should start. It applies from the first salary month whose first day is on or after that date (1 Jan 2027).\nIf you save another deduction with the same name and date, the old one will be replaced.\n\nCancel\nSave"
+    },
+    {
+      "name": "History labels run_override_cleared and formats months in words",
+      "pass": true,
+      "detail": {
+        "hasReset": true,
+        "hasWords": true,
+        "raw": false,
+        "snippet": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nHistory\n\nSee all changes made to salary settings in your company. You can check who made the change, which employee it was for and what was changed.\n\nSUN, 20 DEC, 2026\n· 48 events\nDeduction deleted\nTest Admin made a change: QA PAYROLL — Midmonth\n10:03 pm\nDeduction deleted\nTest Admin made a change: QA PAYROLL — Welfare\n10:03 pm\nDeduction deleted\nTest Admin made a change: QA PAYR"
+      }
+    },
+    {
+      "name": "Structure editor Cancel opens discard guard",
+      "pass": true,
+      "detail": "Discard unsaved changes?\n\nThe salary details you typed for TestTech are not saved. If you close the editor, they are lost.\n\nDiscard\nKeep editing"
+    },
+    {
+      "name": "Structure editor Keep editing preserves draft; Discard closes without saving",
+      "pass": true,
+      "detail": {
+        "kept": "8500",
+        "writes": []
+      }
+    },
+    {
+      "name": "Runs Nov no horizontal overflow at 320",
+      "pass": true,
+      "detail": {
+        "sw": 320,
+        "iw": 320,
+        "bw": 320
+      }
+    },
+    {
+      "name": "Runs Nov no horizontal overflow at 360",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360,
+        "bw": 360
+      }
+    },
+    {
+      "name": "Lock tooltip visible and fits within 360 viewport",
+      "pass": true,
+      "detail": {
+        "l": 37,
+        "r": 323,
+        "t": 355.65625,
+        "b": 594.65625,
+        "iw": 360,
+        "vis": "visible",
+        "text": "November 2026 lockedYou cannot make any "
+      }
+    },
+    {
+      "name": "Lock info click opens receipt dialog",
+      "pass": true,
+      "detail": "November 2026 is now final\n\nYou cannot make any changes to salary, deductions or attendance for this month.\n\nOnce the mo"
+    },
+    {
+      "name": "Runs Nov no horizontal overflow at 390",
+      "pass": true,
+      "detail": {
+        "sw": 390,
+        "iw": 390,
+        "bw": 390
+      }
+    },
+    {
+      "name": "Runs Nov no horizontal overflow at 768",
+      "pass": true,
+      "detail": {
+        "sw": 768,
+        "iw": 768,
+        "bw": 768
+      }
+    },
+    {
+      "name": "Runs Nov no horizontal overflow at 1280",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280,
+        "bw": 1280
+      }
+    },
+    {
+      "name": "No console errors during local verify",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "console": []
+}

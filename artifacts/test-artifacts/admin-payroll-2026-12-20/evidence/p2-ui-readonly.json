@@ -1,0 +1,286 @@
+{
+  "checks": [
+    {
+      "name": "statutory alias opens Deductions and keeps active Deductions tab",
+      "pass": true,
+      "detail": {
+        "h2": [
+          "Government Deductions settings",
+          "PF Deduction",
+          "PF rules and coverage",
+          "Employees not covered by PF",
+          "ESI Deduction"
+        ],
+        "activeTab": [
+          "Salary",
+          "Deductions"
+        ],
+        "url": "/admin/company/payroll?tab=statutory"
+      }
+    },
+    {
+      "name": "invalid tab falls back to Components",
+      "pass": true,
+      "detail": {
+        "active": [
+          "Salary",
+          "Components"
+        ],
+        "tabs": [
+          "Salary",
+          "Components",
+          "Structure",
+          "Revisions",
+          "Deductions",
+          "Runs",
+          "Extra Payments",
+          "History"
+        ]
+      }
+    },
+    {
+      "name": "past month runs is read-only with back link",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nNovember 2026\nLocked\non 11 Dec, 9:12 am\n\nThis past month is read-only.\nBack to December 2026\n\nStarted at 11 Dec, 9:08 am · Finished at 11 Dec, 9:08 am\n\nDownload Excel\nEmployees\n3\nPayslips created\n2\nAmounts to recover\n₹0.00\n₹0.00\nNew recoveries this month\n₹0.00\nExtra salary paymen"
+    },
+    {
+      "name": "past month shows locked chip + lock receipt",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nNovember 2026\nLocked\non 11 Dec, 9:12 am\n\nThis past month is read-only.\nBack to D"
+    },
+    {
+      "name": "earlier runs expand showing 3 run rows",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nNovember 2026\nLocked\non 11 Dec, 9:12 am\n\nThis past month is read-only.\nBack to December 2026\n\nStarted at 11 Dec, 9:08 am · Finished at 11 Dec, 9:08 am\n\nDownload Excel\nEmployees\n3\nPayslips created\n2\nAmounts to recover\n₹0.00\n₹0.00\nNew recoveries this month\n₹0.00\nExtra salary payments\n0 in payslips\nESI monthly return\n\nDownload the ESI monthly contribution file for November 2026 once the calculation finishes.\n\nDownload ESI file\nEmployees left out\n1\n\nNo salary structure\n1\n\nReview\nImportant messages\n2\n\nTestTech: no PAN on the employment record\n\nReview\nHistory\nMONTH\tSTATUS\tPAYSLIPS\tSTARTED ON\n\nNovember 2026\nLatest\nLocked\nHide 3 earlier runs\n\t\nCompleted\t2\t\n11 Dec, 9:08 am\n\n\nRun #"
+    },
+    {
+      "name": "locked chip opens receipt dialog",
+      "pass": true,
+      "detail": "November 2026 is now final\n\nYou cannot make any changes to salary, deductions or attendance for this month.\n\nOnce the month is locked, it cannot be opened again. You cannot run the salary again or change any payslip.\n\nIf anything is missed, you can add it to the next month's salary. It will be paid along with the next month's salary.\n\nClose"
+    },
+    {
+      "name": "past month ESI export enabled state",
+      "pass": true,
+      "detail": {
+        "count": 1,
+        "disabled": false
+      }
+    },
+    {
+      "name": "revisions Nov shows 2 rows, first salary summary",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nSalary revisions\n\nSee every salary change that starts in a month, the pay it brings, and the pay it replaces.\n\nPrevious\nmonth\nNovember 2026\nNext\nmonth\nBack to December 2026\n2 revisions\n2 first salaries\nEMPLOYEE\tSTARTS FROM\tMONTHLY GROSS\tCHANGE\nTest Employee\nEMP-004\n\t1 Nov 2026\t₹9,000.00\tFirst salary\nTestTech\nEMP-002\n\t1 Nov 2026\t₹8,000.00\tFirst salary\n\nA revision dated after the 1st is first paid from the next month’s salary run."
+    },
+    {
+      "name": "revision deep link opens Structure for employee at revision",
+      "pass": true,
+      "detail": {
+        "url": "/admin/company/payroll?tab=structures&employee=1ff82783-a5ab-4ef3-87e2-2e79f013ccd5&revision=2026-11-01",
+        "text": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nHow a day’s pay is worked out\nEffective from November 2026\n\nDecides how much one day of salary is worth when pay is cut for leave without pay or a part month.\n\nPick how a day’s pay is worked out\n26 days\nDefault\nMonthly salary ÷ 26 (excludes weekly offs)\n30 days\nMonthly salary ÷ 30 (fixed 30-day month)\nActual days in the month\nMonthly salary ÷ 28–31 (calendar days)\nExample: ₹30,000/mo → ₹1,153.85/day\nSave\nSave is disabled until you pick a different option.\nSalary structure\nSelect Employee\nTestTech\nTestTech · EMP-002\nSalary revisions\nAdd revision\n\nChange the salary from a chosen month. Past and scheduled revisions are one pick away.\n\nChoose a salary revision\n1 Nov 2026\nCurrent\n\n₹8,000.00 monthly gross\n\nIn force from 1 Nov 2026 · EMP-002\n\nEdit\nSalary component\tHow it is ca",
+        "radios": [
+          {
+            "label": "26 days (default)",
+            "checked": true
+          },
+          {
+            "label": "30 days",
+            "checked": false
+          },
+          {
+            "label": "Actual days in the month",
+            "checked": false
+          },
+          {
+            "label": "1 Nov 2026, Current",
+            "checked": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "stale employee id reads as nobody chosen",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nHow a day’s pay is worked out\nEffective from November 2026\n\nDecides how much one day of salary is worth when pay is cut for leave without pay or a part month.\n\nPick how a day’s pay"
+    },
+    {
+      "name": "extras locked month disables add with reason",
+      "pass": true,
+      "detail": {
+        "text": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nExtra payments\nPrevious\nmonth\nNovember 2026\nNext\nmonth\nBack to December 2026\nAdd extra payment\n\nNovember 2026 is locked.\n\nOne-off pay or recovery for one employee in the salary month.\n\nNo extra payments for November 2026.\n\nThis month is locked. Extra payments for it can no longer be added.",
+        "addDisabled": true
+      }
+    },
+    {
+      "name": "extras future month disables add with salary-month reason",
+      "pass": true,
+      "detail": {
+        "text": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nExtra payments\nPrevious\nmonth\nJanuary 2027\nNext\nmonth\nBack to December 2026\nAdd extra payment\n\nExtra payments can only be added to December 2026.\n\nOne-off pay or recovery for one employee in the salary month.\n\nNo extra payments for January 2027.\n\nExtra payments added in the salary month show here.",
+        "addDisabled": true
+      }
+    },
+    {
+      "name": "extras unknown employee filter shows gentle not-found status",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nExtra payments\nPrevious\nmonth\nDecember 2026\nNext\nmonth\nAdd extra payment\n\nOne-off pay or recovery for one employee in the salary month.\n\nWe could not find that employee. Showing all employees.\n\nNo extra payments for December 2026.\n\nAdd a one-time extra payment or deduction to an "
+    },
+    {
+      "name": "Your Own Deductions shows empty state",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nGovernment Deductions\nEdit\nPF and ESI\nPF and ESI rules\nSwitch to Government Deductions\nYour Own Deductions\nYour own deductions\nYour rules\nYour Own Deductions settings\n\nWe take these after PF and ESI. The latest saved rule is the one that applies.\n\nAdd deduction\nNo deductions yet.\n\nAdd your first deduction and it will apply from the month you choose."
+    },
+    {
+      "name": "PF rules dialog opens and focuses Got it",
+      "pass": true,
+      "detail": {
+        "dtext": "PF rules and coverage\n\nDeduct PF only for employees with a PF account number and a UAN.\n\nPF rules\n12% of Basic Salary\nPF deduction\n12% of Basic Salary\nSalary limit\nAs per government rules\nNeeds a PF account number and a UAN\nBoth, or no PF is deducted\nWho pays PF?\nEmployees covered\nEmployees with both numbers, unless stopped below\nStarts from\n16 Dec 2026\n\nEmployees with both a PF account number and a UAN pay 12% of Basic Salary from the next salary payment, unless you stop PF for them below. Ever",
+        "active": "Got it"
+      }
+    },
+    {
+      "name": "PF rules Got it closes dialog",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "ESI rules dialog opens with defaults",
+      "pass": true,
+      "detail": {
+        "text": "ESI rules and coverage\n\nEmployees pay ESI only when they have an ESI number and are covered.\n\nEmployees covered\nNo one\nCoverage check\nEvery month\nIn force today\nNo revision yet\nChange the rules\nReset to default\nEmployee share (%)\nEmployer share (%)\nWage ceiling (₹ per month)\n\nEmployees earning more than this in a month are not covered.\n\nDaily-wage exemption (₹)\n\nNo employee share when the average daily wage is at or below this. The employer share still applies. Enter 0 to turn it off.\n\nRounding\n",
+        "esiVals": [
+          {
+            "name": "",
+            "value": "0.7500",
+            "disabled": false
+          },
+          {
+            "name": "",
+            "value": "3.2500",
+            "disabled": false
+          },
+          {
+            "name": "",
+            "value": "21000.00",
+            "disabled": false
+          },
+          {
+            "name": "",
+            "value": "176.00",
+            "disabled": false
+          },
+          {
+            "name": "",
+            "value": "2027-01-01",
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "Escape closes ESI rules",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "PF exclusions dialog opens with locked missing-details rows",
+      "pass": true,
+      "detail": "Employees not covered by PF\n\nTurn on the employees who should not pay PF. Employees missing a PF account number or a UAN stay locked, because PF never applies to them.\n\nAll\nWith PF details\nMissing PF details\nT\nTestTech\nEMP-002\nMissing PF account number or UAN\nTE\nTest Employee\nEMP-004\nMissing PF account number or UAN\nQE\nQA EMP Viewer\nEMP-012\nMissing PF account number or UAN\nQE\nQA EMP Active\nEMP-013\nMissing PF account number or UAN\n0 excluded after saving\nCancel\nSave changes"
+    },
+    {
+      "name": "Override dialog opens from deductions card",
+      "pass": true,
+      "detail": "Modify deductions – December 2026\n\nChange one employee’s deduction for December 2026.\n\nThe next calculation will use the amount you enter, not the calculated one.\n\nEmployee\nSelect employee...\nWhich amount do you want to change?\nPF – Employee's Share\nAmount per month\n₹\nAlready changed for December 2026\n\nNothing changed this month — every amount follows the company rule.\n\nI understand the company must make up any difference from the government amount.\nCancel\nSave changes"
+    },
+    {
+      "name": "Add component dialog opens with focused name and disabled Save",
+      "pass": true,
+      "detail": {
+        "open": true,
+        "active": "name",
+        "saveDisabled": [
+          true
+        ]
+      }
+    },
+    {
+      "name": "Esc closes Add component dialog and returns focus to opener",
+      "pass": true,
+      "detail": {
+        "activeText": "Add Salary Component",
+        "tag": "BUTTON"
+      }
+    },
+    {
+      "name": "Edit component empty name shows error and disables Save",
+      "pass": true,
+      "detail": {
+        "text": "Edit \"Basic\"\nComponent Name\n\nEnter the name of this salary component.\n\nPlease enter a component name.\n\nThis is Basic Salary.\nActive\nTurn this off if you no longer want to use this component.\nOld salary records will keep this component's name, but you cannot use it in new salary structures.\nCancel\nSave",
+        "saveDisabled": [
+          true
+        ]
+      }
+    },
+    {
+      "name": "Structure editor opens with existing amount and preview gross",
+      "pass": true,
+      "detail": {
+        "editor": true,
+        "gross": true
+      }
+    },
+    {
+      "name": "Structure editor preview updates with BE-priced gross",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nAdmin\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nHow a day’s pay is worked out\nEffective from November 2026\n\nDecides how much one day of salary is worth when pay is cut for leave without pay or a part month.\n\nPick how a day’s pay is worked out\n26 days\nDefault\nMonthly salary ÷ 26 (excludes weekly offs)\n30 days\nMonthly salary ÷ 3"
+    },
+    {
+      "name": "Dirty structure opens unsaved-changes guard on tab nav",
+      "pass": true,
+      "detail": "Discard unsaved changes?\n\nThe salary details you typed for TestTech are not saved. If you leave this tab, they are lost.\n\nDiscard\nKeep editing"
+    },
+    {
+      "name": "Keep editing stays on structures with draft intact",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin/company/payroll?tab=structures&employee=1ff82783-a5ab-4ef3-87e2-2e79f013ccd5"
+      }
+    },
+    {
+      "name": "Discard leaves tab and navigates",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin/company/payroll"
+      }
+    },
+    {
+      "name": "role viewer redirected/denied from payroll",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fpayroll",
+        "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nMy Details\nJobs\nSettings\nHelp & Support\nQA EMP Viewer\nTeam Member\nLog Out\n\nYou do not have permission to open that page.\nDismiss\n\nHello, QA EMP Viewer\nLoading…"
+      }
+    },
+    {
+      "name": "role employee redirected/denied from payroll",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fpayroll",
+        "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nMy Details\nJobs\nSettings\nHelp & Support\nTest Employee\nTeam Member\nLog Out\n\nYou do not have permission to open that page.\nDismiss\n\nHello, Test Employee\nLoading…"
+      }
+    },
+    {
+      "name": "role none redirected/denied from payroll",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/login",
+        "text": "Skip to main content\nLog in to Fenzit\nPhone or email\n\nUse the phone number or the email linked to your account.\n\nLogin"
+      }
+    },
+    {
+      "name": "owner sees past locked month read-only with lock receipt and no approval actions",
+      "pass": true,
+      "detail": "Console\n›\nSalary\nSalary\nOwner\n\nSet up how employee salaries are calculated and paid. Manage salary details, deductions and extra payments from here.\n\nComponents\nStructure\nRevisions\nDeductions\nRuns\nExtra Payments\nHistory\nNovember 2026\nLocked\non 11 Dec, 9:12 am\n\nThis past month is read-only.\nBack to December 2026\n\nStarted at 11 Dec, 9:08 am · Finished at 11 Dec, 9:08 am\n\nDownload Excel\nEmployees\n3\nPayslips created\n2\nAmounts to recover\n₹0.00\n₹0.00\nNew recoveries this month\n₹0.00\nExtra salary payments\n0 in payslips\nESI monthly return\n\nDownload the ESI monthly contribution file for November 2026 once the calculation finishes.\n\nDownload ESI file\nEmployees left out\n1\n\nNo salary structure\n1\n\nReview\nImportant messages\n2\n\nTestTech: no PAN on the employment record\n\nReview\nHistory\nMONTH\tSTATUS\tPAYSLIPS\tSTARTED ON\n\nNovember 2026\nLatest\nLocked\nShow 3 earlier runs\n\t\nCompleted\t2\t\n11 Dec, 9:08 am\n\n"
+    }
+  ],
+  "console": [],
+  "notes": {}
+}

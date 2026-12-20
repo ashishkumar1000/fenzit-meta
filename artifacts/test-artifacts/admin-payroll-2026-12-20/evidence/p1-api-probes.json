@@ -1,0 +1,3307 @@
+{
+  "capturedAt": "2026-12-20T16:12:45.132Z",
+  "cases": [
+    {
+      "name": "auth-components-none",
+      "method": "GET",
+      "path": "/payroll/components",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "auth-settings-none",
+      "method": "GET",
+      "path": "/payroll/settings",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "auth-runs-none",
+      "method": "GET",
+      "path": "/payroll/runs",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "auth-extras-none",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "auth-heads-none",
+      "method": "GET",
+      "path": "/payroll/deduction-heads",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "auth-components-viewer",
+      "method": "GET",
+      "path": "/payroll/components",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-settings-viewer",
+      "method": "GET",
+      "path": "/payroll/settings",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-runs-viewer",
+      "method": "GET",
+      "path": "/payroll/runs",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-extras-viewer",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-heads-viewer",
+      "method": "GET",
+      "path": "/payroll/deduction-heads",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-components-employee",
+      "method": "GET",
+      "path": "/payroll/components",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-settings-employee",
+      "method": "GET",
+      "path": "/payroll/settings",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-runs-employee",
+      "method": "GET",
+      "path": "/payroll/runs",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-extras-employee",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "auth-heads-employee",
+      "method": "GET",
+      "path": "/payroll/deduction-heads",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "no-token-components",
+      "method": "GET",
+      "path": "/payroll/components",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "viewer-create-component",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "employee-extras",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12",
+      "role": "employee",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "month-status-current",
+      "method": "GET",
+      "path": "/payroll/months/current",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "runnableMonth": "2026-12",
+        "canRun": false,
+        "runBlockedReason": "You can run December from 1 January",
+        "reminderPhase": null,
+        "pendingLeaveRequests": 0,
+        "missingCheckouts": 0,
+        "divisorConvention": "fixed-26",
+        "lastRunDivisor": null,
+        "approval": {
+          "state": "none",
+          "approvedAt": null,
+          "approvedByName": null,
+          "canApprove": false
+        },
+        "canLock": false,
+        "lockBlockedReason": "Only TestOwner can lock salary",
+        "stagedExtras": {
+          "count": 0,
+          "notInLastRun": 0
+        },
+        "ownerName": "TestOwner",
+        "cutoffDay": null,
+        "payDate": null,
+        "effectiveFrom": null,
+        "locked": false,
+        "firstPayrollMonth": "2026-11",
+        "notRunnableReason": null
+      }
+    },
+    {
+      "name": "month-status-2026-12",
+      "method": "GET",
+      "path": "/payroll/months/2026-12",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "runnableMonth": "2026-12",
+        "canRun": false,
+        "runBlockedReason": "You can run December from 1 January",
+        "reminderPhase": null,
+        "pendingLeaveRequests": 0,
+        "missingCheckouts": 0,
+        "divisorConvention": "fixed-26",
+        "lastRunDivisor": null,
+        "approval": {
+          "state": "none",
+          "approvedAt": null,
+          "approvedByName": null,
+          "canApprove": false
+        },
+        "canLock": false,
+        "lockBlockedReason": "Only TestOwner can lock salary",
+        "stagedExtras": {
+          "count": 0,
+          "notInLastRun": 0
+        },
+        "ownerName": "TestOwner",
+        "cutoffDay": null,
+        "payDate": null,
+        "effectiveFrom": null,
+        "locked": false,
+        "firstPayrollMonth": "2026-11",
+        "notRunnableReason": null
+      }
+    },
+    {
+      "name": "month-status-2026-11",
+      "method": "GET",
+      "path": "/payroll/months/2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-11",
+        "runnableMonth": "2026-12",
+        "canRun": false,
+        "runBlockedReason": "November 2026 is locked — its payslips are final and cannot be re-run",
+        "reminderPhase": null,
+        "pendingLeaveRequests": 0,
+        "missingCheckouts": 0,
+        "divisorConvention": "fixed-26",
+        "lastRunDivisor": "fixed-26",
+        "approval": {
+          "state": "approved",
+          "approvedAt": "2026-12-11T03:39:21.779058+00:00",
+          "approvedByName": "TestOwner",
+          "canApprove": false
+        },
+        "canLock": false,
+        "lockBlockedReason": "Only TestOwner can lock salary",
+        "stagedExtras": {
+          "count": 0,
+          "notInLastRun": 0
+        },
+        "ownerName": "TestOwner",
+        "cutoffDay": null,
+        "payDate": null,
+        "effectiveFrom": null,
+        "locked": true,
+        "firstPayrollMonth": "2026-11",
+        "notRunnableReason": null
+      }
+    },
+    {
+      "name": "month-status-2027-01",
+      "method": "GET",
+      "path": "/payroll/months/2027-01",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2027-01",
+        "runnableMonth": "2026-12",
+        "canRun": false,
+        "runBlockedReason": "You can run January from 1 February",
+        "reminderPhase": null,
+        "pendingLeaveRequests": 0,
+        "missingCheckouts": 0,
+        "divisorConvention": "fixed-26",
+        "lastRunDivisor": null,
+        "approval": {
+          "state": "none",
+          "approvedAt": null,
+          "approvedByName": null,
+          "canApprove": false
+        },
+        "canLock": false,
+        "lockBlockedReason": "Only TestOwner can lock salary",
+        "stagedExtras": {
+          "count": 0,
+          "notInLastRun": 0
+        },
+        "ownerName": "TestOwner",
+        "cutoffDay": null,
+        "payDate": null,
+        "effectiveFrom": null,
+        "locked": false,
+        "firstPayrollMonth": "2026-11",
+        "notRunnableReason": null
+      }
+    },
+    {
+      "name": "month-status-2026-13",
+      "method": "GET",
+      "path": "/payroll/months/2026-13",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM, or current"
+      }
+    },
+    {
+      "name": "month-status-2026-00",
+      "method": "GET",
+      "path": "/payroll/months/2026-00",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM, or current"
+      }
+    },
+    {
+      "name": "month-status-0000-01",
+      "method": "GET",
+      "path": "/payroll/months/0000-01",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "0000-01",
+        "runnableMonth": "2026-12",
+        "canRun": false,
+        "runBlockedReason": "January 0000 was paid outside Fenzit — your first salary month is November 2026",
+        "reminderPhase": null,
+        "pendingLeaveRequests": 0,
+        "missingCheckouts": 0,
+        "divisorConvention": "fixed-26",
+        "lastRunDivisor": null,
+        "approval": {
+          "state": "none",
+          "approvedAt": null,
+          "approvedByName": null,
+          "canApprove": false
+        },
+        "canLock": false,
+        "lockBlockedReason": "Only TestOwner can lock salary",
+        "stagedExtras": {
+          "count": 0,
+          "notInLastRun": 0
+        },
+        "ownerName": "TestOwner",
+        "cutoffDay": null,
+        "payDate": null,
+        "effectiveFrom": null,
+        "locked": false,
+        "firstPayrollMonth": "2026-11",
+        "notRunnableReason": "January 0000 was paid outside Fenzit — the first salary month is November 2026"
+      }
+    },
+    {
+      "name": "month-status-bad",
+      "method": "GET",
+      "path": "/payroll/months/bad",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM, or current"
+      }
+    },
+    {
+      "name": "month-status-2026-12-01",
+      "method": "GET",
+      "path": "/payroll/months/2026-12-01",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM, or current"
+      }
+    },
+    {
+      "name": "month-status-noauth",
+      "method": "GET",
+      "path": "/payroll/months/current",
+      "role": "none",
+      "status": 401,
+      "body": {
+        "statusCode": 401,
+        "error_code": "UNAUTHORIZED",
+        "message": "Missing or malformed Authorization header"
+      }
+    },
+    {
+      "name": "lock-nov",
+      "method": "GET",
+      "path": "/payroll/months/2026-11/lock",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-11",
+        "lockedAt": "2026-12-11T03:42:09.904253+00:00",
+        "lockedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+        "confirmation": {
+          "remedy": "If anything is missed, you can add it to the next month's salary. It will be paid along with the next month's salary.",
+          "statement": "You cannot make any changes to salary, deductions or attendance for this month.",
+          "permanence": "Once the month is locked, it cannot be opened again. You cannot run the salary again or change any payslip.",
+          "stagedOffCycleLines": []
+        }
+      }
+    },
+    {
+      "name": "lock-dec-404",
+      "method": "GET",
+      "path": "/payroll/months/2026-12/lock",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "December 2026 is not locked"
+      }
+    },
+    {
+      "name": "lock-bad-month",
+      "method": "GET",
+      "path": "/payroll/months/bad/lock",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "revisions-",
+      "method": "GET",
+      "path": "/payroll/salary-revisions",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "rows": []
+      }
+    },
+    {
+      "name": "revisions-?month=2026-12",
+      "method": "GET",
+      "path": "/payroll/salary-revisions?month=2026-12",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "rows": []
+      }
+    },
+    {
+      "name": "revisions-?month=2026-11",
+      "method": "GET",
+      "path": "/payroll/salary-revisions?month=2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-11",
+        "rows": [
+          {
+            "userId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "employeeCode": "EMP-004",
+            "effectiveFrom": "2026-11-01",
+            "monthlyGross": "9000.00",
+            "previousFrom": null,
+            "previousGross": null
+          },
+          {
+            "userId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+            "employeeName": "TestTech",
+            "employeeCode": "EMP-002",
+            "effectiveFrom": "2026-11-01",
+            "monthlyGross": "8000.00",
+            "previousFrom": null,
+            "previousGross": null
+          }
+        ]
+      }
+    },
+    {
+      "name": "revisions-?month=2026-13",
+      "method": "GET",
+      "path": "/payroll/salary-revisions?month=2026-13",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be YYYY-MM"
+      }
+    },
+    {
+      "name": "revisions-?month=0000-01",
+      "method": "GET",
+      "path": "/payroll/salary-revisions?month=0000-01",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "0000-01",
+        "rows": []
+      }
+    },
+    {
+      "name": "revisions-?month=bad",
+      "method": "GET",
+      "path": "/payroll/salary-revisions?month=bad",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be YYYY-MM"
+      }
+    },
+    {
+      "name": "overrides-no-month",
+      "method": "GET",
+      "path": "/payroll/run-overrides",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "overrides-bad-month",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-13",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "overrides-bad-user",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-12&userId=abc",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "userId must be a valid employee id"
+      }
+    },
+    {
+      "name": "overrides-bad-field",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-12&field=xyz",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "field must be pf_employee, esi_employee or tds"
+      }
+    },
+    {
+      "name": "overrides-unknown-user",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-12&userId=00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "overrides": []
+      }
+    },
+    {
+      "name": "overrides-nov",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "month": "2026-11",
+        "overrides": []
+      }
+    },
+    {
+      "name": "extras-no-month",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "extras-bad-month",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-13",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "extras-bad-membership",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12&membershipId=abc",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "extras-unknown-membership",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12&membershipId=00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "extras-nov",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "audit",
+      "method": "GET",
+      "path": "/payroll/audit",
+      "role": "admin",
+      "status": 200,
+      "body": [
+        {
+          "id": "90e6a546-6590-4fce-8695-0ff36a7a2919",
+          "createdAt": "2026-12-16T17:51:49.812457+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.pf_config_saved",
+          "targetUserId": null,
+          "details": {
+            "covered": true,
+            "effective_from": "2026-12-16"
+          }
+        },
+        {
+          "id": "7b0e9fc0-b7ed-4f54-8db6-0f65803575f6",
+          "createdAt": "2026-12-11T03:42:10.692244+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_locked",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "issuedOn": "2026-12-11"
+          }
+        },
+        {
+          "id": "a23c3994-e365-4dfe-8b98-fe9a937459fe",
+          "createdAt": "2026-12-11T03:41:10.068373+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.offcycle_cancelled",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "id": "5c64255a-9467-48e2-99eb-23a8e8f7c24b",
+            "tag": "bonus",
+            "label": "QA approval gate test",
+            "month": "2026-11",
+            "amount": 500,
+            "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+          }
+        },
+        {
+          "id": "0bef2cd6-2ff9-4b28-b4b9-9d34ed4d9916",
+          "createdAt": "2026-12-11T03:40:43.134272+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_staged",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "tag": "bonus",
+            "label": "QA approval gate test",
+            "month": "2026-11",
+            "amount": 500,
+            "acknowledged": false
+          }
+        },
+        {
+          "id": "4b01bf48-8fd0-46ce-84c5-5629c57be75b",
+          "createdAt": "2026-12-11T03:39:22.510119+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba"
+          }
+        },
+        {
+          "id": "d2fc8fcf-a1bf-4760-a6ff-497ee91dba8a",
+          "createdAt": "2026-12-11T03:38:10.374312+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "3d58a90d-ec37-4cc1-bbc4-c7405c5452a8",
+          "createdAt": "2026-12-04T14:46:22.751895+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "approvedBy": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+            "autoApproved": true
+          }
+        },
+        {
+          "id": "22366e89-65ed-49ca-8545-ed6f8f64edb0",
+          "createdAt": "2026-12-04T14:29:48.352458+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "302bcff7-749b-45a2-8a03-1811db5c68bd"
+          }
+        },
+        {
+          "id": "8013e59c-a7da-4d64-a84f-607fe8980077",
+          "createdAt": "2026-12-04T14:28:52.258789+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "7356474b-19f2-4329-97a4-90ad3c18bda1",
+          "createdAt": "2026-12-04T14:28:23.37852+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "f7dc83d3-6e69-451e-b5a4-f02e8b89dadc"
+          }
+        },
+        {
+          "id": "460d9473-dfd3-4305-9a71-45aad45d1077",
+          "createdAt": "2026-12-04T14:27:43.516313+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "0fb6f7cb-bbe6-4bbb-83c9-5f59fef4ceba",
+          "createdAt": "2026-12-04T14:27:01.456773+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "68d5e8db-4067-48d8-a761-fc519bdc3f78"
+          }
+        },
+        {
+          "id": "37df3616-f77c-4cd7-9ae5-4c0b1dea3c39",
+          "createdAt": "2026-12-04T14:26:48.408483+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "014a5829-f207-4895-b5f5-8c24f9c6be0c",
+          "createdAt": "2026-12-04T14:26:37.195935+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "379d4b8e-1624-4e89-878d-9faa0699f9f6"
+          }
+        },
+        {
+          "id": "245ddaac-c018-4a96-86b8-8f3aab89de54",
+          "createdAt": "2026-12-04T14:25:39.684858+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "f047afa9-3bfa-4896-8c4f-8c1bcdf6c789",
+          "createdAt": "2026-12-04T14:24:57.670413+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "d3eb7e87-ad70-413a-9475-446b899b8dc3",
+          "createdAt": "2026-12-04T14:24:24.889017+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "dd244ff5-ab68-49b5-b711-38749bb32060"
+          }
+        },
+        {
+          "id": "cde8d88c-ebbc-49c8-a41e-e99e6e7e668b",
+          "createdAt": "2026-12-04T14:23:55.353537+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.divisor_saved",
+          "targetUserId": null,
+          "details": {
+            "new": "fixed-26",
+            "old": "fixed-30"
+          }
+        },
+        {
+          "id": "c9e1b069-4ebe-48e2-84cc-1d86437102f5",
+          "createdAt": "2026-12-04T14:23:53.910931+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.divisor_saved",
+          "targetUserId": null,
+          "details": {
+            "new": "fixed-30",
+            "old": "fixed-26"
+          }
+        },
+        {
+          "id": "a8119b44-a587-47d4-a60e-8fd808df6021",
+          "createdAt": "2026-12-04T14:23:41.874916+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "eaa2dec0-c613-4731-9687-2ae047169794",
+          "createdAt": "2026-12-04T14:22:59.755627+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_updated",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "id": "87f8d29c-130e-4f62-9442-8f0d4d43f014",
+            "new": {
+              "tag": "bonus",
+              "label": "E4 extra",
+              "month": "2026-11",
+              "amount": 900,
+              "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+            },
+            "old": {
+              "tag": "bonus",
+              "label": "E4 extra",
+              "month": "2026-11",
+              "amount": 800,
+              "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+            }
+          }
+        },
+        {
+          "id": "f19d2cf5-481f-4d19-a41e-d20652f088a7",
+          "createdAt": "2026-12-04T14:22:58.321468+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_staged",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "tag": "bonus",
+            "label": "E4 extra",
+            "month": "2026-11",
+            "amount": 800,
+            "acknowledged": false
+          }
+        },
+        {
+          "id": "5f1e7634-fe91-49b7-a8f8-e7e8727fa4a7",
+          "createdAt": "2026-12-04T14:22:52.009169+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "f8bfef61-91b3-4243-b427-003a27784906"
+          }
+        },
+        {
+          "id": "379343ad-e10c-4033-83b5-74a4c0c9685f",
+          "createdAt": "2026-12-04T14:22:39.808597+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "f4855ade-bdac-47e5-ae30-1ff8bdf216e7",
+          "createdAt": "2026-12-04T14:22:35.510253+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_staged",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "tag": "bonus",
+            "label": "E3 extra",
+            "month": "2026-11",
+            "amount": 700,
+            "acknowledged": false
+          }
+        },
+        {
+          "id": "40ea0fd0-42bf-4fdf-a3e6-4fec99263326",
+          "createdAt": "2026-12-04T14:22:18.224188+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_cancelled",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "id": "183d98d0-c8cb-466d-9737-e8ce40d876a4",
+            "tag": "bonus",
+            "label": "E1 extra",
+            "month": "2026-11",
+            "amount": 500,
+            "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+          }
+        },
+        {
+          "id": "f0596c3b-c4e7-4fec-8f72-d713802b20c7",
+          "createdAt": "2026-12-04T14:21:50.135228+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_staged",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "tag": "bonus",
+            "label": "E1 extra",
+            "month": "2026-11",
+            "amount": 500,
+            "acknowledged": false
+          }
+        },
+        {
+          "id": "a6c17d43-2e05-4966-a16d-38c9f9feeacc",
+          "createdAt": "2026-12-04T14:21:49.153304+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "45e87ab6-0aad-4af1-85c9-3b6784f90ab5"
+          }
+        },
+        {
+          "id": "5a16dfcb-0d85-46bd-bbff-f010fba4dbf8",
+          "createdAt": "2026-12-04T14:21:36.928362+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "57b84045-6fb2-4b07-a70a-22fddd846a19",
+          "createdAt": "2026-12-04T14:21:12.407548+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_locked",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "issuedOn": "2026-12-04"
+          }
+        },
+        {
+          "id": "2aaa7e2b-1466-459d-88da-a0af09c6882d",
+          "createdAt": "2026-12-04T14:21:06.562593+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "11f9da3c-3037-44bd-a475-1857b85b08fb"
+          }
+        },
+        {
+          "id": "34f739fb-583c-4a8b-add4-82b2dabf5133",
+          "createdAt": "2026-12-04T14:21:04.949719+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_cancelled",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "id": "8be47994-b890-47c6-b00f-70cf4e28bc39",
+            "tag": "bonus",
+            "label": "C5 extra",
+            "month": "2026-11",
+            "amount": 1000,
+            "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf"
+          }
+        },
+        {
+          "id": "cc13fd08-9a46-4c73-968b-769d7a97a740",
+          "createdAt": "2026-12-04T14:20:58.324384+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.offcycle_staged",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "tag": "bonus",
+            "label": "C5 extra",
+            "month": "2026-11",
+            "amount": 1000,
+            "acknowledged": false
+          }
+        },
+        {
+          "id": "249439c9-e416-438b-9e64-332fb1882b70",
+          "createdAt": "2026-12-04T14:20:52.369665+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.divisor_saved",
+          "targetUserId": null,
+          "details": {
+            "new": "fixed-26",
+            "old": "fixed-30"
+          }
+        },
+        {
+          "id": "3f3d156e-072b-401f-ad92-7da168365fbe",
+          "createdAt": "2026-12-04T14:20:51.180012+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.divisor_saved",
+          "targetUserId": null,
+          "details": {
+            "new": "fixed-30",
+            "old": "fixed-26"
+          }
+        },
+        {
+          "id": "49b749e6-e943-4086-b306-cf5c2a785d5f",
+          "createdAt": "2026-12-04T14:20:33.527246+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "73a40121-657c-4e6c-870f-3b57ec49aed3",
+          "createdAt": "2026-12-04T14:20:18.449363+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "6811222e-aad0-4d99-a660-405ec9b07506",
+          "createdAt": "2026-12-04T14:19:35.780129+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_locked",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "issuedOn": "2026-12-04"
+          }
+        },
+        {
+          "id": "90bda5b3-e9df-4fe1-8d37-e6d195323ba7",
+          "createdAt": "2026-12-04T14:18:34.428938+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "6edf9469-6575-4fab-9d89-a5bc736ad1ff"
+          }
+        },
+        {
+          "id": "c25c5041-03ad-48cd-87a8-4e3d0dcd0438",
+          "createdAt": "2026-12-04T14:17:45.005172+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "b6ee9272-b6c9-492c-8a86-ccc1edb31d60",
+          "createdAt": "2026-12-04T14:17:21.113924+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "d348f49b-5601-4e9a-8445-6d0f34191601",
+          "createdAt": "2026-12-04T14:17:01.312361+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "493963ed-5870-4516-a028-0640ccef4588",
+          "createdAt": "2026-12-04T14:16:48.483979+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "5a9fbf50-81dd-464b-83c9-404c53aeaa26"
+          }
+        },
+        {
+          "id": "d64d0ebf-8db3-40dc-885b-37f181bb2de7",
+          "createdAt": "2026-12-04T14:16:35.866854+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "92313f3f-adb6-44cf-ba4c-ac6a668f6598",
+          "createdAt": "2026-12-04T14:15:53.705178+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "7ea21a4c-9f23-45cb-be08-fc5099f96b23",
+          "createdAt": "2026-12-04T14:15:39.241143+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "349675e7-603f-490b-b27b-2d2680803343"
+          }
+        },
+        {
+          "id": "faf553ac-da19-4c7b-bb51-d2881d85b6e3",
+          "createdAt": "2026-12-04T14:15:08.206321+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "47c8420b-b7f0-498f-bfde-8df2f10ff767",
+          "createdAt": "2026-12-04T14:14:48.447379+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": true
+          }
+        },
+        {
+          "id": "552d2e41-7085-4b32-8551-d477bdc21f7c",
+          "createdAt": "2026-12-04T14:14:33.22364+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "726fe161-03b4-4987-9f1f-3673873892a2"
+          }
+        },
+        {
+          "id": "53c856d4-03a0-4abd-ba14-8ba070d157da",
+          "createdAt": "2026-12-04T14:13:54.358244+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "a02ad83f-d9dc-471d-a6bf-8f5a687d2e96",
+          "createdAt": "2026-12-04T14:13:37.006614+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_approved",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "runId": "24db960d-0756-4db4-8134-afdd12381df2"
+          }
+        },
+        {
+          "id": "4867ebe1-7839-4780-96cf-60672ffa49d7",
+          "createdAt": "2026-12-04T14:11:53.719628+00:00",
+          "actorId": "f9bcc7a1-d976-49f5-bc20-99b3c74159e1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": false
+          }
+        },
+        {
+          "id": "527a4241-5778-4db9-a6f9-cbab43442add",
+          "createdAt": "2026-12-04T14:11:10.437042+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.month_locked",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "issuedOn": "2026-12-04"
+          }
+        },
+        {
+          "id": "e363a940-d4fa-4f90-bb03-c2b8afbc0c22",
+          "createdAt": "2026-12-04T14:09:47.076814+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.run_completed",
+          "targetUserId": null,
+          "details": {
+            "month": "2026-11",
+            "payslips": 2,
+            "autoApproved": true
+          }
+        },
+        {
+          "id": "8a2f1666-dada-43d2-bc8e-d594605456ff",
+          "createdAt": "2026-11-25T06:51:10.339815+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.structure_saved",
+          "targetUserId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+          "details": {
+            "changed_fields": [
+              "lines"
+            ],
+            "effective_from": "2026-11-01"
+          }
+        },
+        {
+          "id": "f972222b-299b-4104-bc19-bef407b87d94",
+          "createdAt": "2026-11-25T06:49:39.603506+00:00",
+          "actorId": "2db9f2b4-2ced-46c7-8fe7-b0ad5df031b1",
+          "action": "payroll.component_created",
+          "targetUserId": null,
+          "details": {
+            "changed_fields": [
+              "name",
+              "isBasic"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "esi-export-no-month",
+      "method": "GET",
+      "path": "/payroll/esi/mc-export",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "esi-export-bad-month",
+      "method": "GET",
+      "path": "/payroll/esi/mc-export?month=2026-13",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "esi-export-dec",
+      "method": "GET",
+      "path": "/payroll/esi/mc-export?month=2026-12",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No payslips exist for 2026-12 — run payroll for 2026-12 first"
+      }
+    },
+    {
+      "name": "esi-export-nov",
+      "method": "GET",
+      "path": "/payroll/esi/mc-export?month=2026-11",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "No one is insured under ESI in 2026-11, so there is nothing to upload"
+      }
+    },
+    {
+      "name": "payslips-nov",
+      "method": "GET",
+      "path": "/payroll/payslips?month=2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": [
+        {
+          "id": "9933e664-8fc7-43e5-b633-f51aa99f6dda",
+          "membershipId": "f670c830-c2bf-43d7-a484-bee9ffb654cf",
+          "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba",
+          "month": "2026-11",
+          "slipNumber": "PS-2026-11-0007",
+          "employeeName": "TestTech",
+          "employeeCode": "EMP-002",
+          "fatherName": null,
+          "motherName": null,
+          "spouseName": null,
+          "designation": null,
+          "department": null,
+          "pan": null,
+          "uanNumber": null,
+          "bankAccountNumber": null,
+          "ifscCode": null,
+          "bankName": null,
+          "dateOfJoining": "2026-10-21",
+          "establishmentName": "TestOwnerWorks",
+          "establishmentAddress": "Mumbai",
+          "wagePeriodStart": "2026-11-01",
+          "wagePeriodEnd": "2026-11-30",
+          "divisorConvention": "fixed-26",
+          "cutoffDay": null,
+          "payDate": null,
+          "payableDays": 26,
+          "lopDays": 4,
+          "paidDays": 22,
+          "daysWorked": 19,
+          "grossEarnings": 6769.23,
+          "pfEmployee": 0,
+          "pfEmployer": 0,
+          "esiEmployee": 0,
+          "esiEmployer": 0,
+          "tds": 0,
+          "otherDeductions": 0,
+          "totalDeductions": 0,
+          "netWages": 6769.23,
+          "earningLines": [
+            {
+              "name": "Basic",
+              "amount": 6769.23
+            }
+          ],
+          "deductionLines": [
+            {
+              "source": "pf_employee",
+              "amount": 0
+            },
+            {
+              "source": "esi_employee",
+              "amount": 0
+            },
+            {
+              "source": "tds",
+              "amount": 0
+            }
+          ],
+          "leaveBalances": [
+            {
+              "code": "bereavement",
+              "name": "Bereavement",
+              "accrued": 0,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 0
+            },
+            {
+              "code": "earned",
+              "name": "Earned Leave",
+              "accrued": 2,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 2
+            },
+            {
+              "code": "sick",
+              "name": "Sick Leave",
+              "accrued": 1,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 1
+            }
+          ],
+          "warnings": [],
+          "extrasNote": {
+            "recoveredThisMonth": null,
+            "carriedToNextRun": null
+          },
+          "createdAt": "2026-12-11T03:38:09.228931+00:00",
+          "pdf": {
+            "status": "none"
+          }
+        },
+        {
+          "id": "fae458f8-9271-4aa4-9a7e-b84fc10d0244",
+          "membershipId": "218bb2d3-a96c-4278-be1c-563389f66cb7",
+          "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba",
+          "month": "2026-11",
+          "slipNumber": "PS-2026-11-0008",
+          "employeeName": "Test Employee",
+          "employeeCode": "EMP-004",
+          "fatherName": null,
+          "motherName": null,
+          "spouseName": null,
+          "designation": null,
+          "department": null,
+          "pan": null,
+          "uanNumber": null,
+          "bankAccountNumber": null,
+          "ifscCode": null,
+          "bankName": null,
+          "dateOfJoining": "2026-10-21",
+          "establishmentName": "TestOwnerWorks",
+          "establishmentAddress": "Mumbai",
+          "wagePeriodStart": "2026-11-01",
+          "wagePeriodEnd": "2026-11-30",
+          "divisorConvention": "fixed-26",
+          "cutoffDay": null,
+          "payDate": null,
+          "payableDays": 26,
+          "lopDays": 4,
+          "paidDays": 22,
+          "daysWorked": 19,
+          "grossEarnings": 7615.38,
+          "pfEmployee": 0,
+          "pfEmployer": 0,
+          "esiEmployee": 0,
+          "esiEmployer": 0,
+          "tds": 0,
+          "otherDeductions": 0,
+          "totalDeductions": 0,
+          "netWages": 7615.38,
+          "earningLines": [
+            {
+              "name": "Basic",
+              "amount": 7615.38
+            }
+          ],
+          "deductionLines": [
+            {
+              "source": "pf_employee",
+              "amount": 0
+            },
+            {
+              "source": "esi_employee",
+              "amount": 0
+            },
+            {
+              "source": "tds",
+              "amount": 0
+            }
+          ],
+          "leaveBalances": [
+            {
+              "code": "bereavement",
+              "name": "Bereavement",
+              "accrued": 0,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 0
+            },
+            {
+              "code": "earned",
+              "name": "Earned Leave",
+              "accrued": 2,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 2
+            },
+            {
+              "code": "sick",
+              "name": "Sick Leave",
+              "accrued": 1,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 1
+            }
+          ],
+          "warnings": [],
+          "extrasNote": {
+            "recoveredThisMonth": null,
+            "carriedToNextRun": null
+          },
+          "createdAt": "2026-12-11T03:38:09.228931+00:00",
+          "pdf": {
+            "status": "none"
+          }
+        }
+      ]
+    },
+    {
+      "name": "payslips-bad-month",
+      "method": "GET",
+      "path": "/payroll/payslips?month=bad",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "payslips-export-nov",
+      "method": "GET",
+      "path": "/payroll/payslips/export?month=2026-11",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "bytes": 13462,
+        "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "disposition": "attachment; filename=\"salary-2026-11.xlsx\""
+      }
+    },
+    {
+      "name": "payslips-me-admin",
+      "method": "GET",
+      "path": "/payroll/payslips/me",
+      "role": "admin",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "payslips-me-employee",
+      "method": "GET",
+      "path": "/payroll/payslips/me",
+      "role": "employee",
+      "status": 200,
+      "body": [
+        {
+          "id": "fae458f8-9271-4aa4-9a7e-b84fc10d0244",
+          "membershipId": "218bb2d3-a96c-4278-be1c-563389f66cb7",
+          "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba",
+          "month": "2026-11",
+          "slipNumber": "PS-2026-11-0008",
+          "employeeName": "Test Employee",
+          "employeeCode": "EMP-004",
+          "fatherName": null,
+          "motherName": null,
+          "spouseName": null,
+          "designation": null,
+          "department": null,
+          "pan": null,
+          "uanNumber": null,
+          "bankAccountNumber": null,
+          "ifscCode": null,
+          "bankName": null,
+          "dateOfJoining": "2026-10-21",
+          "establishmentName": "TestOwnerWorks",
+          "establishmentAddress": "Mumbai",
+          "wagePeriodStart": "2026-11-01",
+          "wagePeriodEnd": "2026-11-30",
+          "divisorConvention": "fixed-26",
+          "cutoffDay": null,
+          "payDate": null,
+          "payableDays": 26,
+          "lopDays": 4,
+          "paidDays": 22,
+          "daysWorked": 19,
+          "grossEarnings": 7615.38,
+          "pfEmployee": 0,
+          "pfEmployer": 0,
+          "esiEmployee": 0,
+          "esiEmployer": 0,
+          "tds": 0,
+          "otherDeductions": 0,
+          "totalDeductions": 0,
+          "netWages": 7615.38,
+          "earningLines": [
+            {
+              "name": "Basic",
+              "amount": 7615.38
+            }
+          ],
+          "deductionLines": [
+            {
+              "source": "pf_employee",
+              "amount": 0
+            },
+            {
+              "source": "esi_employee",
+              "amount": 0
+            },
+            {
+              "source": "tds",
+              "amount": 0
+            }
+          ],
+          "leaveBalances": [
+            {
+              "code": "bereavement",
+              "name": "Bereavement",
+              "accrued": 0,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 0
+            },
+            {
+              "code": "earned",
+              "name": "Earned Leave",
+              "accrued": 2,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 2
+            },
+            {
+              "code": "sick",
+              "name": "Sick Leave",
+              "accrued": 1,
+              "availed": 0,
+              "carryForward": 0,
+              "remaining": 1
+            }
+          ],
+          "warnings": [],
+          "extrasNote": {
+            "recoveredThisMonth": null,
+            "carriedToNextRun": null
+          },
+          "createdAt": "2026-12-11T03:38:09.228931+00:00",
+          "pdf": {
+            "status": "none"
+          }
+        }
+      ]
+    },
+    {
+      "name": "payslips-me-month-employee",
+      "method": "GET",
+      "path": "/payroll/payslips/me/2026-11",
+      "role": "employee",
+      "status": 200,
+      "body": {
+        "id": "fae458f8-9271-4aa4-9a7e-b84fc10d0244",
+        "membershipId": "218bb2d3-a96c-4278-be1c-563389f66cb7",
+        "runId": "d3f5fdcd-9011-4748-8428-64841b1a8dba",
+        "month": "2026-11",
+        "slipNumber": "PS-2026-11-0008",
+        "employeeName": "Test Employee",
+        "employeeCode": "EMP-004",
+        "fatherName": null,
+        "motherName": null,
+        "spouseName": null,
+        "designation": null,
+        "department": null,
+        "pan": null,
+        "uanNumber": null,
+        "bankAccountNumber": null,
+        "ifscCode": null,
+        "bankName": null,
+        "dateOfJoining": "2026-10-21",
+        "establishmentName": "TestOwnerWorks",
+        "establishmentAddress": "Mumbai",
+        "wagePeriodStart": "2026-11-01",
+        "wagePeriodEnd": "2026-11-30",
+        "divisorConvention": "fixed-26",
+        "cutoffDay": null,
+        "payDate": null,
+        "payableDays": 26,
+        "lopDays": 4,
+        "paidDays": 22,
+        "daysWorked": 19,
+        "grossEarnings": 7615.38,
+        "pfEmployee": 0,
+        "pfEmployer": 0,
+        "esiEmployee": 0,
+        "esiEmployer": 0,
+        "tds": 0,
+        "otherDeductions": 0,
+        "totalDeductions": 0,
+        "netWages": 7615.38,
+        "earningLines": [
+          {
+            "name": "Basic",
+            "amount": 7615.38
+          }
+        ],
+        "deductionLines": [
+          {
+            "source": "pf_employee",
+            "amount": 0
+          },
+          {
+            "source": "esi_employee",
+            "amount": 0
+          },
+          {
+            "source": "tds",
+            "amount": 0
+          }
+        ],
+        "leaveBalances": [
+          {
+            "code": "bereavement",
+            "name": "Bereavement",
+            "accrued": 0,
+            "availed": 0,
+            "carryForward": 0,
+            "remaining": 0
+          },
+          {
+            "code": "earned",
+            "name": "Earned Leave",
+            "accrued": 2,
+            "availed": 0,
+            "carryForward": 0,
+            "remaining": 2
+          },
+          {
+            "code": "sick",
+            "name": "Sick Leave",
+            "accrued": 1,
+            "availed": 0,
+            "carryForward": 0,
+            "remaining": 1
+          }
+        ],
+        "warnings": [],
+        "extrasNote": {
+          "recoveredThisMonth": null,
+          "carriedToNextRun": null
+        },
+        "createdAt": "2026-12-11T03:38:09.228931+00:00",
+        "pdf": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "name": "payslips-me-month-bad-employee",
+      "method": "GET",
+      "path": "/payroll/payslips/me/bad",
+      "role": "employee",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "components-list",
+      "method": "GET",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 200,
+      "body": [
+        {
+          "id": "f6f89207-f3a9-453a-8635-50129519c162",
+          "name": "Basic",
+          "isBasic": true,
+          "active": true,
+          "createdAt": "2026-11-25T06:49:39.447651+00:00",
+          "updatedAt": "2026-11-25T06:49:39.447651+00:00"
+        }
+      ]
+    },
+    {
+      "name": "component-create-empty",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must not be empty or whitespace"
+        ]
+      }
+    },
+    {
+      "name": "component-create-whitespace",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must not be empty or whitespace"
+        ]
+      }
+    },
+    {
+      "name": "component-create-long",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must be at most 60 characters"
+        ]
+      }
+    },
+    {
+      "name": "component-create-duplicate-basic",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "DUPLICATE_RESOURCE",
+        "message": "A salary component called \"Basic\" already exists in your company"
+      }
+    },
+    {
+      "name": "component-create-second-basic",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "BASIC_COMPONENT_EXISTS",
+        "message": "\"Basic\" is already the basic component of your company — clear its basic designation first"
+      }
+    },
+    {
+      "name": "component-create-bad-isbasic",
+      "method": "POST",
+      "path": "/payroll/components",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "isBasic must be true or false"
+        ]
+      }
+    },
+    {
+      "name": "component-patch-unknown",
+      "method": "PATCH",
+      "path": "/payroll/components/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "The salary component is not in your company"
+      }
+    },
+    {
+      "name": "component-patch-bad-uuid",
+      "method": "PATCH",
+      "path": "/payroll/components/abc",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "component-patch-null-name",
+      "method": "PATCH",
+      "path": "/payroll/components/f6f89207-f3a9-453a-8635-50129519c162",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "name cannot be removed — rename the component instead"
+      }
+    },
+    {
+      "name": "component-patch-empty-name",
+      "method": "PATCH",
+      "path": "/payroll/components/f6f89207-f3a9-453a-8635-50129519c162",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "name must not be empty or whitespace"
+      }
+    },
+    {
+      "name": "component-deactivate-basic-in-use",
+      "method": "PATCH",
+      "path": "/payroll/components/f6f89207-f3a9-453a-8635-50129519c162",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "SALARY_COMPONENT_IN_USE",
+        "message": "\"Basic\" is part of the salary structure of Test Employee, TestTech — replace it in those structures before deactivating it"
+      }
+    },
+    {
+      "name": "component-patch-bad-isbasic-null",
+      "method": "PATCH",
+      "path": "/payroll/components/f6f89207-f3a9-453a-8635-50129519c162",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "isBasic must be true or false — it cannot be cleared"
+      }
+    },
+    {
+      "name": "head-create-empty-name",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must not be empty"
+        ]
+      }
+    },
+    {
+      "name": "head-create-percent-no-basis",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "a percentage head needs a basis — the earned basic or the post-LOP gross it applies to"
+      }
+    },
+    {
+      "name": "head-create-flat-with-basis",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "a flat head applies its amount directly — only a percentage head carries a basis"
+      }
+    },
+    {
+      "name": "head-create-bad-kind",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "kind must be flat or percent"
+        ]
+      }
+    },
+    {
+      "name": "head-create-zero-amount",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "a flat head amount must be more than zero"
+      }
+    },
+    {
+      "name": "head-create-negative",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "a flat head amount must be money text — digits with at most 2 decimals (\"200\" or \"200.00\")"
+      }
+    },
+    {
+      "name": "head-create-percent-101",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "a percentage head amount must be between 0 (exclusive) and 100 (inclusive), with at most 2 decimals"
+      }
+    },
+    {
+      "name": "head-create-bad-date",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "effectiveFrom must be a real calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    {
+      "name": "head-create-long-name",
+      "method": "POST",
+      "path": "/payroll/deduction-heads",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must be at most 60 characters"
+        ]
+      }
+    },
+    {
+      "name": "head-update-unknown",
+      "method": "PUT",
+      "path": "/payroll/deduction-heads/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No deduction head with that id in your company"
+      }
+    },
+    {
+      "name": "head-deactivate-unknown",
+      "method": "PUT",
+      "path": "/payroll/deduction-heads/00000000-0000-4000-8000-000000000000/deactivate",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No active deduction head with that id in your company"
+      }
+    },
+    {
+      "name": "head-resume-unknown",
+      "method": "PUT",
+      "path": "/payroll/deduction-heads/00000000-0000-4000-8000-000000000000/resume",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No deduction head with that id in your company"
+      }
+    },
+    {
+      "name": "head-delete-unknown-no-confirm",
+      "method": "DELETE",
+      "path": "/payroll/deduction-heads/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "confirm must be true — deleting a dated revision cannot be undone; the API also keeps a retire verb that resume can put back"
+      }
+    },
+    {
+      "name": "head-delete-unknown-confirm",
+      "method": "DELETE",
+      "path": "/payroll/deduction-heads/00000000-0000-4000-8000-000000000000?confirm=true",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No deduction head with that id in your company"
+      }
+    },
+    {
+      "name": "pf-config-bad-date",
+      "method": "PUT",
+      "path": "/payroll/pf-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "effectiveFrom must be a real calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    {
+      "name": "pf-config-missing-covered",
+      "method": "PUT",
+      "path": "/payroll/pf-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "covered must be true or false"
+        ]
+      }
+    },
+    {
+      "name": "pf-config-str-covered",
+      "method": "PUT",
+      "path": "/payroll/pf-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "covered must be true or false"
+        ]
+      }
+    },
+    {
+      "name": "pf-exclusion-unknown-user",
+      "method": "PUT",
+      "path": "/payroll/employees/00000000-0000-4000-8000-000000000000/pf-exclusion",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No member with that id in your company"
+      }
+    },
+    {
+      "name": "pf-exclusion-bad-uuid",
+      "method": "PUT",
+      "path": "/payroll/employees/abc/pf-exclusion",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "pf-exclusion-missing-body",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/pf-exclusion",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "excluded must be true or false"
+        ]
+      }
+    },
+    {
+      "name": "pf-exclusion-no-numbers",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/pf-exclusion",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "this employee does not have both a PF account number and a UAN, so PF is never deducted — there is nothing to stop"
+      }
+    },
+    {
+      "name": "esi-config-bad-date",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "effectiveFrom must be a real calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-bad-rate",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "employeeRate must be a percentage from 0 to 100 (up to 4 decimals)"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-bad-rate-text",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "employeeRate must be a percentage from 0 to 100 (up to 4 decimals)"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-neg-rate",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "employeeRate must be a percentage from 0 to 100 (up to 4 decimals)"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-bad-ceiling",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "wageCeiling must be more than zero"
+      }
+    },
+    {
+      "name": "esi-config-bad-base",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "wageBase must be gross or basic"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-bad-rounding",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "rounding must be up, nearest or none"
+        ]
+      }
+    },
+    {
+      "name": "esi-config-missing-covered",
+      "method": "PUT",
+      "path": "/payroll/esi-config",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "covered must be true or false"
+        ]
+      }
+    },
+    {
+      "name": "esi-exclusion-unknown-user",
+      "method": "PUT",
+      "path": "/payroll/employees/00000000-0000-4000-8000-000000000000/esi-exclusion",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No member with that id in your company"
+      }
+    },
+    {
+      "name": "esi-exclusion-no-numbers",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/esi-exclusion",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "this employee does not have an ESI number, so ESI is never deducted — there is nothing to stop"
+      }
+    },
+    {
+      "name": "settings-bad-divisor",
+      "method": "PUT",
+      "path": "/payroll/settings",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "divisorConvention must be one of calendar, fixed-30, fixed-26"
+      }
+    },
+    {
+      "name": "settings-empty",
+      "method": "PUT",
+      "path": "/payroll/settings",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "divisorConvention must be text"
+        ]
+      }
+    },
+    {
+      "name": "structures-unknown-user",
+      "method": "GET",
+      "path": "/members/00000000-0000-4000-8000-000000000000/salary-structures",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "The person is not a member of this company"
+      }
+    },
+    {
+      "name": "structures-bad-uuid",
+      "method": "GET",
+      "path": "/members/abc/salary-structures",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "preview-empty-lines",
+      "method": "POST",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures/preview",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "monthlyGross": "0.00",
+        "lines": []
+      }
+    },
+    {
+      "name": "preview-bad-shape",
+      "method": "POST",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures/preview",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "The \"Basic\" line needs exactly one of an amount or a formula"
+      }
+    },
+    {
+      "name": "preview-unknown-component",
+      "method": "POST",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures/preview",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "A line references a component that is not in your company library"
+      }
+    },
+    {
+      "name": "preview-missing-basic",
+      "method": "POST",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures/preview",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "The \"Basic\" amount must be ₹0 or more, written as a plain number of at most 12 digits with at most two decimal places (like \"20000.00\")"
+      }
+    },
+    {
+      "name": "preview-valid-existing",
+      "method": "POST",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures/preview",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "monthlyGross": "8000.00",
+        "lines": [
+          {
+            "componentId": "f6f89207-f3a9-453a-8635-50129519c162",
+            "componentName": "Basic",
+            "computedAmount": "8000.00"
+          }
+        ]
+      }
+    },
+    {
+      "name": "structure-put-bad-date",
+      "method": "PUT",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "effectiveFrom must be a real calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    {
+      "name": "structure-put-empty",
+      "method": "PUT",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "A salary structure needs at least one component line"
+      }
+    },
+    {
+      "name": "structure-put-unknown-component",
+      "method": "PUT",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "A line references a component that is not in your company library"
+      }
+    },
+    {
+      "name": "structure-put-missing-basic",
+      "method": "PUT",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/salary-structures",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "A line references a component that is not in your company library"
+      }
+    },
+    {
+      "name": "structure-put-unknown-user",
+      "method": "PUT",
+      "path": "/members/00000000-0000-4000-8000-000000000000/salary-structures",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "The person is not a member of this company"
+      }
+    },
+    {
+      "name": "employment-get-unknown",
+      "method": "GET",
+      "path": "/members/00000000-0000-4000-8000-000000000000/employment",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "The person is not a member of this company"
+      }
+    },
+    {
+      "name": "employment-get-bad",
+      "method": "GET",
+      "path": "/members/abc/employment",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "employment-patch-empty",
+      "method": "PATCH",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "role": "admin",
+      "status": 200,
+      "body": {
+        "userId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "employeeCode": "EMP-002",
+        "joinDate": "2026-10-21",
+        "exitDate": null,
+        "pan": null,
+        "dateOfBirth": null,
+        "fatherName": null,
+        "motherName": null,
+        "spouseName": null,
+        "pfAccountNumber": null,
+        "uanNumber": null,
+        "esiNumber": null,
+        "designation": null,
+        "department": null,
+        "bankAccountNumber": null,
+        "ifscCode": null,
+        "bankName": null
+      }
+    },
+    {
+      "name": "employment-patch-bad-pan",
+      "method": "PATCH",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "pan must be 5 letters, then 4 digits, then 1 letter, in caps (like ABCDE1234F)"
+        ]
+      }
+    },
+    {
+      "name": "employment-patch-bad-ifsc",
+      "method": "PATCH",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "ifscCode must be 4 letters followed by 7 letters or digits (like HDFC0001234)"
+        ]
+      }
+    },
+    {
+      "name": "employment-patch-bad-dob",
+      "method": "PATCH",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "dateOfBirth is not a real calendar date — write it as YYYY-MM-DD"
+      }
+    },
+    {
+      "name": "run-post-bad-month",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "month must be a real month written as YYYY-MM"
+        ]
+      }
+    },
+    {
+      "name": "run-post-empty",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "month must be a real month written as YYYY-MM",
+          "month must not be empty",
+          "month must be text"
+        ]
+      }
+    },
+    {
+      "name": "run-post-nov-locked",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "November 2026 is locked — its payslips are final and cannot be re-run"
+      }
+    },
+    {
+      "name": "run-post-dec-not-ended",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_NOT_ENDED",
+        "message": "You can run December from 1 January"
+      }
+    },
+    {
+      "name": "run-post-jan-future",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_NOT_ENDED",
+        "message": "You can run January from 1 February"
+      }
+    },
+    {
+      "name": "run-post-viewer",
+      "method": "POST",
+      "path": "/payroll/runs",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "lock-post-nov-admin",
+      "method": "POST",
+      "path": "/payroll/months/2026-11/lock",
+      "role": "admin",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "PAYROLL_OWNER_ONLY",
+        "message": "Only TestOwner can lock salary"
+      }
+    },
+    {
+      "name": "lock-post-dec-admin",
+      "method": "POST",
+      "path": "/payroll/months/2026-12/lock",
+      "role": "admin",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "PAYROLL_OWNER_ONLY",
+        "message": "Only TestOwner can lock salary"
+      }
+    },
+    {
+      "name": "lock-post-dec-owner",
+      "method": "POST",
+      "path": "/payroll/months/2026-12/lock",
+      "role": "owner",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_NOT_ENDED",
+        "message": "You can lock December from 1 January"
+      }
+    },
+    {
+      "name": "lock-post-nov-owner",
+      "method": "POST",
+      "path": "/payroll/months/2026-11/lock",
+      "role": "owner",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "November 2026 is already locked — a lock is permanent and cannot be undone"
+      }
+    },
+    {
+      "name": "lock-post-bad",
+      "method": "POST",
+      "path": "/payroll/months/bad/lock",
+      "role": "owner",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "month must be a real month written as YYYY-MM"
+      }
+    },
+    {
+      "name": "approve-bad-uuid",
+      "method": "POST",
+      "path": "/payroll/runs/abc/approve",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "approve-unknown-run",
+      "method": "POST",
+      "path": "/payroll/runs/00000000-0000-4000-8000-000000000000/approve",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No payroll run with that id in your company"
+      }
+    },
+    {
+      "name": "approve-nov-admin",
+      "method": "POST",
+      "path": "/payroll/runs/d3f5fdcd-9011-4748-8428-64841b1a8dba/approve",
+      "role": "admin",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "PAYROLL_OWNER_ONLY",
+        "message": "Only TestOwner can approve salary"
+      }
+    },
+    {
+      "name": "approve-nov-owner",
+      "method": "POST",
+      "path": "/payroll/runs/d3f5fdcd-9011-4748-8428-64841b1a8dba/approve",
+      "role": "owner",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "November 2026 is already locked — a lock is permanent and cannot be undone"
+      }
+    },
+    {
+      "name": "run-status-bad",
+      "method": "GET",
+      "path": "/payroll/runs/abc",
+      "role": "admin",
+      "status": 400,
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Validation failed (uuid is expected)"
+      }
+    },
+    {
+      "name": "run-status-unknown",
+      "method": "GET",
+      "path": "/payroll/runs/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No payroll run with that id in your company"
+      }
+    },
+    {
+      "name": "override-put-missing-ack",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "acknowledgedLiability must be true"
+        ]
+      }
+    },
+    {
+      "name": "override-put-false-ack",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "an override needs the employer-liability acknowledgment — the run pays this amount and the employer carries the statutory exposure"
+      }
+    },
+    {
+      "name": "override-put-bad-field",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "field must be pf_employee, esi_employee or tds"
+        ]
+      }
+    },
+    {
+      "name": "override-put-bad-amount",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "amount must be money text — digits with at most 2 decimals"
+        ]
+      }
+    },
+    {
+      "name": "override-put-bad-month",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "month must be a real month written as YYYY-MM"
+        ]
+      }
+    },
+    {
+      "name": "override-put-unknown-user",
+      "method": "PUT",
+      "path": "/payroll/employees/00000000-0000-4000-8000-000000000000/run-override",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No member with that id in your company"
+      }
+    },
+    {
+      "name": "override-put-nov-locked",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "2026-11 is locked for payroll — its payslip amounts can no longer be overridden"
+      }
+    },
+    {
+      "name": "override-put-viewer",
+      "method": "PUT",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "override-delete-nov-locked",
+      "method": "DELETE",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override?month=2026-11&field=pf_employee",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "2026-11 is locked for payroll — its payslip amounts can no longer be changed"
+      }
+    },
+    {
+      "name": "override-delete-bad-field",
+      "method": "DELETE",
+      "path": "/payroll/employees/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/run-override?month=2026-12&field=bogus",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "field must be pf_employee, esi_employee or tds"
+      }
+    },
+    {
+      "name": "override-delete-unknown-user",
+      "method": "DELETE",
+      "path": "/payroll/employees/00000000-0000-4000-8000-000000000000/run-override?month=2026-12&field=pf_employee",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "No member with that id in your company"
+      }
+    },
+    {
+      "name": "extra-post-bad-membership",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "membershipId must be a UUID"
+        ]
+      }
+    },
+    {
+      "name": "extra-post-bad-month",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "month must be a real month written as YYYY-MM"
+        ]
+      }
+    },
+    {
+      "name": "extra-post-non-salary-month",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_NOT_SALARY_MONTH",
+        "message": "Extra payments can only be added to December 2026"
+      }
+    },
+    {
+      "name": "extra-post-past-month",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "PAYROLL_MONTH_LOCKED",
+        "message": "November 2026 is locked."
+      }
+    },
+    {
+      "name": "extra-post-empty-label",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "label is required"
+      }
+    },
+    {
+      "name": "extra-post-long-label",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "label must be at most 80 characters"
+        ]
+      }
+    },
+    {
+      "name": "extra-post-zero",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "An extra payment cannot be ₹0. Use a positive amount to pay, or a negative amount to recover."
+      }
+    },
+    {
+      "name": "extra-post-3dp",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "amount must be a number with at most 2 decimal places"
+        ]
+      }
+    },
+    {
+      "name": "extra-post-bad-tag",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "tag must be one of the following values: wage, bonus"
+        ]
+      }
+    },
+    {
+      "name": "extra-post-negative-no-ack",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "To recover money, confirm that the company takes responsibility for this deduction."
+      }
+    },
+    {
+      "name": "extra-post-repeat-1",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "Repeat for 2 to 12 months. To add it for one month only, leave Repeat off."
+        ]
+      }
+    },
+    {
+      "name": "extra-post-repeat-13",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "Repeat for 2 to 12 months. To add it for one month only, leave Repeat off."
+        ]
+      }
+    },
+    {
+      "name": "extra-post-unknown-membership",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "admin",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "This person is not an active employee."
+      }
+    },
+    {
+      "name": "extra-post-viewer",
+      "method": "POST",
+      "path": "/payroll/off-cycle-lines",
+      "role": "viewer",
+      "status": 403,
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    {
+      "name": "extra-patch-unknown",
+      "method": "PATCH",
+      "path": "/payroll/off-cycle-lines/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "This extra payment no longer exists"
+      }
+    },
+    {
+      "name": "extra-delete-unknown",
+      "method": "DELETE",
+      "path": "/payroll/off-cycle-lines/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "This extra payment no longer exists"
+      }
+    },
+    {
+      "name": "extra-delete-group-unknown",
+      "method": "DELETE",
+      "path": "/payroll/off-cycle-lines/repeat-groups/00000000-0000-4000-8000-000000000000",
+      "role": "admin",
+      "status": 404,
+      "body": {
+        "statusCode": 404,
+        "error_code": "RESOURCE_NOT_FOUND",
+        "message": "This repeating extra payment no longer exists"
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "checks": [
+    {
+      "name": "PROD BE: Basic deactivation returned must-stay-active 422 (new guard deployed)",
+      "pass": true,
+      "detail": {
+        "status": 422,
+        "body": {
+          "statusCode": 422,
+          "error_code": "VALIDATION_ERROR",
+          "message": "The basic salary component must stay active — turn it on or remove its Basic status first"
+        }
+      }
+    },
+    {
+      "name": "PROD FE: PF card resolves December salary month (Not deducting)",
+      "pass": true,
+      "detail": {
+        "off": "true",
+        "checked": false,
+        "text": "PF Deduction\nNot deducting\nPF rules"
+      }
+    },
+    {
+      "name": "PROD FE: History shows reset label + formatted December 2026",
+      "pass": true,
+      "detail": {
+        "has": true
+      }
+    },
+    {
+      "name": "PROD FE: Structure editor Cancel shows discard guard",
+      "pass": true,
+      "detail": "Discard unsaved changes?\n\nThe salary details you typed for TestTech are not saved. If you close the editor, they are los"
+    },
+    {
+      "name": "PROD FE: Discard closes without saving",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "PROD FE: HeadForm percent validation blocks 0 and accepts 100 without posting",
+      "pass": true,
+      "detail": {
+        "ok": true
+      }
+    },
+    {
+      "name": "PROD FE: Runs Nov no horizontal overflow at 360",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360,
+        "bw": 360
+      }
+    },
+    {
+      "name": "PROD FE: Lock tooltip fits 360 viewport",
+      "pass": true,
+      "detail": {
+        "l": 37,
+        "r": 323,
+        "iw": 360,
+        "vis": "visible"
+      }
+    },
+    {
+      "name": "No production console errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "console": [],
+  "api": [
+    {
+      "name": "basic-deactivate-refused-before-structure-probe",
+      "method": "PATCH",
+      "path": "/payroll/components/f6f89207-f3a9-453a-8635-50129519c162",
+      "status": 422,
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": "The basic salary component must stay active — turn it on or remove its Basic status first"
+      }
+    }
+  ]
+}

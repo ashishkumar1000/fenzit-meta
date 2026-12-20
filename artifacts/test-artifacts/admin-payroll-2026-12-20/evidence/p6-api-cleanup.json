@@ -1,0 +1,145 @@
+{
+  "capturedAt": "2026-12-20T16:33:51.044Z",
+  "cases": [
+    {
+      "name": "cleanup-extra-cancel-recovery",
+      "method": "DELETE",
+      "path": "/payroll/off-cycle-lines/357f7a6a-ada9-4023-80f8-65458e0d36b1",
+      "status": 204,
+      "body": {
+        "bytes": 0
+      }
+    },
+    {
+      "name": "cleanup-extra-cancel-arrear",
+      "method": "DELETE",
+      "path": "/payroll/off-cycle-lines/56cf8d71-5241-4b65-b1b7-86fb2ac20ce0",
+      "status": 204,
+      "body": {
+        "bytes": 0
+      }
+    },
+    {
+      "name": "cleanup-extras-list-dec",
+      "method": "GET",
+      "path": "/payroll/off-cycle-lines?month=2026-12",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "cleanup-head-delete-canteen",
+      "method": "DELETE",
+      "path": "/payroll/deduction-heads/65f732ad-c87c-4dc5-a41b-e8304d105551?confirm=true",
+      "status": 200,
+      "body": {
+        "id": "65f732ad-c87c-4dc5-a41b-e8304d105551",
+        "name": "QA PAYROLL — Canteen",
+        "kind": "flat",
+        "amount": "300.00",
+        "basis": null,
+        "effectiveFrom": "2026-12-01",
+        "active": true,
+        "updatedAt": "2026-12-20T16:23:31.106+00:00"
+      }
+    },
+    {
+      "name": "cleanup-head-delete-welfare",
+      "method": "DELETE",
+      "path": "/payroll/deduction-heads/057c9b28-ce26-4a07-b870-7617cd09139b?confirm=true",
+      "status": 200,
+      "body": {
+        "id": "057c9b28-ce26-4a07-b870-7617cd09139b",
+        "name": "QA PAYROLL — Welfare",
+        "kind": "percent",
+        "amount": "3.00",
+        "basis": "basic",
+        "effectiveFrom": "2026-12-01",
+        "active": true,
+        "updatedAt": "2026-12-20T16:23:28.846+00:00"
+      }
+    },
+    {
+      "name": "cleanup-head-delete-midmonth",
+      "method": "DELETE",
+      "path": "/payroll/deduction-heads/2b613ec4-f665-4dad-b65a-41d1c9b48751?confirm=true",
+      "status": 200,
+      "body": {
+        "id": "2b613ec4-f665-4dad-b65a-41d1c9b48751",
+        "name": "QA PAYROLL — Midmonth",
+        "kind": "flat",
+        "amount": "100.00",
+        "basis": null,
+        "effectiveFrom": "2026-12-20",
+        "active": true,
+        "updatedAt": "2026-12-20T16:23:26.106+00:00"
+      }
+    },
+    {
+      "name": "cleanup-heads-list",
+      "method": "GET",
+      "path": "/payroll/deduction-heads",
+      "status": 200,
+      "body": []
+    },
+    {
+      "name": "cleanup-employment-restore",
+      "method": "PATCH",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "status": 200,
+      "body": {
+        "userId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "employeeCode": "EMP-002",
+        "joinDate": "2026-10-21",
+        "exitDate": null,
+        "pan": null,
+        "dateOfBirth": null,
+        "fatherName": null,
+        "motherName": null,
+        "spouseName": null,
+        "pfAccountNumber": null,
+        "uanNumber": null,
+        "esiNumber": null,
+        "designation": null,
+        "department": null,
+        "bankAccountNumber": null,
+        "ifscCode": null,
+        "bankName": null
+      }
+    },
+    {
+      "name": "cleanup-employment-get",
+      "method": "GET",
+      "path": "/members/1ff82783-a5ab-4ef3-87e2-2e79f013ccd5/employment",
+      "status": 200,
+      "body": {
+        "userId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "employeeCode": "EMP-002",
+        "joinDate": "2026-10-21",
+        "exitDate": null,
+        "pan": null,
+        "dateOfBirth": null,
+        "fatherName": null,
+        "motherName": null,
+        "spouseName": null,
+        "pfAccountNumber": null,
+        "uanNumber": null,
+        "esiNumber": null,
+        "designation": null,
+        "department": null,
+        "bankAccountNumber": null,
+        "ifscCode": null,
+        "bankName": null
+      }
+    },
+    {
+      "name": "cleanup-overrides-list",
+      "method": "GET",
+      "path": "/payroll/run-overrides?month=2026-12",
+      "status": 200,
+      "body": {
+        "month": "2026-12",
+        "overrides": []
+      }
+    }
+  ]
+}
