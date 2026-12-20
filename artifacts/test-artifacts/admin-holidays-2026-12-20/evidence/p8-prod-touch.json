@@ -1,0 +1,223 @@
+{
+  "checks": [
+    {
+      "name": "calendar touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "add modal touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "whitespace name error keeps modal open and focuses alert",
+      "pass": true,
+      "detail": {
+        "text": "Please enter the holiday's name and date.",
+        "activeRole": "alert",
+        "activeTag": "P",
+        "dialogOpen": true
+      }
+    },
+    {
+      "name": "schedule touch targets >=44 at 360 coarse",
+      "pass": false,
+      "detail": [
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "All",
+          "w": 41,
+          "h": 44,
+          "small": true
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Jul",
+          "w": 43,
+          "h": 44,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "inspector touch targets >=44 at 360 coarse",
+      "pass": false,
+      "detail": [
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "All",
+          "w": 41,
+          "h": 44,
+          "small": true
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Jul",
+          "w": 43,
+          "h": 44,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "inspector delete-confirm touch targets >=44 at 360 coarse",
+      "pass": false,
+      "detail": [
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "All",
+          "w": 41,
+          "h": 44,
+          "small": true
+        },
+        {
+          "tag": "BUTTON",
+          "type": "button",
+          "text": "Jul",
+          "w": 43,
+          "h": 44,
+          "small": true
+        }
+      ]
+    },
+    {
+      "name": "upload touch targets >=44 at 360 coarse",
+      "pass": false,
+      "detail": [
+        {
+          "tag": "INPUT",
+          "type": "file",
+          "text": "INPUT",
+          "w": 1,
+          "h": 1,
+          "small": true
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 45,
+    "small": []
+  },
+  "modal": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 54,
+    "small": []
+  },
+  "schedule": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 24,
+    "small": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "All",
+        "w": 41,
+        "h": 44,
+        "small": true
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Jul",
+        "w": 43,
+        "h": 44,
+        "small": true
+      }
+    ]
+  },
+  "inspector": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 28,
+    "small": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "All",
+        "w": 41,
+        "h": 44,
+        "small": true
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Jul",
+        "w": 43,
+        "h": 44,
+        "small": true
+      }
+    ]
+  },
+  "inspector-confirm": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 28,
+    "small": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "All",
+        "w": 41,
+        "h": 44,
+        "small": true
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "text": "Jul",
+        "w": 43,
+        "h": 44,
+        "small": true
+      }
+    ]
+  },
+  "upload": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 8,
+    "small": [
+      {
+        "tag": "INPUT",
+        "type": "file",
+        "text": "INPUT",
+        "w": 1,
+        "h": 1,
+        "small": true
+      }
+    ]
+  },
+  "summary": {
+    "total": 7,
+    "pass": 3,
+    "fail": 4,
+    "failedNames": [
+      "schedule touch targets >=44 at 360 coarse",
+      "inspector touch targets >=44 at 360 coarse",
+      "inspector delete-confirm touch targets >=44 at 360 coarse",
+      "upload touch targets >=44 at 360 coarse"
+    ]
+  }
+}

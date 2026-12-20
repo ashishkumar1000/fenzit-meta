@@ -1,0 +1,98 @@
+{
+  "checks": [
+    {
+      "name": "calendar touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "add modal touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "whitespace name error keeps modal open and focuses alert",
+      "pass": true,
+      "detail": {
+        "text": "Please enter the holiday's name and date.",
+        "activeRole": "alert",
+        "activeTag": "P",
+        "dialogOpen": true
+      }
+    },
+    {
+      "name": "schedule touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "inspector touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "inspector delete-confirm touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "upload touch targets >=44 at 360 coarse",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "calendar": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 45,
+    "small": []
+  },
+  "modal": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 54,
+    "small": []
+  },
+  "schedule": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 24,
+    "small": []
+  },
+  "inspector": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 28,
+    "small": []
+  },
+  "inspector-confirm": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 28,
+    "small": []
+  },
+  "upload": {
+    "coarse": {
+      "any": true,
+      "pointer": true
+    },
+    "total": 7,
+    "small": []
+  },
+  "summary": {
+    "total": 7,
+    "pass": 7,
+    "fail": 0,
+    "failedNames": []
+  }
+}

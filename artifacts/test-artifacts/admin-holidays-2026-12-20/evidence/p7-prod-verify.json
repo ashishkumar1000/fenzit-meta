@@ -1,0 +1,859 @@
+{
+  "startedAt": "2026-12-20T15:12:58.093Z",
+  "checks": [
+    {
+      "name": "prod login send OTP (dev channel)",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "prod login verify master OTP",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "name": "Test Admin",
+        "role": "company_admin"
+      }
+    },
+    {
+      "name": "prod baseline includes legacy archived-scope fixture",
+      "pass": true,
+      "detail": {
+        "count": 1,
+        "scope": "offices",
+        "officeIds": [
+          "1f9fb106-9a81-46a5-96f2-810111506a10"
+        ]
+      }
+    },
+    {
+      "name": "prod overview active office is TestOffice only",
+      "pass": true,
+      "detail": {
+        "offices": [
+          "TestOffice"
+        ],
+        "staff": 2
+      }
+    },
+    {
+      "name": "prod overview year=0001 returns 200",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "year": "0001"
+      }
+    },
+    {
+      "name": "prod overview year=0000 returns 400",
+      "pass": true,
+      "detail": {
+        "status": 400
+      }
+    },
+    {
+      "name": "prod POST all + empty officeIds accepted 201",
+      "pass": true,
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "name": "prod blank description normalized to null",
+      "pass": true,
+      "detail": {
+        "description": null
+      }
+    },
+    {
+      "name": "prod PATCH all + non-empty officeIds rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod PATCH name:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod PATCH NUL name rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod POST NUL name rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod POST scope:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod POST officeIds:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "prod POST offices dedupes officeIds",
+      "pass": true,
+      "detail": {
+        "status": 201,
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    {
+      "name": "prod PATCH offices -> all + officeIds:[] accepted 200",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "prod POST with archived office rejected",
+      "pass": true,
+      "detail": {
+        "status": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Unknown or archived office in officeIds"
+      }
+    },
+    {
+      "name": "prod PATCH with archived office rejected",
+      "pass": true,
+      "detail": {
+        "status": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Unknown or archived office in officeIds"
+      }
+    },
+    {
+      "name": "prod legacy name-only PATCH allowed preserving archived scope",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "scope": "offices",
+        "officeIds": [
+          "1f9fb106-9a81-46a5-96f2-810111506a10"
+        ]
+      }
+    },
+    {
+      "name": "prod list has only legacy fixture before template round trip",
+      "pass": true,
+      "detail": {
+        "count": 1
+      }
+    },
+    {
+      "name": "prod bulk template downloads xlsx",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "bytes": 10532
+      }
+    },
+    {
+      "name": "prod template includes legacy row with blank Offices cell",
+      "pass": true,
+      "detail": {
+        "row2": [
+          "2026-01-07",
+          "QA HOLIDAY — Legacy Archived Scope Renamed",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "name": "prod template Reference lists TestOffice but not archived office",
+      "pass": true,
+      "detail": {
+        "refText": "Your offices — copy the exact name into the Holidays sheet when a holiday closes only some offices: | TestOffice | Rules: Dates as 2026-08-15. Holiday Name requ"
+      }
+    },
+    {
+      "name": "prod unchanged template skips legacy row",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "created": 0,
+        "updated": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "name": "prod unchanged template preserves archived scope (does not flip to all)",
+      "pass": true,
+      "detail": {
+        "scope": "offices",
+        "officeIds": [
+          "1f9fb106-9a81-46a5-96f2-810111506a10"
+        ]
+      }
+    },
+    {
+      "name": "prod explicit All Offices cell updates legacy row",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "created": 0,
+        "updated": 1,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "prod explicit All Offices broadens legacy row to all offices",
+      "pass": true,
+      "detail": {
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    {
+      "name": "prod header-only bulk sheet rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422,
+        "error_code": "ATTENDANCE_HOLIDAY_BULK_INVALID"
+      }
+    },
+    {
+      "name": "prod concurrent partial PATCH preserves both updates (5/5)",
+      "pass": true,
+      "detail": [
+        {
+          "i": 1,
+          "statuses": [
+            200,
+            200
+          ],
+          "name": "QA HOLIDAY — concurrent name 1",
+          "description": "concurrent desc 1",
+          "ok": true
+        },
+        {
+          "i": 2,
+          "statuses": [
+            200,
+            200
+          ],
+          "name": "QA HOLIDAY — concurrent name 2",
+          "description": "concurrent desc 2",
+          "ok": true
+        },
+        {
+          "i": 3,
+          "statuses": [
+            200,
+            200
+          ],
+          "name": "QA HOLIDAY — concurrent name 3",
+          "description": "concurrent desc 3",
+          "ok": true
+        },
+        {
+          "i": 4,
+          "statuses": [
+            200,
+            200
+          ],
+          "name": "QA HOLIDAY — concurrent name 4",
+          "description": "concurrent desc 4",
+          "ok": true
+        },
+        {
+          "i": 5,
+          "statuses": [
+            200,
+            200
+          ],
+          "name": "QA HOLIDAY — concurrent name 5",
+          "description": "concurrent desc 5",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "prod concurrent PATCH vs DELETE serializes without 500",
+      "pass": true,
+      "detail": {
+        "patchStatus": 200,
+        "deleteStatus": 204
+      }
+    },
+    {
+      "name": "prod concurrency fixture deleted",
+      "pass": true,
+      "detail": {
+        "status": 204
+      }
+    },
+    {
+      "name": "prod legacy fixture deleted via API",
+      "pass": true,
+      "detail": {
+        "status": 204
+      }
+    },
+    {
+      "name": "prod list empty before UI fixture",
+      "pass": true,
+      "detail": {
+        "count": 0
+      }
+    },
+    {
+      "name": "prod UI fixture created",
+      "pass": true,
+      "detail": {
+        "status": 201
+      }
+    },
+    {
+      "name": "prod calendar year=0000 canonical redirect drops year",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays",
+        "textHasError": false
+      }
+    },
+    {
+      "name": "prod calendar year=0001 stays and renders 0001 window",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays?year=0001",
+        "hasYear0001": true
+      }
+    },
+    {
+      "name": "prod calendar mismatched month canonical redirect drops month",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays?year=2027"
+      }
+    },
+    {
+      "name": "prod schedule invalid month canonical redirect drops month",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "prod schedule unknown office canonical redirect drops office",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "prod schedule invalid inspect canonical redirect drops inspect",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "prod upload invalid year canonical redirect drops year",
+      "pass": true,
+      "detail": {
+        "finalUrl": "https://console.fenzit.com/admin/company/holidays/upload"
+      }
+    },
+    {
+      "name": "prod calendar aria-current on active year 2026",
+      "pass": true,
+      "detail": "2026Current"
+    },
+    {
+      "name": "prod calendar today cell aria-current=date with descriptive label",
+      "pass": true,
+      "detail": "20 December 2026, today, weekly off"
+    },
+    {
+      "name": "prod calendar holiday cell descriptive aria-label",
+      "pass": true,
+      "detail": "9 December 2026, holiday: QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    {
+      "name": "prod calendar singular \"1 official holiday\" copy",
+      "pass": true,
+      "detail": {
+        "present": true
+      }
+    },
+    {
+      "name": "prod calendar no page overflow at 1280",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280
+      }
+    },
+    {
+      "name": "prod calendar past long name wraps",
+      "pass": true,
+      "detail": {
+        "w": 328.78125,
+        "scrollW": 329,
+        "overflowWrap": "anywhere"
+      }
+    },
+    {
+      "name": "prod no page overflow at 1280 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280
+      }
+    },
+    {
+      "name": "prod no page overflow at 1280 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280
+      }
+    },
+    {
+      "name": "prod schedule row stays inside at 1280",
+      "pass": true,
+      "detail": {
+        "rowOverflow": 0
+      }
+    },
+    {
+      "name": "prod no page overflow at 768 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 768,
+        "iw": 768
+      }
+    },
+    {
+      "name": "prod no page overflow at 768 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 768,
+        "iw": 768
+      }
+    },
+    {
+      "name": "prod schedule row stays inside at 768",
+      "pass": true,
+      "detail": {
+        "rowOverflow": 0
+      }
+    },
+    {
+      "name": "prod no page overflow at 360 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360
+      }
+    },
+    {
+      "name": "prod no page overflow at 360 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360
+      }
+    },
+    {
+      "name": "prod schedule row stays inside at 360",
+      "pass": true,
+      "detail": {
+        "rowOverflow": 0
+      }
+    },
+    {
+      "name": "prod no page overflow at 320 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 320,
+        "iw": 320
+      }
+    },
+    {
+      "name": "prod no page overflow at 320 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 320,
+        "iw": 320
+      }
+    },
+    {
+      "name": "prod schedule row stays inside at 320",
+      "pass": true,
+      "detail": {
+        "rowOverflow": 0
+      }
+    },
+    {
+      "name": "prod forced-colors holiday cell Highlight border",
+      "pass": true,
+      "detail": {
+        "mediaMatches": true,
+        "holidayCellBorder": "2px solid",
+        "todayCellOutline": "2px solid"
+      }
+    },
+    {
+      "name": "prod forced-colors today cell Highlight outline",
+      "pass": true,
+      "detail": {
+        "mediaMatches": true,
+        "holidayCellBorder": "2px solid",
+        "todayCellOutline": "2px solid"
+      }
+    },
+    {
+      "name": "prod print calendar: shell stripped and PDF generated",
+      "pass": true,
+      "detail": {
+        "style": {
+          "sidebarDisplay": "none",
+          "tabBarDisplay": "none"
+        },
+        "bytes": 218741
+      }
+    },
+    {
+      "name": "prod print schedule: shell stripped and PDF generated",
+      "pass": true,
+      "detail": {
+        "style": {
+          "sidebarDisplay": "none",
+          "tabBarDisplay": "none"
+        },
+        "bytes": 119367
+      }
+    },
+    {
+      "name": "prod print upload: shell stripped and PDF generated",
+      "pass": true,
+      "detail": {
+        "style": {
+          "sidebarDisplay": "none",
+          "tabBarDisplay": "none"
+        },
+        "bytes": 150030
+      }
+    },
+    {
+      "name": "prod ICS export normalizes CRLF and escapes newline",
+      "pass": true,
+      "detail": {
+        "bytes": 468,
+        "rawCrOutsideCrlf": false,
+        "descLine": "DESCRIPTION:Line one\\nLine two DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+      }
+    },
+    {
+      "name": "prod upload template downloads xlsx",
+      "pass": true,
+      "detail": {
+        "bytes": 10559,
+        "filename": "fenzit-holidays-2026-12-20.xlsx"
+      }
+    },
+    {
+      "name": "prod upload header-only sheet shows row error alert",
+      "pass": true,
+      "detail": {
+        "alert": "Nothing was changed — 1 row needs fixing:\n\nSHEET ROW\tHOLIDAY\tWHAT TO FIX\n0\t—\tThe sheet has no holidays on it. Add the new holidays below the pre-filled rows, or"
+      }
+    },
+    {
+      "name": "prod inspector is native modal dialog",
+      "pass": true,
+      "detail": {
+        "tag": "DIALOG",
+        "open": true,
+        "isModal": true,
+        "text": "● Official Holiday\n\nEdit\n×\nWednesday, 9 Dec 2026\n\n● QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nDay off for all offices\n\nQA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+      }
+    },
+    {
+      "name": "prod inspector shows holiday and all offices copy",
+      "pass": true,
+      "detail": {
+        "snippet": "● Official Holiday\n\nEdit\n×\nWednesday, 9 Dec 2026\n\n● QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+      }
+    },
+    {
+      "name": "prod inspector Esc closes and returns focus to row",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2026",
+        "activeLabel": "Inspect QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW on 2026-12-09"
+      }
+    },
+    {
+      "name": "prod add modal initial focus is name field",
+      "pass": true,
+      "detail": {
+        "tag": "INPUT",
+        "name": "name"
+      }
+    },
+    {
+      "name": "prod duplicate-date error keeps modal open and focuses alert",
+      "pass": true,
+      "detail": {
+        "text": "A holiday on this date already exists. Pick another date or edit the existing one.",
+        "activeRole": "alert",
+        "activeTag": "P",
+        "dialogOpen": true
+      }
+    },
+    {
+      "name": "prod delete in-flight disables close/edit/delete",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Edit",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "×",
+          "disabled": true,
+          "label": "Close inspector"
+        },
+        {
+          "text": "Cancel",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "Deleting…",
+          "disabled": true,
+          "label": null
+        }
+      ]
+    },
+    {
+      "name": "prod delete in-flight Esc does not close inspector",
+      "pass": true,
+      "detail": {
+        "escWhileRemoving": true
+      }
+    },
+    {
+      "name": "prod delete closes inspector and clears inspect param",
+      "pass": true,
+      "detail": {
+        "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2026",
+        "hasDialog": false
+      }
+    },
+    {
+      "name": "prod UI fixture removed after UI delete",
+      "pass": true,
+      "detail": {
+        "count": 0
+      }
+    },
+    {
+      "name": "prod cleanup restores 0 tenant holidays",
+      "pass": true,
+      "detail": {
+        "remainingIds": [],
+        "finalListStatus": 200,
+        "finalListCount": 0
+      }
+    },
+    {
+      "name": "prod no unexpected console errors",
+      "pass": false,
+      "detail": [
+        "Failed to load resource: the server responded with a status of 409 ()"
+      ]
+    },
+    {
+      "name": "prod no uncaught page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "prod no failed network requests excluding aborts",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "cleanup": {
+    "remainingIds": [],
+    "finalListStatus": 200,
+    "finalListCount": 0
+  },
+  "screenshots": [
+    "calendar-1280.png",
+    "schedule-1280.png",
+    "calendar-768.png",
+    "schedule-768.png",
+    "calendar-360.png",
+    "schedule-360.png",
+    "calendar-320.png",
+    "schedule-320.png",
+    "calendar-forced-colors.png"
+  ],
+  "pdfs": [
+    {
+      "key": "calendar",
+      "file": "print-calendar.pdf",
+      "bytes": 218741
+    },
+    {
+      "key": "schedule",
+      "file": "print-schedule.pdf",
+      "bytes": 119367
+    },
+    {
+      "key": "upload",
+      "file": "print-upload.pdf",
+      "bytes": 150030
+    }
+  ],
+  "urlChecks": {
+    "calendarYear0000": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays",
+      "textHasError": false
+    },
+    "calendarYear0001": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays?year=0001",
+      "hasYear0001": true
+    },
+    "calendarMismatchMonth": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays?year=2027"
+    },
+    "scheduleBadMonth": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+    },
+    "scheduleUnknownOffice": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+    },
+    "scheduleBadInspect": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays/schedule"
+    },
+    "uploadYear0000": {
+      "finalUrl": "https://console.fenzit.com/admin/company/holidays/upload"
+    }
+  },
+  "calendar": {
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "activeYear": "2026Current",
+    "holidayCellLabel": "9 December 2026, holiday: QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "todayCellLabel": "20 December 2026, today, weekly off",
+    "pastRowWrapped": {
+      "w": 328.78125,
+      "scrollW": 329,
+      "overflowWrap": "anywhere"
+    },
+    "singularCopyPresent": true
+  },
+  "layout": {
+    "320": {
+      "calendar": {
+        "sw": 320,
+        "iw": 320
+      },
+      "schedule": {
+        "sw": 320,
+        "iw": 320,
+        "rowOverflow": 0,
+        "wrapRole": "region",
+        "wrapTabIndex": "0"
+      }
+    },
+    "360": {
+      "calendar": {
+        "sw": 360,
+        "iw": 360
+      },
+      "schedule": {
+        "sw": 360,
+        "iw": 360,
+        "rowOverflow": 0,
+        "wrapRole": "region",
+        "wrapTabIndex": "0"
+      }
+    },
+    "768": {
+      "calendar": {
+        "sw": 768,
+        "iw": 768
+      },
+      "schedule": {
+        "sw": 768,
+        "iw": 768,
+        "rowOverflow": 0,
+        "wrapRole": "region",
+        "wrapTabIndex": "0"
+      }
+    },
+    "1280": {
+      "calendar": {
+        "sw": 1280,
+        "iw": 1280
+      },
+      "schedule": {
+        "sw": 1280,
+        "iw": 1280,
+        "rowOverflow": 0,
+        "wrapRole": "region",
+        "wrapTabIndex": "0"
+      }
+    }
+  },
+  "forcedColors": {
+    "mediaMatches": true,
+    "holidayCellBorder": "2px solid",
+    "todayCellOutline": "2px solid"
+  },
+  "ics": {
+    "bytes": 468,
+    "rawCrOutsideCrlf": false,
+    "descLine": "DESCRIPTION:Line one\\nLine two DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+  },
+  "summary": {
+    "total": 80,
+    "pass": 79,
+    "fail": 1,
+    "failedNames": [
+      "prod no unexpected console errors"
+    ]
+  },
+  "finishedAt": "2026-12-20T15:15:27.964Z",
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 409 ()"
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=2026",
+      "err": "net::ERR_ABORTED"
+    }
+  ]
+}
