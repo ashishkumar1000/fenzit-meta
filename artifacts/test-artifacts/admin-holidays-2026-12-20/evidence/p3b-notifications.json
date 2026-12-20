@@ -1,0 +1,597 @@
+{
+  "capturedAt": "2026-12-20T07:50:37.110Z",
+  "cases": {
+    "create_2027-03-15_O1": {
+      "status": 201,
+      "body": {
+        "id": "9657922d-6150-438d-930d-0c89c53f9cde",
+        "date": "2027-03-15",
+        "name": "QA HOLIDAY — Future O1 0315",
+        "description": "O1 only",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "create_2027-03-16_O2": {
+      "status": 201,
+      "body": {
+        "id": "995761a1-2af3-4391-84ed-4aa8fc366bcb",
+        "date": "2027-03-16",
+        "name": "QA HOLIDAY — Future O2 0316",
+        "description": "O2 only",
+        "scope": "offices",
+        "officeIds": [
+          "e13270b8-54b6-4604-9a47-0c782ca9e808"
+        ]
+      }
+    },
+    "create_2027-03-17_all": {
+      "status": 201,
+      "body": {
+        "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+        "date": "2027-03-17",
+        "name": "QA HOLIDAY — Future all 0317",
+        "description": "All offices",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "create_2027-03-18_O1": {
+      "status": 201,
+      "body": {
+        "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+        "date": "2027-03-18",
+        "name": "QA HOLIDAY — Future applicability change 0318",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "patch_2027-03-18_O1_to_O1O2": {
+      "status": 200,
+      "body": {
+        "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+        "date": "2027-03-18",
+        "name": "QA HOLIDAY — Future applicability change 0318",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "e13270b8-54b6-4604-9a47-0c782ca9e808"
+        ]
+      }
+    },
+    "create_2027-03-19_all": {
+      "status": 201,
+      "body": {
+        "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+        "date": "2027-03-19",
+        "name": "QA HOLIDAY — Future date move 0319",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "patch_2027-03-19_to_2027-03-20": {
+      "status": 200,
+      "body": {
+        "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+        "date": "2027-03-20",
+        "name": "QA HOLIDAY — Future date move 0319",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "create_2027-03-21_all": {
+      "status": 201,
+      "body": {
+        "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+        "date": "2027-03-21",
+        "name": "QA HOLIDAY — Future to past 0321",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "patch_2027-03-21_to_2026-12-14": {
+      "status": 200,
+      "body": {
+        "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+        "date": "2026-12-14",
+        "name": "QA HOLIDAY — Future to past 0321",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "create_2026-12-13_past_all": {
+      "status": 201,
+      "body": {
+        "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+        "date": "2026-12-13",
+        "name": "QA HOLIDAY — Past then future 1213",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "patch_2026-12-13_to_2027-03-22": {
+      "status": 200,
+      "body": {
+        "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+        "date": "2027-03-22",
+        "name": "QA HOLIDAY — Past then future 1213",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "patch_2027-03-17_name_desc": {
+      "status": 200,
+      "body": {
+        "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+        "date": "2027-03-17",
+        "name": "QA HOLIDAY — Future all 0317 renamed",
+        "description": "Renamed only",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "delete_2027-03-15_O1": {
+      "status": 204,
+      "body": ""
+    },
+    "bulk_create_2027-03-23": {
+      "status": 200,
+      "body": {
+        "created": 1,
+        "updated": 0,
+        "skipped": 0,
+        "holidays": [
+          {
+            "id": "883a638c-0c0d-4cd4-b1a9-2aebe9b5ec28",
+            "date": "2027-03-23",
+            "name": "QA HOLIDAY — Future bulk 0323",
+            "description": null,
+            "scope": "all",
+            "officeIds": []
+          }
+        ],
+        "updates": []
+      }
+    },
+    "delete_bulk_2027-03-23": {
+      "status": 204,
+      "body": ""
+    },
+    "create_2027-03-24_O1": {
+      "status": 201,
+      "body": {
+        "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+        "date": "2027-03-24",
+        "name": "QA HOLIDAY — Future O1 to all 0324",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "patch_2027-03-24_O1_to_all": {
+      "status": 200,
+      "body": {
+        "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+        "date": "2027-03-24",
+        "name": "QA HOLIDAY — Future O1 to all 0324",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "duplicate_post_2027-03-17": {
+      "status": 409,
+      "body": {
+        "statusCode": 409,
+        "error_code": "ATTENDANCE_HOLIDAY_TAKEN",
+        "message": "A holiday on this date already exists"
+      }
+    },
+    "overview_2027_future": {
+      "status": 200,
+      "body": {
+        "year": "2027",
+        "holidays": [
+          {
+            "id": "995761a1-2af3-4391-84ed-4aa8fc366bcb",
+            "date": "2027-03-16",
+            "name": "QA HOLIDAY — Future O2 0316",
+            "description": "O2 only",
+            "scope": "offices",
+            "officeIds": [
+              "e13270b8-54b6-4604-9a47-0c782ca9e808"
+            ],
+            "employeesOff": 1
+          },
+          {
+            "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+            "date": "2027-03-17",
+            "name": "QA HOLIDAY — Future all 0317 renamed",
+            "description": "Renamed only",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+            "date": "2027-03-18",
+            "name": "QA HOLIDAY — Future applicability change 0318",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+              "e13270b8-54b6-4604-9a47-0c782ca9e808"
+            ],
+            "employeesOff": 2
+          },
+          {
+            "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+            "date": "2027-03-20",
+            "name": "QA HOLIDAY — Future date move 0319",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+            "date": "2027-03-22",
+            "name": "QA HOLIDAY — Past then future 1213",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+            "date": "2027-03-24",
+            "name": "QA HOLIDAY — Future O1 to all 0324",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          }
+        ],
+        "offices": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "me_monthly_tt_future": {
+      "status": 200,
+      "body": {
+        "from": "2026-12-01",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "summary": {
+          "daysWorked": 0,
+          "halfDays": 0,
+          "lateCount": 0,
+          "leave": 0,
+          "weeklyOffs": 5,
+          "holidays": 5,
+          "workedOnHoliday": 0,
+          "absent": 10,
+          "checkoutMissing": 0
+        },
+        "weeklyOffs": [
+          1,
+          7
+        ],
+        "upcomingHolidays": [
+          {
+            "holidayDate": "2026-12-20",
+            "holidayName": "QA HOLIDAY — Today Celebration"
+          },
+          {
+            "holidayDate": "2027-03-16",
+            "holidayName": "QA HOLIDAY — Future O2 0316"
+          },
+          {
+            "holidayDate": "2027-03-17",
+            "holidayName": "QA HOLIDAY — Future all 0317 renamed"
+          },
+          {
+            "holidayDate": "2027-03-18",
+            "holidayName": "QA HOLIDAY — Future applicability change 0318"
+          },
+          {
+            "holidayDate": "2027-03-20",
+            "holidayName": "QA HOLIDAY — Future date move 0319"
+          },
+          {
+            "holidayDate": "2027-03-22",
+            "holidayName": "QA HOLIDAY — Past then future 1213"
+          },
+          {
+            "holidayDate": "2027-03-24",
+            "holidayName": "QA HOLIDAY — Future O1 to all 0324"
+          }
+        ]
+      }
+    },
+    "me_monthly_emp_future": {
+      "status": 200,
+      "body": {
+        "from": "2026-12-01",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "summary": {
+          "daysWorked": 0,
+          "halfDays": 0,
+          "lateCount": 0,
+          "leave": 0,
+          "weeklyOffs": 5,
+          "holidays": 5,
+          "workedOnHoliday": 0,
+          "absent": 9,
+          "checkoutMissing": 0
+        },
+        "weeklyOffs": [
+          1,
+          7
+        ],
+        "upcomingHolidays": [
+          {
+            "holidayDate": "2026-12-20",
+            "holidayName": "QA HOLIDAY — Today Celebration"
+          },
+          {
+            "holidayDate": "2027-03-17",
+            "holidayName": "QA HOLIDAY — Future all 0317 renamed"
+          },
+          {
+            "holidayDate": "2027-03-18",
+            "holidayName": "QA HOLIDAY — Future applicability change 0318"
+          },
+          {
+            "holidayDate": "2027-03-20",
+            "holidayName": "QA HOLIDAY — Future date move 0319"
+          },
+          {
+            "holidayDate": "2027-03-22",
+            "holidayName": "QA HOLIDAY — Past then future 1213"
+          },
+          {
+            "holidayDate": "2027-03-24",
+            "holidayName": "QA HOLIDAY — Future O1 to all 0324"
+          }
+        ]
+      }
+    },
+    "leave_preview_tt_0315_0317": {
+      "status": 200,
+      "body": {
+        "ok": false,
+        "errorCode": "LEAVE_ALREADY_OFF",
+        "message": "These days are already off"
+      }
+    },
+    "leave_preview_emp_0315_0317": {
+      "status": 200,
+      "body": {
+        "ok": true,
+        "workingDays": 1,
+        "totalDays": 3,
+        "part": "full_day",
+        "dates": [
+          {
+            "date": "2027-03-15",
+            "isWorkingDay": false,
+            "kind": "weekly_off"
+          },
+          {
+            "date": "2027-03-16",
+            "isWorkingDay": true,
+            "kind": "working"
+          },
+          {
+            "date": "2027-03-17",
+            "isWorkingDay": false,
+            "kind": "holiday"
+          }
+        ]
+      }
+    }
+  },
+  "createdFutureIds": [
+    {
+      "id": "9657922d-6150-438d-930d-0c89c53f9cde",
+      "date": "2027-03-15",
+      "name": "QA HOLIDAY — Future O1 0315",
+      "label": "create_2027-03-15_O1"
+    },
+    {
+      "id": "995761a1-2af3-4391-84ed-4aa8fc366bcb",
+      "date": "2027-03-16",
+      "name": "QA HOLIDAY — Future O2 0316",
+      "label": "create_2027-03-16_O2"
+    },
+    {
+      "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+      "date": "2027-03-17",
+      "name": "QA HOLIDAY — Future all 0317",
+      "label": "create_2027-03-17_all"
+    },
+    {
+      "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+      "date": "2027-03-18",
+      "name": "QA HOLIDAY — Future applicability change 0318",
+      "label": "create_2027-03-18_O1"
+    },
+    {
+      "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+      "date": "2027-03-19",
+      "name": "QA HOLIDAY — Future date move 0319",
+      "label": "create_2027-03-19_all"
+    },
+    {
+      "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+      "date": "2027-03-21",
+      "name": "QA HOLIDAY — Future to past 0321",
+      "label": "create_2027-03-21_all"
+    },
+    {
+      "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+      "date": "2026-12-13",
+      "name": "QA HOLIDAY — Past then future 1213",
+      "label": "create_2026-12-13_past_all"
+    },
+    {
+      "id": "883a638c-0c0d-4cd4-b1a9-2aebe9b5ec28",
+      "date": "2027-03-23",
+      "name": "QA HOLIDAY — Future bulk 0323",
+      "label": "bulk_2027-03-23"
+    },
+    {
+      "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+      "date": "2027-03-24",
+      "name": "QA HOLIDAY — Future O1 to all 0324",
+      "label": "create_2027-03-24_O1"
+    }
+  ],
+  "steps": [
+    {
+      "label": "create_2027-03-15_O1",
+      "status": 201,
+      "id": "9657922d-6150-438d-930d-0c89c53f9cde",
+      "date": "2027-03-15"
+    },
+    {
+      "label": "create_2027-03-16_O2",
+      "status": 201,
+      "id": "995761a1-2af3-4391-84ed-4aa8fc366bcb",
+      "date": "2027-03-16"
+    },
+    {
+      "label": "create_2027-03-17_all",
+      "status": 201,
+      "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+      "date": "2027-03-17"
+    },
+    {
+      "label": "create_2027-03-18_O1",
+      "status": 201,
+      "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+      "date": "2027-03-18"
+    },
+    {
+      "label": "patch_2027-03-18_O1_to_O1O2",
+      "status": 200,
+      "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+      "date": "2027-03-18"
+    },
+    {
+      "label": "create_2027-03-19_all",
+      "status": 201,
+      "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+      "date": "2027-03-19"
+    },
+    {
+      "label": "patch_2027-03-19_to_2027-03-20",
+      "status": 200,
+      "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+      "date": "2027-03-20"
+    },
+    {
+      "label": "create_2027-03-21_all",
+      "status": 201,
+      "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+      "date": "2027-03-21"
+    },
+    {
+      "label": "patch_2027-03-21_to_2026-12-14",
+      "status": 200,
+      "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+      "date": "2026-12-14"
+    },
+    {
+      "label": "create_2026-12-13_past_all",
+      "status": 201,
+      "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+      "date": "2026-12-13"
+    },
+    {
+      "label": "patch_2026-12-13_to_2027-03-22",
+      "status": 200,
+      "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+      "date": "2027-03-22"
+    },
+    {
+      "label": "patch_2027-03-17_name_desc",
+      "status": 200,
+      "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+      "date": "2027-03-17"
+    },
+    {
+      "label": "delete_2027-03-15_O1",
+      "status": 204,
+      "id": null,
+      "date": null
+    },
+    {
+      "label": "bulk_create_2027-03-23",
+      "status": 200,
+      "id": "883a638c-0c0d-4cd4-b1a9-2aebe9b5ec28",
+      "date": "2027-03-23",
+      "note": "silent expected"
+    },
+    {
+      "label": "delete_bulk_2027-03-23",
+      "status": 204,
+      "id": null,
+      "date": null
+    },
+    {
+      "label": "create_2027-03-24_O1",
+      "status": 201,
+      "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+      "date": "2027-03-24"
+    },
+    {
+      "label": "patch_2027-03-24_O1_to_all",
+      "status": 200,
+      "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+      "date": "2027-03-24"
+    },
+    {
+      "label": "duplicate_post_2027-03-17",
+      "status": 409,
+      "id": null,
+      "date": null
+    }
+  ]
+}

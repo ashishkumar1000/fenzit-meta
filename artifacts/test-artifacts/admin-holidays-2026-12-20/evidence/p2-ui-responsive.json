@@ -1,0 +1,3037 @@
+{
+  "capturedAt": "2026-12-20T07:40:22.197Z",
+  "browserVersion": "159.0.8154.108",
+  "responsive": {
+    "calendar-360": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "iw": 889,
+      "ih": 1976,
+      "docSW": 889,
+      "docSH": 3719,
+      "bodySW": 889,
+      "coarse": true,
+      "targetCount": 50,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 16,
+          "y": 276,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41,
+          "x": 16,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42,
+          "x": 93,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41,
+          "x": 239,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33,
+          "x": 186,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33,
+          "x": 221,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33,
+          "x": 292,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit",
+          "w": 34,
+          "h": 31,
+          "x": 276,
+          "y": 3025,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday calendar, December 2026",
+          "cls": "_calGrid_vsiip_228",
+          "cw": 286,
+          "sw": 340
+        }
+      ],
+      "table": null,
+      "grid": {
+        "cellCount": 5,
+        "firstCellText": "10 ● QA HOLIDAY — Training Day",
+        "firstCellH": 395,
+        "gridSW": 873,
+        "gridCW": 328
+      },
+      "crop": {
+        "longHolidayCellText": {
+          "cellText": "19 ● QA HOLIDAY — Long Weekend Saturday",
+          "cellH": 525,
+          "cellScrollH": 523,
+          "cellClientH": 523,
+          "chipRect": {
+            "w": 15,
+            "h": 23,
+            "bottom": 1022
+          },
+          "cellBottom": 1518
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "calendar-390": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "iw": 889,
+      "ih": 1924,
+      "docSW": 889,
+      "docSH": 3673,
+      "bodySW": 889,
+      "coarse": true,
+      "targetCount": 50,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 16,
+          "y": 276,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41,
+          "x": 16,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42,
+          "x": 93,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41,
+          "x": 239,
+          "y": 385,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33,
+          "x": 216,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33,
+          "x": 251,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33,
+          "x": 322,
+          "y": 455,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit",
+          "w": 34,
+          "h": 31,
+          "x": 306,
+          "y": 3002,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday calendar, December 2026",
+          "cls": "_calGrid_vsiip_228",
+          "cw": 316,
+          "sw": 340
+        }
+      ],
+      "table": null,
+      "grid": {
+        "cellCount": 5,
+        "firstCellText": "10 ● QA HOLIDAY — Training Day",
+        "firstCellH": 395,
+        "gridSW": 873,
+        "gridCW": 358
+      },
+      "crop": {
+        "longHolidayCellText": {
+          "cellText": "19 ● QA HOLIDAY — Long Weekend Saturday",
+          "cellH": 525,
+          "cellScrollH": 523,
+          "cellClientH": 523,
+          "chipRect": {
+            "w": 15,
+            "h": 23,
+            "bottom": 1022
+          },
+          "cellBottom": 1518
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "calendar-768": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "iw": 768,
+      "ih": 1024,
+      "docSW": 889,
+      "docSH": 2156,
+      "bodySW": 889,
+      "coarse": false,
+      "targetCount": 50,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 16,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 93,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 625,
+          "y": 198,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41,
+          "x": 16,
+          "y": 314,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42,
+          "x": 93,
+          "y": 313,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41,
+          "x": 239,
+          "y": 314,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33,
+          "x": 594,
+          "y": 384,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33,
+          "x": 629,
+          "y": 384,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33,
+          "x": 700,
+          "y": 384,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "See Full List →",
+          "w": 97,
+          "h": 24,
+          "x": 634,
+          "y": 1548,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit",
+          "w": 34,
+          "h": 31,
+          "x": 684,
+          "y": 1612,
+          "type": "button"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": {
+        "cellCount": 5,
+        "firstCellText": "10 ● QA HOLIDAY — Training Day",
+        "firstCellH": 120,
+        "gridSW": 873,
+        "gridCW": 736
+      },
+      "crop": {
+        "longHolidayCellText": {
+          "cellText": "19 ● QA HOLIDAY — Long Weekend Saturday",
+          "cellH": 120,
+          "cellScrollH": 118,
+          "cellClientH": 118,
+          "chipRect": {
+            "w": 15,
+            "h": 23,
+            "bottom": 675
+          },
+          "cellBottom": 767
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "calendar-1280": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "iw": 1280,
+      "ih": 900,
+      "docSW": 1719,
+      "docSH": 1439,
+      "bodySW": 1719,
+      "coarse": false,
+      "targetCount": 61,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30,
+          "x": 16,
+          "y": 14,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28,
+          "x": 211,
+          "y": 15,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 134,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 214,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 250,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 331,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 367,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 403,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 439,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 520,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 601,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 637,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36,
+          "x": 12,
+          "y": 852,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 280,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 357,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 1129,
+          "y": 59,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41,
+          "x": 280,
+          "y": 175,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42,
+          "x": 357,
+          "y": 174,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41,
+          "x": 503,
+          "y": 175,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33,
+          "x": 676,
+          "y": 245,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33,
+          "x": 711,
+          "y": 245,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33,
+          "x": 781,
+          "y": 245,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "See Full List →",
+          "w": 97,
+          "h": 24,
+          "x": 1138,
+          "y": 409,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit",
+          "w": 34,
+          "h": 31,
+          "x": 1188,
+          "y": 473,
+          "type": "button"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": {
+        "cellCount": 5,
+        "firstCellText": "10 ● QA HOLIDAY — Training Day",
+        "firstCellH": 152,
+        "gridSW": 1439,
+        "gridCW": 976
+      },
+      "crop": {
+        "longHolidayCellText": {
+          "cellText": "19 ● QA HOLIDAY — Long Weekend Saturday",
+          "cellH": 185,
+          "cellScrollH": 183,
+          "cellClientH": 183,
+          "chipRect": {
+            "w": 15,
+            "h": 23,
+            "bottom": 569
+          },
+          "cellBottom": 725
+        }
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "schedule-360": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "iw": 360,
+      "ih": 800,
+      "docSW": 360,
+      "docSH": 1930,
+      "bodySW": 360,
+      "coarse": true,
+      "targetCount": 43,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41,
+          "x": 16,
+          "y": 280,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41,
+          "x": 99,
+          "y": 280,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 16,
+          "y": 330,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30,
+          "x": 93,
+          "y": 808,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30,
+          "x": 183,
+          "y": 808,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30,
+          "x": 37,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30,
+          "x": 82,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30,
+          "x": 133,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30,
+          "x": 184,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30,
+          "x": 237,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30,
+          "x": 37,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30,
+          "x": 92,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30,
+          "x": 143,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30,
+          "x": 191,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30,
+          "x": 245,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30,
+          "x": 37,
+          "y": 941,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30,
+          "x": 87,
+          "y": 941,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30,
+          "x": 141,
+          "y": 941,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Republic Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1077,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1206,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Diwali QA",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1335,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Training Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1432,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Founder's Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1493,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Team Offsite",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1554,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Long Weekend Saturday",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1615,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Today Celebration",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1676,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday schedule table",
+          "cls": "_tableWrap_jll4b_263",
+          "cw": 286,
+          "sw": 1305
+        }
+      ],
+      "table": {
+        "tableW": 1305,
+        "wrapW": 286,
+        "wrapCW": 286,
+        "wrapSW": 1305,
+        "tableRows": 8,
+        "hasEmployeesOffText": false
+      },
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "schedule-390": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "iw": 390,
+      "ih": 844,
+      "docSW": 390,
+      "docSH": 1930,
+      "bodySW": 390,
+      "coarse": true,
+      "targetCount": 43,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41,
+          "x": 16,
+          "y": 280,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41,
+          "x": 99,
+          "y": 280,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39,
+          "x": 16,
+          "y": 330,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30,
+          "x": 93,
+          "y": 808,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30,
+          "x": 183,
+          "y": 808,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30,
+          "x": 37,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30,
+          "x": 82,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30,
+          "x": 133,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30,
+          "x": 184,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30,
+          "x": 237,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30,
+          "x": 288,
+          "y": 874,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30,
+          "x": 37,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30,
+          "x": 89,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30,
+          "x": 136,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30,
+          "x": 190,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30,
+          "x": 242,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30,
+          "x": 293,
+          "y": 907,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30,
+          "x": 37,
+          "y": 941,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Republic Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1077,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1206,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Diwali QA",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1335,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Training Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1432,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Founder's Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1493,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Team Offsite",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1554,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Long Weekend Saturday",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1615,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Today Celebration",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1676,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday schedule table",
+          "cls": "_tableWrap_jll4b_263",
+          "cw": 316,
+          "sw": 1305
+        }
+      ],
+      "table": {
+        "tableW": 1305,
+        "wrapW": 316,
+        "wrapCW": 316,
+        "wrapSW": 1305,
+        "tableRows": 8,
+        "hasEmployeesOffText": false
+      },
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "schedule-768": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "iw": 768,
+      "ih": 1024,
+      "docSW": 768,
+      "docSH": 1722,
+      "bodySW": 768,
+      "coarse": false,
+      "targetCount": 43,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 16,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 93,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41,
+          "x": 381,
+          "y": 201,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41,
+          "x": 464,
+          "y": 201,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 41,
+          "x": 625,
+          "y": 201,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30,
+          "x": 93,
+          "y": 688,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30,
+          "x": 183,
+          "y": 688,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30,
+          "x": 37,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30,
+          "x": 82,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30,
+          "x": 133,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30,
+          "x": 184,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30,
+          "x": 237,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30,
+          "x": 288,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30,
+          "x": 343,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30,
+          "x": 395,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30,
+          "x": 442,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30,
+          "x": 496,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30,
+          "x": 548,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30,
+          "x": 599,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30,
+          "x": 652,
+          "y": 753,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Republic Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 889,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1018,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Diwali QA",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1147,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Training Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1245,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Founder's Day",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1305,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Team Offsite",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1366,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Long Weekend Saturday",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1427,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Today Celebration",
+          "w": 30,
+          "h": 30,
+          "x": 1300,
+          "y": 1488,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday schedule table",
+          "cls": "_tableWrap_jll4b_263",
+          "cw": 694,
+          "sw": 1305
+        }
+      ],
+      "table": {
+        "tableW": 1305,
+        "wrapW": 694,
+        "wrapCW": 694,
+        "wrapSW": 1305,
+        "tableRows": 8,
+        "hasEmployeesOffText": false
+      },
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "schedule-1280": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "iw": 1280,
+      "ih": 900,
+      "docSW": 1280,
+      "docSH": 1320,
+      "bodySW": 1280,
+      "coarse": false,
+      "targetCount": 54,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30,
+          "x": 16,
+          "y": 14,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28,
+          "x": 211,
+          "y": 15,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 134,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 214,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 250,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 331,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 367,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 403,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 439,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 520,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 601,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 637,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36,
+          "x": 12,
+          "y": 852,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 280,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 357,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41,
+          "x": 885,
+          "y": 62,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41,
+          "x": 968,
+          "y": 62,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 41,
+          "x": 1129,
+          "y": 62,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30,
+          "x": 357,
+          "y": 313,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30,
+          "x": 447,
+          "y": 313,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30,
+          "x": 359,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30,
+          "x": 404,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30,
+          "x": 455,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30,
+          "x": 507,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30,
+          "x": 559,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30,
+          "x": 610,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30,
+          "x": 665,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30,
+          "x": 717,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30,
+          "x": 764,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30,
+          "x": 818,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30,
+          "x": 870,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30,
+          "x": 921,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30,
+          "x": 974,
+          "y": 351,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Republic Day",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 486,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 615,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Diwali QA",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 744,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Training Day",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 842,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Founder's Day",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 903,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Team Offsite",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 964,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Long Weekend Saturday",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 1025,
+          "type": "button"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Edit QA HOLIDAY — Today Celebration",
+          "w": 30,
+          "h": 30,
+          "x": 1564,
+          "y": 1086,
+          "type": "button"
+        }
+      ],
+      "scrollers": [
+        {
+          "tag": "DIV",
+          "role": "region",
+          "aria": "Holiday schedule table",
+          "cls": "_tableWrap_jll4b_263",
+          "cw": 934,
+          "sw": 1305
+        }
+      ],
+      "table": {
+        "tableW": 1305,
+        "wrapW": 934,
+        "wrapCW": 934,
+        "wrapSW": 1305,
+        "tableRows": 8,
+        "hasEmployeesOffText": false
+      },
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "upload-360": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "iw": 360,
+      "ih": 800,
+      "docSW": 360,
+      "docSH": 2054,
+      "bodySW": 360,
+      "coarse": true,
+      "targetCount": 10,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 262,
+          "h": 41,
+          "x": 48,
+          "y": 838,
+          "type": "button"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1,
+          "x": 180,
+          "y": 1880,
+          "type": "file"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "upload-390": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "iw": 390,
+      "ih": 844,
+      "docSW": 390,
+      "docSH": 1959,
+      "bodySW": 390,
+      "coarse": true,
+      "targetCount": 10,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 292,
+          "h": 41,
+          "x": 48,
+          "y": 815,
+          "type": "button"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1,
+          "x": 195,
+          "y": 1785,
+          "type": "file"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "upload-768": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "iw": 768,
+      "ih": 1024,
+      "docSW": 768,
+      "docSH": 1493,
+      "bodySW": 768,
+      "coarse": false,
+      "targetCount": 10,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32,
+          "x": 16,
+          "y": 18,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 16,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 93,
+          "y": 159,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 670,
+          "h": 41,
+          "x": 48,
+          "y": 627,
+          "type": "button"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1,
+          "x": 384,
+          "y": 1341,
+          "type": "file"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    },
+    "upload-1280": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "iw": 1280,
+      "ih": 900,
+      "docSW": 1280,
+      "docSH": 997,
+      "bodySW": 1280,
+      "coarse": false,
+      "targetCount": 21,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30,
+          "x": 16,
+          "y": 14,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28,
+          "x": 211,
+          "y": 15,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 134,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 214,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 250,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 331,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 367,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 403,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 439,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 520,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 601,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34,
+          "x": 12,
+          "y": 637,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36,
+          "x": 12,
+          "y": 852,
+          "type": "button"
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24,
+          "x": 280,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24,
+          "x": 357,
+          "y": 20,
+          "type": null
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 279,
+          "h": 41,
+          "x": 312,
+          "y": 652,
+          "type": "button"
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1,
+          "x": 768,
+          "y": 844,
+          "type": "file"
+        }
+      ],
+      "scrollers": [],
+      "table": null,
+      "grid": null,
+      "crop": {
+        "longHolidayCellText": null
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "responses": []
+    }
+  },
+  "modals": {
+    "viewport360": {
+      "rect": {
+        "x": 281,
+        "y": 666,
+        "w": 328,
+        "h": 645,
+        "top": 666,
+        "bottom": 1310
+      },
+      "viewport": {
+        "w": 889,
+        "h": 1976
+      },
+      "dialogSW": 326,
+      "dialogCW": 326,
+      "dialogSH": 643,
+      "dialogCH": 643,
+      "buttons": [
+        {
+          "text": "×",
+          "w": 44,
+          "h": 44,
+          "top": 687,
+          "bottom": 731
+        },
+        {
+          "text": "Cancel",
+          "w": 80,
+          "h": 44,
+          "top": 1245,
+          "bottom": 1289
+        },
+        {
+          "text": "Save Holiday",
+          "w": 128,
+          "h": 44,
+          "top": 1245,
+          "bottom": 1289
+        }
+      ],
+      "inputs": [
+        {
+          "name": "name",
+          "type": "text",
+          "w": 278,
+          "h": 44
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "w": 278,
+          "h": 44
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "w": 252,
+          "h": 46
+        }
+      ],
+      "active": {
+        "tag": "BUTTON",
+        "text": "Close"
+      }
+    },
+    "afterEscapeClosed360": true
+  },
+  "inspector": {
+    "360": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 800
+      },
+      "iw": 360,
+      "ih": 800,
+      "docSW": 360,
+      "asideSW": 1102,
+      "asideCW": 359,
+      "asideSH": 829,
+      "asideCH": 800,
+      "buttons": [
+        {
+          "text": "Edit",
+          "w": 50,
+          "h": 27
+        },
+        {
+          "text": "Close inspector",
+          "w": 29,
+          "h": 28
+        },
+        {
+          "text": "Delete Holiday",
+          "w": 141,
+          "h": 64
+        },
+        {
+          "text": "Edit Holiday Details",
+          "w": 170,
+          "h": 62
+        }
+      ],
+      "overflowingTexts": [
+        {
+          "tag": "P",
+          "text": "● QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "sw": 862,
+          "cw": 319,
+          "over": true
+        },
+        {
+          "tag": "P",
+          "text": "This is a deliberately long description for clipping and wrapping verification. ",
+          "sw": 867,
+          "cw": 285,
+          "over": true
+        }
+      ],
+      "text": "● Official Holiday\n\n Edit\n×\nSaturday, 5 Sept 2026\n\n● QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nDay off for all offices\n\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n● Holiday\n\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\n Paid holiday — All Offices\n\nTeam Attendance & Leave\n\n0 out of 0 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n TestOffice (0 staff)\nNEXT UPCOMING HOLIDAY\n15\nQA HOLIDAY — Diwali QA Sunday, Nov · Holiday\n Delete Holiday\n Edit Holiday Details"
+    },
+    "390": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 800
+      },
+      "iw": 390,
+      "ih": 800,
+      "docSW": 390,
+      "asideSW": 1102,
+      "asideCW": 389,
+      "asideSH": 806,
+      "asideCH": 800,
+      "buttons": [
+        {
+          "text": "Edit",
+          "w": 50,
+          "h": 27
+        },
+        {
+          "text": "Close inspector",
+          "w": 29,
+          "h": 28
+        },
+        {
+          "text": "Delete Holiday",
+          "w": 150,
+          "h": 41
+        },
+        {
+          "text": "Edit Holiday Details",
+          "w": 180,
+          "h": 39
+        }
+      ],
+      "overflowingTexts": [
+        {
+          "tag": "P",
+          "text": "● QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "sw": 862,
+          "cw": 349,
+          "over": true
+        },
+        {
+          "tag": "P",
+          "text": "This is a deliberately long description for clipping and wrapping verification. ",
+          "sw": 867,
+          "cw": 315,
+          "over": true
+        }
+      ],
+      "text": "● Official Holiday\n\n Edit\n×\nSaturday, 5 Sept 2026\n\n● QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nDay off for all offices\n\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n● Holiday\n\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\n Paid holiday — All Offices\n\nTeam Attendance & Leave\n\n0 out of 0 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n TestOffice (0 staff)\nNEXT UPCOMING HOLIDAY\n15\nQA HOLIDAY — Diwali QA Sunday, Nov · Holiday\n Delete Holiday\n Edit Holiday Details"
+    }
+  },
+  "confirm360": {
+    "iw": 360,
+    "ih": 800,
+    "docSW": 360,
+    "dialogRect": {
+      "x": 32,
+      "y": 72,
+      "w": 296,
+      "h": 656,
+      "bottom": 728
+    },
+    "dialogSW": 296,
+    "dialogCW": 296,
+    "table": {
+      "w": 368,
+      "sw": 368,
+      "cw": 368,
+      "right": 425
+    },
+    "scrollers": [
+      {
+        "tag": "DIV",
+        "cls": "_modalScroll_jl5kv_489",
+        "cw": 246,
+        "sw": 368
+      }
+    ],
+    "clipped": [],
+    "buttons": [
+      {
+        "text": "Cancel",
+        "w": 81,
+        "h": 41,
+        "left": 93,
+        "right": 174
+      },
+      {
+        "text": "Add 1 holiday",
+        "w": 122,
+        "h": 41,
+        "left": 182,
+        "right": 304
+      }
+    ],
+    "text": "Add 1 holiday to the calendar?\n\n1 new holiday will be added.\n\n1 new holiday is for a date already past — double-check the year if that is not intended.\nDATE\tHOLIDAY\tOFFICES\tSTATUS\n2026-10-04\nSun\n\tQA HOLIDAY — Confirm 360 long name for clipping check · A long description to test confirm table wrapping and horizontal overflow at narrow width\tAll offices\tNew\nCancel\nAdd 1 holiday",
+    "notCreated": true
+  },
+  "forced": {
+    "matchMedia": true,
+    "calendar": {
+      "activeYearChip": {
+        "text": "2026Current",
+        "cls": "_yearChip_vsiip_115",
+        "style": {
+          "color": "rgb(0, 0, 159)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderColor": "rgb(0, 0, 159)",
+          "outlineColor": "rgb(0, 0, 159)",
+          "forcedColorAdjust": "auto"
+        }
+      },
+      "holidayCell": {
+        "text": "10 ● QA HOLIDAY — Training Day",
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderColor": "rgb(0, 0, 0)",
+          "outlineColor": "rgb(0, 0, 0)",
+          "forcedColorAdjust": "auto"
+        }
+      }
+    },
+    "schedule": {
+      "activePill": {
+        "text": "All Offices",
+        "style": {
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderColor": "rgb(0, 0, 0)",
+          "outlineColor": "rgb(0, 0, 0)",
+          "forcedColorAdjust": "auto"
+        }
+      }
+    },
+    "modal": {
+      "primaryButtonStyle": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(26, 86, 219)",
+        "borderColor": "rgb(255, 255, 255)",
+        "outlineColor": "rgb(255, 255, 255)",
+        "forcedColorAdjust": "auto"
+      }
+    }
+  },
+  "reduced": {
+    "duringLoad": {
+      "matchReduce": true,
+      "scrollBehavior": "auto",
+      "animations": [],
+      "skeletonClass": null,
+      "skeletonStyle": null
+    },
+    "loaded": {
+      "animations": 0,
+      "buttonTransition": "0s"
+    }
+  },
+  "reflow": {
+    "calendar-320": {
+      "pre": {
+        "iw": 889,
+        "sw": 889
+      },
+      "post": {
+        "iw": 988,
+        "sw": 988,
+        "sh": 4604,
+        "clipped": []
+      }
+    },
+    "schedule-320": {
+      "pre": {
+        "iw": 320,
+        "sw": 320
+      },
+      "post": {
+        "iw": 320,
+        "sw": 320,
+        "sh": 2342,
+        "clipped": []
+      }
+    },
+    "upload-320": {
+      "pre": {
+        "iw": 320,
+        "sw": 320
+      },
+      "post": {
+        "iw": 320,
+        "sw": 320,
+        "sh": 2985,
+        "clipped": []
+      }
+    }
+  },
+  "focus": {
+    "calendarTab": [
+      {
+        "tag": "A",
+        "text": "Skip to content",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "rgba(17, 24, 39, 0.08) 0px 4px 24px 0px",
+        "rect": {
+          "w": 136,
+          "h": 44
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Fenzit home",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 140,
+          "h": 30
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Collapse sidebar",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 28,
+          "h": 28
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Overview",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Customers",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Jobs",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Employees",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Leave",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Attendance",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Holidays",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "color(srgb 0.101961 0.337255 0.858823 / 0.22) 0px 0px 0px 1px inset",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Salary",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Settings",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Help & Support",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Log Out",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 36
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Workspace",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 64,
+          "h": 24
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Settings",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 46,
+          "h": 24
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "text": "+ Add Holiday",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 127,
+          "h": 39
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Calendar",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 85,
+          "h": 44
+        }
+      }
+    ],
+    "scheduleTab": [
+      {
+        "tag": "A",
+        "text": "Skip to content",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "rgba(17, 24, 39, 0.08) 0px 4px 24px 0px",
+        "rect": {
+          "w": 136,
+          "h": 44
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Fenzit home",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 140,
+          "h": 30
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Collapse sidebar",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 28,
+          "h": 28
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Overview",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Customers",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Jobs",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Employees",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Leave",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Attendance",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Holidays",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "color(srgb 0.101961 0.337255 0.858823 / 0.22) 0px 0px 0px 1px inset",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Salary",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Settings",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "A",
+        "text": "Help & Support",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 34
+        }
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Log Out",
+        "name": null,
+        "outline": "solid 2px rgb(26, 86, 219)",
+        "boxShadow": "none",
+        "rect": {
+          "w": 231,
+          "h": 36
+        }
+      }
+    ],
+    "inspectorAfterKeyboardOpen": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-16",
+      "active": {
+        "tag": "BODY",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessC",
+        "inInspector": false
+      }
+    },
+    "inspectorTabSequence": [
+      {
+        "tag": "BUTTON",
+        "text": "All Offices",
+        "inInspector": false,
+        "inBackground": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "TestOffice",
+        "inInspector": false,
+        "inBackground": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "All",
+        "inInspector": false,
+        "inBackground": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Jan",
+        "inInspector": false,
+        "inBackground": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Feb",
+        "inInspector": false,
+        "inBackground": true
+      }
+    ],
+    "inspectorAfterEscape": 1,
+    "uploadDropzone": {
+      "input": {
+        "type": "file",
+        "accept": ".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "rect": {
+          "w": 1,
+          "h": 1,
+          "x": 756,
+          "y": 844
+        },
+        "opacity": "1",
+        "position": "absolute",
+        "clip": "rect(0px, 0px, 0px, 0px)",
+        "outline": "none 3px"
+      },
+      "label": {
+        "text": "Drag and drop your completed Excel sheet here, or click to select a file. Upload the .xlsx file you downloaded from this",
+        "tag": "LABEL",
+        "rect": {
+          "w": 910,
+          "h": 190
+        }
+      },
+      "browseButtonTag": []
+    },
+    "uploadDropzoneFocused": {
+      "tag": "INPUT",
+      "type": "file",
+      "outline": "auto 1px rgb(0, 95, 204)",
+      "boxShadow": "none"
+    }
+  },
+  "prints": {
+    "calendar-populated": {
+      "bytes": 374250,
+      "pageCount": 2
+    },
+    "schedule-populated": {
+      "bytes": 232807,
+      "pageCount": 2
+    },
+    "upload-populated": {
+      "bytes": 253463,
+      "pageCount": 2
+    },
+    "schedule-inspector-open": {
+      "bytes": 449807,
+      "pageCount": 2
+    },
+    "calendar-modal-open": {
+      "bytes": 509694,
+      "pageCount": 2
+    }
+  }
+}

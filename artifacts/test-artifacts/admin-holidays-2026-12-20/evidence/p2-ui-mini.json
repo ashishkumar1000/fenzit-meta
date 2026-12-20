@@ -1,0 +1,768 @@
+{
+  "capturedAt": "2026-12-20T07:44:53.625Z",
+  "overflow_1280": {
+    "vw": 1280,
+    "docSW": 1719,
+    "bodySW": 1719,
+    "offenders": [
+      {
+        "tag": "HTML",
+        "cls": "",
+        "text": "Console · FenzitConsole · Fenzit { \"@context\": \"https://schema.org\", \"@graph\": [ { \"@type\"",
+        "left": 0,
+        "right": 1280,
+        "w": 1280,
+        "sw": 1719,
+        "cw": 1280,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 1280,
+        "w": 1280,
+        "sw": 1719,
+        "cw": 1280,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_iwv9s_1",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 1280,
+        "w": 1280,
+        "sw": 1719,
+        "cw": 1280,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_content_iwv9s_396",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 256,
+        "right": 1280,
+        "w": 1024,
+        "sw": 1463,
+        "cw": 1024,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "MAIN",
+        "cls": "_main_iwv9s_373",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 280,
+        "right": 1256,
+        "w": 976,
+        "sw": 1439,
+        "cw": 976,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_vsiip_4",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 280,
+        "right": 1256,
+        "w": 976,
+        "sw": 1439,
+        "cw": 976,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_grid_vsiip_155",
+        "text": "December 2026‹Today›SUNMONTUEWEDTHUFRISAT12345678910● QA HOLIDAY — Training Day11121314151",
+        "left": 280,
+        "right": 1256,
+        "w": 976,
+        "sw": 1439,
+        "cw": 976,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_stack_vsiip_162",
+        "text": "UPCOMING HOLIDAYQA HOLIDAY — Today CelebrationSunday, 20 Dec 2026IN0DAYSUpcoming in 20261 ",
+        "left": 846,
+        "right": 1256,
+        "w": 410,
+        "sw": 873,
+        "cw": 410,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "_card_vsiip_169",
+        "text": "Past Holidays This Year7 Passed✓19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday✓17 Dec 20",
+        "left": 846,
+        "right": 1256,
+        "w": 410,
+        "sw": 872,
+        "cw": 408,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "UL",
+        "cls": "_pastList_vsiip_765",
+        "text": "✓19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday✓17 Dec 2026 · QA HOLIDAY — Team Offsite✓",
+        "left": 867,
+        "right": 1235,
+        "w": 368,
+        "sw": 852,
+        "cw": 368,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "LI",
+        "cls": "_pastRow_vsiip_774",
+        "text": "✓05 Sep 2026 · QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+        "left": 867,
+        "right": 1235,
+        "w": 368,
+        "sw": 852,
+        "cw": 368,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      }
+    ]
+  },
+  "overflow_360mobile": {
+    "vw": 889,
+    "docSW": 889,
+    "bodySW": 889,
+    "offenders": [
+      {
+        "tag": "HTML",
+        "cls": "",
+        "text": "Console · FenzitConsole · Fenzit { \"@context\": \"https://schema.org\", \"@graph\": [ { \"@type\"",
+        "left": 0,
+        "right": 360,
+        "w": 360,
+        "sw": 889,
+        "cw": 360,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 360,
+        "w": 360,
+        "sw": 889,
+        "cw": 360,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_iwv9s_1",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 360,
+        "w": 360,
+        "sw": 889,
+        "cw": 360,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_content_iwv9s_396",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 0,
+        "right": 360,
+        "w": 360,
+        "sw": 889,
+        "cw": 360,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "MAIN",
+        "cls": "_main_iwv9s_373",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 16,
+        "right": 344,
+        "w": 328,
+        "sw": 873,
+        "cw": 328,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_vsiip_4",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 16,
+        "right": 344,
+        "w": 328,
+        "sw": 873,
+        "cw": 328,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_grid_vsiip_155",
+        "text": "December 2026‹Today›SUNMONTUEWEDTHUFRISAT12345678910● QA HOLIDAY — Training Day11121314151",
+        "left": 16,
+        "right": 344,
+        "w": 328,
+        "sw": 873,
+        "cw": 328,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_stack_vsiip_162",
+        "text": "UPCOMING HOLIDAYQA HOLIDAY — Today CelebrationSunday, 20 Dec 2026IN0DAYSUpcoming in 20261 ",
+        "left": 16,
+        "right": 344,
+        "w": 328,
+        "sw": 873,
+        "cw": 328,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "_card_vsiip_169",
+        "text": "Past Holidays This Year7 Passed✓19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday✓17 Dec 20",
+        "left": 16,
+        "right": 344,
+        "w": 328,
+        "sw": 872,
+        "cw": 326,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "UL",
+        "cls": "_pastList_vsiip_765",
+        "text": "✓19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday✓17 Dec 2026 · QA HOLIDAY — Team Offsite✓",
+        "left": 37,
+        "right": 323,
+        "w": 286,
+        "sw": 852,
+        "cw": 286,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "LI",
+        "cls": "_pastRow_vsiip_774",
+        "text": "✓05 Sep 2026 · QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+        "left": 37,
+        "right": 323,
+        "w": 286,
+        "sw": 852,
+        "cw": 286,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      }
+    ]
+  },
+  "overflow_320": {
+    "vw": 320,
+    "docSW": 889,
+    "bodySW": 889,
+    "offenders": [
+      {
+        "tag": "HTML",
+        "cls": "",
+        "text": "Console · FenzitConsole · Fenzit { \"@context\": \"https://schema.org\", \"@graph\": [ { \"@type\"",
+        "left": 0,
+        "right": 320,
+        "w": 320,
+        "sw": 889,
+        "cw": 320,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 320,
+        "w": 320,
+        "sw": 889,
+        "cw": 320,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_iwv9s_1",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmployeesLeave",
+        "left": 0,
+        "right": 320,
+        "w": 320,
+        "sw": 889,
+        "cw": 320,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_content_iwv9s_396",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 0,
+        "right": 320,
+        "w": 320,
+        "sw": 889,
+        "cw": 320,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "MAIN",
+        "cls": "_main_iwv9s_373",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 16,
+        "right": 304,
+        "w": 288,
+        "sw": 873,
+        "cw": 288,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_page_vsiip_4",
+        "text": "Workspace›Settings›Holidays & Time-offHello, Test AdminOfficial holidays for all 1 office ",
+        "left": 16,
+        "right": 304,
+        "w": 288,
+        "sw": 873,
+        "cw": 288,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "NAV",
+        "cls": "_yearRow_vsiip_109",
+        "text": "20252026Current2027",
+        "left": 16,
+        "right": 304,
+        "w": 288,
+        "sw": 292,
+        "cw": 288,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "DIV",
+        "cls": "_grid_vsiip_155",
+        "text": "December 2026‹Today›SUNMONTUEWEDTHUFRISAT12345678910● QA HOLIDAY — Training Day11121314151",
+        "left": 16,
+        "right": 304,
+        "w": 288,
+        "sw": 873,
+        "cw": 288,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "_weekday_vsiip_266",
+        "text": "FRI",
+        "left": 281,
+        "right": 325,
+        "w": 44,
+        "sw": 44,
+        "cw": 44,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "_weekday_vsiip_266",
+        "text": "SAT",
+        "left": 329,
+        "right": 373,
+        "w": 44,
+        "sw": 44,
+        "cw": 44,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "_cell_vsiip_274",
+        "text": "4",
+        "left": 281,
+        "right": 325,
+        "w": 44,
+        "sw": 42,
+        "cw": 42,
+        "overflowX": "hidden",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "_cell_vsiip_274",
+        "text": "5",
+        "left": 329,
+        "right": 373,
+        "w": 44,
+        "sw": 42,
+        "cw": 42,
+        "overflowX": "hidden",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "_cellDay_vsiip_359",
+        "text": "5",
+        "left": 338,
+        "right": 347,
+        "w": 9,
+        "sw": 9,
+        "cw": 9,
+        "overflowX": "visible",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "_cell_vsiip_274",
+        "text": "11",
+        "left": 281,
+        "right": 325,
+        "w": 44,
+        "sw": 42,
+        "cw": 42,
+        "overflowX": "hidden",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "_cell_vsiip_274",
+        "text": "12",
+        "left": 329,
+        "right": 373,
+        "w": 44,
+        "sw": 42,
+        "cw": 42,
+        "overflowX": "hidden",
+        "whiteSpace": "normal",
+        "overflowWrap": "normal",
+        "wordBreak": "normal"
+      }
+    ]
+  },
+  "modal_360": {
+    "iw": 360,
+    "ih": 800,
+    "docSW": 360,
+    "rect": {
+      "x": 19,
+      "y": 78,
+      "w": 322,
+      "h": 645,
+      "top": 78,
+      "bottom": 722
+    },
+    "dSW": 320,
+    "dCW": 320,
+    "dSH": 643,
+    "dCH": 643,
+    "buttons": [
+      {
+        "text": "Close",
+        "w": 44,
+        "h": 44,
+        "top": 99,
+        "bottom": 143
+      },
+      {
+        "text": "Cancel",
+        "w": 80,
+        "h": 44,
+        "top": 657,
+        "bottom": 701
+      },
+      {
+        "text": "Save Holiday",
+        "w": 128,
+        "h": 44,
+        "top": 657,
+        "bottom": 701
+      }
+    ],
+    "inputs": [
+      {
+        "name": "name",
+        "type": "text",
+        "w": 272,
+        "h": 44
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "w": 272,
+        "h": 44
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "w": 246,
+        "h": 46
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "text": "Close"
+    },
+    "label": "_r_1_"
+  },
+  "modal_320": {
+    "iw": 320,
+    "ih": 800,
+    "docSW": 320,
+    "rect": {
+      "x": 19,
+      "y": 56,
+      "w": 282,
+      "h": 689,
+      "top": 56,
+      "bottom": 744
+    },
+    "dSW": 280,
+    "dCW": 280,
+    "dSH": 687,
+    "dCH": 687,
+    "buttons": [
+      {
+        "text": "Close",
+        "w": 44,
+        "h": 44,
+        "top": 77,
+        "bottom": 121
+      },
+      {
+        "text": "Cancel",
+        "w": 80,
+        "h": 44,
+        "top": 679,
+        "bottom": 723
+      },
+      {
+        "text": "Save Holiday",
+        "w": 128,
+        "h": 44,
+        "top": 679,
+        "bottom": 723
+      }
+    ],
+    "inputs": [
+      {
+        "name": "name",
+        "type": "text",
+        "w": 232,
+        "h": 44
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "w": 232,
+        "h": 44
+      },
+      {
+        "name": "date",
+        "type": "date",
+        "w": 206,
+        "h": 46
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "text": "Close"
+    },
+    "label": "_r_1_"
+  },
+  "dropzoneTabFromDownload": {
+    "activeTag": "INPUT",
+    "activeType": "file",
+    "activeName": null,
+    "activeOutline": "auto 1px rgb(0, 95, 204)",
+    "activeRect": {
+      "w": 1,
+      "h": 1,
+      "x": 756,
+      "y": 844
+    },
+    "labelOutline": "none 3px rgb(17, 24, 39)",
+    "labelBoxShadow": "none",
+    "labelBorderColor": "rgb(209, 213, 219)"
+  },
+  "focus_schedule_pill": {
+    "tag": "BUTTON",
+    "text": "TestOffice",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_schedule_month_pill": {
+    "tag": "BUTTON",
+    "text": "Dec",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_schedule_row": {
+    "tag": "TR",
+    "text": "Inspect QA HOLIDAY — Republic Day on 2026-01-26",
+    "outline": "solid 2px rgb(26, 86, 219)",
+    "outlineOffset": "-2px",
+    "boxShadow": "none"
+  },
+  "focus_schedule_edit_btn": {
+    "tag": "BUTTON",
+    "text": "Edit QA HOLIDAY — Republic Day",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_schedule_print_btn": {
+    "tag": "BUTTON",
+    "text": "Print",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_calendar_cell": {
+    "tag": "BUTTON",
+    "text": "10● QA HOLIDAY — Training Day",
+    "outline": "solid 2px rgb(26, 86, 219)",
+    "outlineOffset": "2px",
+    "boxShadow": "none"
+  },
+  "focus_calendar_year_chip": {
+    "tag": "A",
+    "text": "2025",
+    "outline": "solid 2px rgb(26, 86, 219)",
+    "outlineOffset": "2px",
+    "boxShadow": "none"
+  },
+  "focus_calendar_how_btn": {
+    "tag": "BUTTON",
+    "text": "How long weekends are calculated",
+    "outline": "solid 2px rgb(26, 86, 219)",
+    "outlineOffset": "2px",
+    "boxShadow": "none"
+  },
+  "focus_inspector_edit": {
+    "tag": "BUTTON",
+    "text": "Edit Holiday Details",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_inspector_delete": {
+    "tag": "BUTTON",
+    "text": "Delete Holiday",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "focus_inspector_close": {
+    "tag": "BUTTON",
+    "text": "Close inspector",
+    "outline": "auto 1px rgb(0, 95, 204)",
+    "outlineOffset": "0px",
+    "boxShadow": "none"
+  },
+  "reducedSkeleton": {
+    "matchReduce": true,
+    "found": null
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "cleanup": [
+    {
+      "id": "52cf2cb5-db70-4429-be5b-ceca57c43a56",
+      "date": "2025-04-01",
+      "name": "QA HOLIDAY — Bulk all",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "a62d66ec-9514-40d1-8a1e-93b183a1d96d",
+      "date": "2025-04-02",
+      "name": "QA HOLIDAY — Bulk TestOffice",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "68b5889a-26a5-44bf-ba12-88eaf2799a1d",
+      "date": "2025-04-03",
+      "name": "QA HOLIDAY — Bulk case/dup",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "02a3fe9b-d69f-4b89-a561-ecb03aa8c973",
+      "date": "2025-04-04",
+      "name": "QA HOLIDAY — Bulk ALL OFFICES",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "c946d8ae-a2c8-4e04-8284-b867d8840c1b",
+      "date": "2025-04-05",
+      "name": "QA HOLIDAY — Bulk comma mixed",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "3750dc68-af27-4a93-b882-eeadd94fbbfb",
+      "date": "2025-05-04",
+      "name": "QA HOLIDAY — Headerless row1",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "e500ef38-989d-4119-b0db-aab3ef977598",
+      "date": "2025-05-06",
+      "name": "QA HOLIDAY — Named Holidays wins",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "c2b3b394-4fb9-44d9-af35-cd4687746e78",
+      "date": "2025-05-08",
+      "name": "QA HOLIDAY — Excel serial",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "efe2922c-929f-404a-81ba-2551a7d3d015",
+      "date": "2025-05-09",
+      "name": "QA HOLIDAY — Day first",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "43a2f730-2513-41e5-8907-e3f704244213",
+      "date": "2025-05-10",
+      "name": "QA HOLIDAY — ISO date",
+      "status": 204,
+      "error_code": null
+    }
+  ],
+  "finalList": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6ccdccf68224dfe-MRS",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-length": "6",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Sun, 20 Dec 2026 07:16:37 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8Nb1nMbYaLZCJrVu87qBjyuNvOrbBHP1KO8RtIL7GqHTjYAAvEQBWBh5gMR2j3oneeVDcHo8e6b8rXGAY4LCZrQoJEM%2B%2Ba0%2BOQ4IFjpjmCoKxF7UvRtD4MeY%2Fwiy170fj9%2FlO5GbdB8c37%2F9CQ%3D%3D\"}]}",
+      "rndr-id": "c07880a6-625d-433f",
+      "server": "cloudflare",
+      "speculation-rules": "\"/cdn-cgi/speculation\"",
+      "vary": "Origin, Accept-Encoding",
+      "x-correlation-id": "1e5d7e70-4ca4-4e25-8219-74799ce649c1",
+      "x-render-origin-server": "Render"
+    },
+    "body": []
+  }
+}

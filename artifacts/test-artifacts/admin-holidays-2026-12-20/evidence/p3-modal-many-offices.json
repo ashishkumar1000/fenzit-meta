@@ -1,0 +1,788 @@
+{
+  "320": {
+    "iw": 320,
+    "ih": 800,
+    "docSW": 320,
+    "dialogRect": {
+      "top": 19,
+      "bottom": 781,
+      "h": 762,
+      "w": 282
+    },
+    "dialogSH": 2217,
+    "dialogCH": 760,
+    "dialogSW": 280,
+    "dialogCW": 280,
+    "overflowY": "auto",
+    "overflowX": "auto",
+    "maxHeight": "calc(100% - 38px)",
+    "buttons": [
+      {
+        "text": "Close",
+        "top": 40,
+        "bottom": 84,
+        "h": 44,
+        "w": 44
+      },
+      {
+        "text": "All Offices",
+        "top": 706,
+        "bottom": 747,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 755,
+        "bottom": 819,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 827,
+        "bottom": 891,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 899,
+        "bottom": 963,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 971,
+        "bottom": 1036,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 05",
+        "top": 1044,
+        "bottom": 1108,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 06",
+        "top": 1116,
+        "bottom": 1180,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 07",
+        "top": 1188,
+        "bottom": 1252,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 08",
+        "top": 1260,
+        "bottom": 1324,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 09",
+        "top": 1332,
+        "bottom": 1397,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 10",
+        "top": 1405,
+        "bottom": 1469,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 11",
+        "top": 1477,
+        "bottom": 1541,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 12",
+        "top": 1549,
+        "bottom": 1613,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 13",
+        "top": 1621,
+        "bottom": 1685,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 14",
+        "top": 1693,
+        "bottom": 1758,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 15",
+        "top": 1766,
+        "bottom": 1830,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 16",
+        "top": 1838,
+        "bottom": 1902,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 17",
+        "top": 1910,
+        "bottom": 1974,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 18",
+        "top": 1982,
+        "bottom": 2046,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Office 2",
+        "top": 2054,
+        "bottom": 2095,
+        "h": 41,
+        "w": 203
+      },
+      {
+        "text": "TestOffice",
+        "top": 2103,
+        "bottom": 2144,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "Cancel",
+        "top": 2173,
+        "bottom": 2217,
+        "h": 44,
+        "w": 80
+      },
+      {
+        "text": "Save Holiday",
+        "top": 2173,
+        "bottom": 2217,
+        "h": 44,
+        "w": 128
+      }
+    ],
+    "chipCount": 21,
+    "chipSample": [
+      {
+        "text": "All Offices",
+        "top": 706,
+        "bottom": 747,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 755,
+        "bottom": 819,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 827,
+        "bottom": 891,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 899,
+        "bottom": 963,
+        "h": 64,
+        "w": 232
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 971,
+        "bottom": 1036,
+        "h": 64,
+        "w": 232
+      }
+    ],
+    "saveButton": {
+      "text": "Save Holiday",
+      "top": 2173,
+      "bottom": 2217,
+      "h": 44,
+      "w": 128
+    },
+    "cancelButton": {
+      "text": "Cancel",
+      "top": 2173,
+      "bottom": 2217,
+      "h": 44,
+      "w": 80
+    },
+    "closeButton": {
+      "text": "Close",
+      "top": 40,
+      "bottom": 84,
+      "h": 44,
+      "w": 44
+    },
+    "actionsInViewport": [
+      {
+        "text": "Close",
+        "inside": true
+      },
+      {
+        "text": "Cancel",
+        "inside": false
+      },
+      {
+        "text": "Save Holiday",
+        "inside": false
+      }
+    ],
+    "textTail": "HOLIDAY — Extra Office 04\n QA HOLIDAY — Extra Office 05\n QA HOLIDAY — Extra Office 06\n QA HOLIDAY — Extra Office 07\n QA HOLIDAY — Extra Office 08\n QA HOLIDAY — Extra Office 09\n QA HOLIDAY — Extra Office 10\n QA HOLIDAY — Extra Office 11\n QA HOLIDAY — Extra Office 12\n QA HOLIDAY — Extra Office 13\n QA HOLIDAY — Extra Office 14\n QA HOLIDAY — Extra Office 15\n QA HOLIDAY — Extra Office 16\n QA HOLIDAY — Extra Office 17\n QA HOLIDAY — Extra Office 18\n QA HOLIDAY — Office 2\n TestOffice\nCancel\nSave Holiday"
+  },
+  "360": {
+    "iw": 360,
+    "ih": 800,
+    "docSW": 360,
+    "dialogRect": {
+      "top": 19,
+      "bottom": 781,
+      "h": 762,
+      "w": 322
+    },
+    "dialogSH": 1735,
+    "dialogCH": 760,
+    "dialogSW": 320,
+    "dialogCW": 320,
+    "overflowY": "auto",
+    "overflowX": "auto",
+    "maxHeight": "calc(100% - 38px)",
+    "buttons": [
+      {
+        "text": "Close",
+        "top": 40,
+        "bottom": 84,
+        "h": 44,
+        "w": 44
+      },
+      {
+        "text": "All Offices",
+        "top": 639,
+        "bottom": 680,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 688,
+        "bottom": 729,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 737,
+        "bottom": 778,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 786,
+        "bottom": 827,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 835,
+        "bottom": 876,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 05",
+        "top": 884,
+        "bottom": 925,
+        "h": 41,
+        "w": 249
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 06",
+        "top": 933,
+        "bottom": 974,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 07",
+        "top": 982,
+        "bottom": 1023,
+        "h": 41,
+        "w": 249
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 08",
+        "top": 1031,
+        "bottom": 1072,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 09",
+        "top": 1080,
+        "bottom": 1122,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 10",
+        "top": 1130,
+        "bottom": 1171,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 11",
+        "top": 1179,
+        "bottom": 1220,
+        "h": 41,
+        "w": 244
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 12",
+        "top": 1228,
+        "bottom": 1269,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 13",
+        "top": 1277,
+        "bottom": 1318,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 14",
+        "top": 1326,
+        "bottom": 1367,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 15",
+        "top": 1375,
+        "bottom": 1416,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 16",
+        "top": 1424,
+        "bottom": 1465,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 17",
+        "top": 1473,
+        "bottom": 1514,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 18",
+        "top": 1522,
+        "bottom": 1563,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Office 2",
+        "top": 1571,
+        "bottom": 1612,
+        "h": 41,
+        "w": 203
+      },
+      {
+        "text": "TestOffice",
+        "top": 1620,
+        "bottom": 1662,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "Cancel",
+        "top": 1691,
+        "bottom": 1735,
+        "h": 44,
+        "w": 80
+      },
+      {
+        "text": "Save Holiday",
+        "top": 1691,
+        "bottom": 1735,
+        "h": 44,
+        "w": 128
+      }
+    ],
+    "chipCount": 21,
+    "chipSample": [
+      {
+        "text": "All Offices",
+        "top": 639,
+        "bottom": 680,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 688,
+        "bottom": 729,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 737,
+        "bottom": 778,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 786,
+        "bottom": 827,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 835,
+        "bottom": 876,
+        "h": 41,
+        "w": 250
+      }
+    ],
+    "saveButton": {
+      "text": "Save Holiday",
+      "top": 1691,
+      "bottom": 1735,
+      "h": 44,
+      "w": 128
+    },
+    "cancelButton": {
+      "text": "Cancel",
+      "top": 1691,
+      "bottom": 1735,
+      "h": 44,
+      "w": 80
+    },
+    "closeButton": {
+      "text": "Close",
+      "top": 40,
+      "bottom": 84,
+      "h": 44,
+      "w": 44
+    },
+    "actionsInViewport": [
+      {
+        "text": "Close",
+        "inside": true
+      },
+      {
+        "text": "Cancel",
+        "inside": false
+      },
+      {
+        "text": "Save Holiday",
+        "inside": false
+      }
+    ],
+    "textTail": "HOLIDAY — Extra Office 04\n QA HOLIDAY — Extra Office 05\n QA HOLIDAY — Extra Office 06\n QA HOLIDAY — Extra Office 07\n QA HOLIDAY — Extra Office 08\n QA HOLIDAY — Extra Office 09\n QA HOLIDAY — Extra Office 10\n QA HOLIDAY — Extra Office 11\n QA HOLIDAY — Extra Office 12\n QA HOLIDAY — Extra Office 13\n QA HOLIDAY — Extra Office 14\n QA HOLIDAY — Extra Office 15\n QA HOLIDAY — Extra Office 16\n QA HOLIDAY — Extra Office 17\n QA HOLIDAY — Extra Office 18\n QA HOLIDAY — Office 2\n TestOffice\nCancel\nSave Holiday"
+  },
+  "1280x600": {
+    "iw": 1280,
+    "ih": 600,
+    "docSW": 1280,
+    "dialogRect": {
+      "top": 19,
+      "bottom": 581,
+      "h": 562,
+      "w": 560
+    },
+    "dialogSH": 1119,
+    "dialogCH": 560,
+    "dialogSW": 558,
+    "dialogCW": 558,
+    "overflowY": "auto",
+    "overflowX": "auto",
+    "maxHeight": "calc(100% - 38px)",
+    "buttons": [
+      {
+        "text": "Close",
+        "top": 40,
+        "bottom": 84,
+        "h": 44,
+        "w": 44
+      },
+      {
+        "text": "All Offices",
+        "top": 514,
+        "bottom": 555,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 514,
+        "bottom": 555,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 563,
+        "bottom": 604,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 563,
+        "bottom": 604,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 612,
+        "bottom": 653,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 05",
+        "top": 612,
+        "bottom": 653,
+        "h": 41,
+        "w": 249
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 06",
+        "top": 661,
+        "bottom": 702,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 07",
+        "top": 661,
+        "bottom": 702,
+        "h": 41,
+        "w": 249
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 08",
+        "top": 710,
+        "bottom": 751,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 09",
+        "top": 710,
+        "bottom": 751,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 10",
+        "top": 759,
+        "bottom": 800,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 11",
+        "top": 759,
+        "bottom": 800,
+        "h": 41,
+        "w": 244
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 12",
+        "top": 808,
+        "bottom": 849,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 13",
+        "top": 808,
+        "bottom": 849,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 14",
+        "top": 857,
+        "bottom": 898,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 15",
+        "top": 857,
+        "bottom": 898,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 16",
+        "top": 906,
+        "bottom": 947,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 17",
+        "top": 906,
+        "bottom": 947,
+        "h": 41,
+        "w": 246
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 18",
+        "top": 955,
+        "bottom": 996,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Office 2",
+        "top": 955,
+        "bottom": 996,
+        "h": 41,
+        "w": 203
+      },
+      {
+        "text": "TestOffice",
+        "top": 1004,
+        "bottom": 1046,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "Cancel",
+        "top": 1075,
+        "bottom": 1119,
+        "h": 44,
+        "w": 80
+      },
+      {
+        "text": "Save Holiday",
+        "top": 1075,
+        "bottom": 1119,
+        "h": 44,
+        "w": 128
+      }
+    ],
+    "chipCount": 21,
+    "chipSample": [
+      {
+        "text": "All Offices",
+        "top": 514,
+        "bottom": 555,
+        "h": 41,
+        "w": 112
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 01",
+        "top": 514,
+        "bottom": 555,
+        "h": 41,
+        "w": 247
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 02",
+        "top": 563,
+        "bottom": 604,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 03",
+        "top": 563,
+        "bottom": 604,
+        "h": 41,
+        "w": 250
+      },
+      {
+        "text": "QA HOLIDAY — Extra Office 04",
+        "top": 612,
+        "bottom": 653,
+        "h": 41,
+        "w": 250
+      }
+    ],
+    "saveButton": {
+      "text": "Save Holiday",
+      "top": 1075,
+      "bottom": 1119,
+      "h": 44,
+      "w": 128
+    },
+    "cancelButton": {
+      "text": "Cancel",
+      "top": 1075,
+      "bottom": 1119,
+      "h": 44,
+      "w": 80
+    },
+    "closeButton": {
+      "text": "Close",
+      "top": 40,
+      "bottom": 84,
+      "h": 44,
+      "w": 44
+    },
+    "actionsInViewport": [
+      {
+        "text": "Close",
+        "inside": true
+      },
+      {
+        "text": "Cancel",
+        "inside": false
+      },
+      {
+        "text": "Save Holiday",
+        "inside": false
+      }
+    ],
+    "textTail": "HOLIDAY — Extra Office 04\n QA HOLIDAY — Extra Office 05\n QA HOLIDAY — Extra Office 06\n QA HOLIDAY — Extra Office 07\n QA HOLIDAY — Extra Office 08\n QA HOLIDAY — Extra Office 09\n QA HOLIDAY — Extra Office 10\n QA HOLIDAY — Extra Office 11\n QA HOLIDAY — Extra Office 12\n QA HOLIDAY — Extra Office 13\n QA HOLIDAY — Extra Office 14\n QA HOLIDAY — Extra Office 15\n QA HOLIDAY — Extra Office 16\n QA HOLIDAY — Extra Office 17\n QA HOLIDAY — Extra Office 18\n QA HOLIDAY — Office 2\n TestOffice\nCancel\nSave Holiday"
+  }
+}

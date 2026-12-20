@@ -1,0 +1,70 @@
+{
+  "capturedAt": "2026-12-20T08:01:04.496Z",
+  "source": "Supabase MCP execute_sql (read-only verification after P4 teardown)",
+  "counts": {
+    "offices": 1,
+    "rules": 1,
+    "enrolments": 2,
+    "assignments": 2,
+    "holidays": 0,
+    "holiday_offices": 0,
+    "notifications": 158,
+    "holiday_notifications": 4,
+    "baseline_holiday_notifications": 4,
+    "other_holiday_notifications": 0,
+    "leave_requests": 21,
+    "leave_days": 28,
+    "approved_leave_days": 2,
+    "audit_total": 1247,
+    "audit_holiday_actions": 0,
+    "device_tokens": 0,
+    "invite_sms_audit": 150,
+    "qa_offices": 0,
+    "qa_holidays": 0,
+    "qa_notif_payloads": 0
+  },
+  "office": {
+    "id": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+    "name": "TestOffice",
+    "archived_at": null
+  },
+  "rule": {
+    "id": "496ddf5d-8416-4772-aea5-855dc5eb5423",
+    "office_id": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+    "valid": "[2026-10-21,)"
+  },
+  "enrolments": [
+    { "id": "c1094f24-eea8-4af3-98ef-5045f9b1b99f", "employee_id": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5", "valid": "[2026-10-21,)" },
+    { "id": "fd73b194-6b8d-4005-bb98-018c95c5c6dc", "employee_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e", "valid": "[2026-10-21,)" }
+  ],
+  "assignments": [
+    {
+      "id": "427dd250-c4ce-4e2f-b8f4-e3d4620cc49b",
+      "employee_id": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+      "office_id": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+      "valid": "[2026-10-21,)",
+      "created_at": "2026-10-20T19:19:29.47065+00:00",
+      "updated_at": "2026-12-20T07:56:16.782824+00:00",
+      "baseline_updated_at": "2026-10-20T19:19:29.47065+00:00",
+      "expected_delta": "updated_at moved by F1 split + teardown"
+    },
+    {
+      "id": "2873b470-37e2-4a90-9dd4-b393123f4abc",
+      "employee_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+      "office_id": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+      "valid": "[2026-10-21,)",
+      "created_at": "2026-12-04T14:09:05.965452+00:00",
+      "updated_at": "2026-12-04T14:09:05.965452+00:00"
+    }
+  ],
+  "approved_leave_days": [
+    { "id": "550ff044-371b-4c22-ac84-7fa4f537f06c", "employee_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e", "leave_date": "2026-12-19", "state": "approved" },
+    { "id": "6d0b32d9-22fa-48a1-bc21-71c477dbbf56", "employee_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e", "leave_date": "2026-12-20", "state": "approved" }
+  ],
+  "baseline_holiday_notifications": [
+    { "id": "511ee37a-a317-4f19-b2ce-b4b7b985b8ac", "user_id": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5", "event_type": "attendance.holiday_added", "entity_id": "f1ee92b3-1fb4-4f6e-9ae3-e4c59b10e85f", "holidayDate": "2026-12-31", "holidayName": "QA Holiday — year-end verification" },
+    { "id": "11ff8953-9b49-412d-878d-602a891d128c", "user_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e", "event_type": "attendance.holiday_added", "entity_id": "f1ee92b3-1fb4-4f6e-9ae3-e4c59b10e85f", "holidayDate": "2026-12-31", "holidayName": "QA Holiday — year-end verification" },
+    { "id": "bcfc7cac-dc99-4354-b882-1ea4468fc2cd", "user_id": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5", "event_type": "attendance.holiday_removed", "entity_id": "f1ee92b3-1fb4-4f6e-9ae3-e4c59b10e85f", "holidayDate": "2026-12-31", "holidayName": "QA Holiday — year-end verification" },
+    { "id": "d572aa8f-46fc-4b49-9ec0-50e4b2b98feb", "user_id": "8ae90f76-0298-4611-8d1d-ca744701ad5e", "event_type": "attendance.holiday_removed", "entity_id": "f1ee92b3-1fb4-4f6e-9ae3-e4c59b10e85f", "holidayDate": "2026-12-31", "holidayName": "QA Holiday — year-end verification" }
+  ]
+}

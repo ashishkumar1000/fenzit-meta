@@ -1,0 +1,1091 @@
+{
+  "capturedAt": "2026-12-20T07:09:35.227Z",
+  "browserVersion": "159.0.8154.108",
+  "urls": {
+    "cal-year-2025": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2025",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2024\n2025\n2026\nCurrent\nDecember 2025\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2025\n\n0 official holidays · all 1 office\n\n0 Days Off\nUpcoming in 20250 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2024",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2025",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-2027": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2027",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2026\nCurrent\n2027\n2028\nDecember 2027\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2027\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2027\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20270 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2026Current",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2028",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-0000": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=0000",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHolidays & Time-off\nCalendar\nFull List\nBulk Upload\n\nThe holiday calendar could not load.\nTry Again",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [],
+      "errorAlert": [
+        "The holiday calendar could not load.Try Again"
+      ],
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 400 ()"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=0000",
+            "status": 400
+          }
+        ]
+      }
+    },
+    "cal-year-0001": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=0001",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHolidays & Time-off\nCalendar\nFull List\nBulk Upload\n\nThe holiday calendar could not load.\nTry Again",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [],
+      "errorAlert": [
+        "The holiday calendar could not load.Try Again"
+      ],
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 500 ()"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=0001",
+            "status": 500
+          }
+        ]
+      }
+    },
+    "cal-year-9999": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=9999",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n9998\n9999\n10000\nDecember 9999\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 9999\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 9999\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 99990 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-month-mismatch": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2027&month=2026-06",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2026\nCurrent\n2027\n2028\nJune 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2027\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2027\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20270 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2026Current",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2028",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-bad": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=bad",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2025",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-13": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-13",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2025",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-6": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-6",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2025",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-06": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-06",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nJune 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [
+        {
+          "text": "2025",
+          "dataActive": "false",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "dataActive": "true",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "dataActive": "false",
+          "ariaCurrent": null
+        }
+      ],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-office-unknown": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?office=00000000-0000-4000-8000-000000000000",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-13": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=13",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=1",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-08": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=08",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-plain": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-25",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff\n\n● Plain Working Day\n\n×\nFriday, 25 Dec 2026\n\nNo holiday on this friday.\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\n2 team members at work as usual\n\nOFFICES CLOSED ON THIS DAY\n\nAll offices open.\n\nClose",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-badshape": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=notadate",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-baddate": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-02-30",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 422 ()"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/impact?date=2026-02-30",
+            "status": 422
+          }
+        ]
+      }
+    },
+    "schedule-inspect-filtered": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-25&month=08",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff\n\n● Plain Working Day\n\n×\nFriday, 25 Dec 2026\n\nNo holiday on this friday.\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\n2 team members at work as usual\n\nOFFICES CLOSED ON THIS DAY\n\nAll offices open.\n\nClose",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-year-2029": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload?year=2029",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\nCalendar\nFull List\nBulk Upload\nAdd Many Holidays at Once\nBatch Processing\n\nAdd several holidays together using an Excel sheet. Download the pre-formatted sheet, add new national/regional holidays or update existing ones, and upload it here.\n\nSafe Preview: You can review and verify all changes before saving. Nothing will be committed until you confirm.\n\n1\n\nDownload the Excel Sheet\n\nDownload the sheet to see your existing holidays and office names.\n\nYour current holidays are already pre-filled.\nYou can add new holidays.\nYou can update details of existing holidays.\nUse the exact office branch names shown in the template.\nDownload Excel Sheet\n\nIncludes 0 holidays · .XLSX format\n\n2\n\nAdd or Update Holidays\n\nOpen the downloaded sheet and make your changes.\n\nAdd one holiday in each row.\nEnter the date in YYYY-MM-DD format (example: 2026-08-15).\nEnter the holiday name (e.g., Independence Day).\nAdd a description if needed (optional).\nLeave the Offices column empty if the holiday applies to all offices.\nIf the holiday applies only to some offices, enter their names separated by commas.\n\nUpdating an existing holiday: change the details in its existing row. Leave the row unchanged if you don't want to update that holiday.\n\n3\n\nReview and Save\n\nUpload your completed Excel sheet here to validate:\n\nWe will automatically check every row for formatting mistakes.\nIf something is incorrect, nothing will be saved and errors will be highlighted.\nYou will see an interactive summary of new holidays and changes to existing ones.\nReview the proposed changes and confirm to publish them instantly.\n\nAutomated syntax validation\n\n \n\nDrag and drop your completed Excel sheet here, or click to select a file.\nUpload the .xlsx file you downloaded from this page. Supports Excel files up to 10MB.\nBrowse Files",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": {
+        "label": "Console sidebar",
+        "text": "Fenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out"
+      },
+      "activeYear": [],
+      "activeFilters": [],
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    }
+  },
+  "failed": {
+    "failed-calendar": {
+      "intercepted": 1,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays",
+        "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHolidays & Time-off\nCalendar\nFull List\nBulk Upload\n\nThe holiday calendar could not load.\nTry Again",
+        "buttons": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "Menu",
+            "disabled": false
+          },
+          {
+            "text": "Log Out",
+            "disabled": false
+          },
+          {
+            "text": "Try Again",
+            "disabled": false
+          }
+        ]
+      },
+      "retryFound": true,
+      "afterUrl": "https://console.fenzit.com/admin/company/holidays",
+      "afterText": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=2026",
+            "status": 500
+          }
+        ]
+      }
+    },
+    "failed-schedule": {
+      "intercepted": 1,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+        "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHolidays & Time-off\nCalendar\nFull List\nBulk Upload\n\nThe holiday schedule could not load.\nTry Again",
+        "buttons": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "Menu",
+            "disabled": false
+          },
+          {
+            "text": "Log Out",
+            "disabled": false
+          },
+          {
+            "text": "Try Again",
+            "disabled": false
+          }
+        ]
+      },
+      "retryFound": true,
+      "afterUrl": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "afterText": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=2026",
+            "status": 500
+          }
+        ]
+      }
+    },
+    "failed-upload": {
+      "intercepted": 1,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays/upload",
+        "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHolidays & Time-off\nCalendar\nFull List\nBulk Upload\n\nThe bulk upload could not load.\nTry Again",
+        "buttons": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "Menu",
+            "disabled": false
+          },
+          {
+            "text": "Log Out",
+            "disabled": false
+          },
+          {
+            "text": "Try Again",
+            "disabled": false
+          }
+        ]
+      },
+      "retryFound": true,
+      "afterUrl": "https://console.fenzit.com/admin/company/holidays/upload",
+      "afterText": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\nCalendar\nFull List\nBulk Upload\nAdd Many Holidays at Once\nBatch Processing\n\nAdd several holidays together using an Excel sheet. Download the pre-formatted sheet, add new national/regional holidays or update existing ones, and upload it here.\n\nSafe Preview: You can review and verify all changes before saving. Nothing will be committed until you confirm.\n\n1\n\nDownload the Excel Sheet\n\nDownload the sheet to see your existing holidays and office names.\n\nYour current holidays are already pre-filled.\nYou can add new holidays.\nYou can update details of existing holidays.\nUse the exact office branch names shown in the template.\nDownload Excel Sheet\n\nIncludes 0 holidays · .XLSX format\n\n2\n\nAdd or Update Holidays\n\nOpen the downloaded sheet and make your changes.\n\nAdd one holiday in each row.\nEnter the date in YYYY-MM-DD format (example: 2026-08-15).\nEnter the holiday name (e.g., ",
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+            "status": 500
+          }
+        ]
+      }
+    }
+  },
+  "modal": {
+    "add": {
+      "open": true,
+      "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nSunday\nFull Day Off\n\nFull day holiday for employees\n\nCancel\nSave Holiday",
+      "html": "<form method=\"post\" action=\"/admin/company/holidays\" class=\"_form_me75g_22\" data-discover=\"true\"><input type=\"hidden\" value=\"create\" name=\"intent\"><header class=\"_header_me75g_29\"><span class=\"_headerIcon_me75g_35\" aria-hidden=\"true\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"></rect><path d=\"M8 3v4M16 3v4M3 10h18\"></path></svg></span><div><h3 id=\"_r_1_\" class=\"_title_me75g_46\">Add New Holiday</h3><p class=\"_hint_me75g_54\">Set up the holiday date and pick which offices it closes</p></div><button type=\"button\" class=\"_close_me75g_60\" aria-label=\"Close\">×</button></header><label class=\"_field_me75g_82\"><span class=\"_label_me75g_88\">Holiday Name <em class=\"_required_me75g_93\">*</em></span><input class=\"_input_me75g_104\" maxlength=\"80\" placeholder=\"e.g. Diwali, Eid, Republic Day\" required=\"\" value=\"\" name=\"name\"></label><label class=\"_field_me75g_82\"><span class=\"_label_me75g_88\">Description <small class=\"_optional_me75g_98\">optional — the schedule's one-liner</small></span><input class=\"_input_me75g_104\" maxlength=\"280\" placeholder=\"e.g. National holiday — festival of lights\" value=\"\" name=\"description\"></label><fieldset class=\"_dateBox_me75g_122\"><legend class=\"_dateLegend_me75g_132\">Holiday Date &amp; Timing <em class=\"_required_me75g_93\">*</em></legend><div class=\"_dateRow_me75g_138\"><label class=\"_dateField_me75g_154\"><span class=\"_miniLabel_me75g_161\">Select Date</span><input class=\"_input_me75g_104\" required=\"\" type=\"date\" value=\"2026-12-20\" name=\"date\"></label><p class=\"_dateFact_me75g_167\"><span class=\"_miniLabel_me75g_161\">Falls on</span><strong>Sunday</strong><span class=\"_factTag_me75g_176\">Full Day Off</span></p></div><p class=\"_dateNote_me75g_190\">Full day holiday for employees</p></fieldset><footer class=\"_actions_me75g_240\"><button type=\"button\" class=\"_quietButton_me75g_249\">Cancel</button><button type=\"submit\" class=\"_saveButton_me75g_268\">Save Hol",
+      "inputs": [
+        {
+          "type": "hidden",
+          "name": "intent",
+          "value": "create",
+          "hidden": true,
+          "required": false,
+          "maxLength": -1
+        },
+        {
+          "type": "text",
+          "name": "name",
+          "value": "",
+          "hidden": false,
+          "required": true,
+          "maxLength": 80
+        },
+        {
+          "type": "text",
+          "name": "description",
+          "value": "",
+          "hidden": false,
+          "required": false,
+          "maxLength": 280
+        },
+        {
+          "type": "date",
+          "name": "date",
+          "value": "2026-12-20",
+          "hidden": false,
+          "required": true,
+          "maxLength": -1
+        }
+      ],
+      "hasPickerLegend": false,
+      "officeInputs": 0,
+      "activeElement": {
+        "tag": "BUTTON",
+        "text": "Close",
+        "type": "button"
+      },
+      "dialogLabel": "_r_1_",
+      "dialogRole": "native-dialog"
+    },
+    "focusTabSeq": [
+      {
+        "tag": "INPUT",
+        "name": "name",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "description",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "date",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "date",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "date",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "name": "date",
+        "text": "",
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "name": null,
+        "text": "Cancel",
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "name": null,
+        "text": "Save Holiday",
+        "inDialog": true
+      }
+    ],
+    "afterClose": {
+      "dialogOpen": false,
+      "active": {
+        "tag": "BUTTON",
+        "text": "+ Add Holiday"
+      }
+    },
+    "logs": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "responses": []
+    }
+  },
+  "a11y": {
+    "calYearChips": [
+      {
+        "tag": "A",
+        "text": "2025",
+        "dataActive": "false",
+        "ariaCurrent": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "border": "rgb(209, 213, 219)",
+        "cls": "_yearChip_vsiip_115"
+      },
+      {
+        "tag": "A",
+        "text": "2026Current",
+        "dataActive": "true",
+        "ariaCurrent": null,
+        "bg": "rgb(26, 86, 219)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(26, 86, 219)",
+        "cls": "_yearChip_vsiip_115"
+      },
+      {
+        "tag": "A",
+        "text": "2027",
+        "dataActive": "false",
+        "ariaCurrent": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "border": "rgb(209, 213, 219)",
+        "cls": "_yearChip_vsiip_115"
+      }
+    ],
+    "calDayCells": [
+      {
+        "text": "1",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "2",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "3",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "4",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "5",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "6",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "true"
+      },
+      {
+        "text": "7",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "true"
+      },
+      {
+        "text": "8",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "9",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      },
+      {
+        "text": "10",
+        "ariaCurrent": null,
+        "ariaLabel": null,
+        "title": null,
+        "dataToday": true,
+        "dataOff": true,
+        "dataHoliday": true,
+        "dataTodayVal": "false",
+        "dataOffVal": "false"
+      }
+    ],
+    "schedulePills": [
+      {
+        "text": "All Offices",
+        "dataOn": "true",
+        "ariaPressed": null,
+        "bg": "rgb(26, 86, 219)",
+        "color": "rgb(255, 255, 255)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "TestOffice",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "All",
+        "dataOn": "true",
+        "ariaPressed": null,
+        "bg": "rgb(26, 86, 219)",
+        "color": "rgb(255, 255, 255)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jan",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Feb",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Mar",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Apr",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "May",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jun",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jul",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Aug",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Sep",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Oct",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Nov",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Dec",
+        "dataOn": "false",
+        "ariaPressed": null,
+        "bg": "rgb(255, 255, 255)",
+        "color": "rgb(55, 65, 81)",
+        "cls": "_pill_jll4b_230"
+      }
+    ],
+    "scheduleTable": {
+      "table": false,
+      "regionLabel": null,
+      "headings": [
+        {
+          "tag": "H1",
+          "text": "Hello, Test Admin"
+        },
+        {
+          "tag": "H2",
+          "text": "Branch Office Coverage"
+        }
+      ]
+    }
+  },
+  "urlFlow": {}
+}

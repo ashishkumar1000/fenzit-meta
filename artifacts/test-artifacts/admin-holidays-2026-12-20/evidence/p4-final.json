@@ -1,0 +1,333 @@
+{
+  "capturedAt": "2026-12-20T07:56:38.970Z",
+  "api": {
+    "list": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd177b29b7e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "6",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:40 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WexEvZ%2FUntBMjctnRjXC48U4RQiNh9hlphQa5oaUW7oqUKVmm2ppvVA6mXEe%2F6jTpe3Px7fc0Hz7iR561LpS4MYB0db64kRPrC2W6ua2x9otmTTlqF1Rzm8FLsFt2DIW7NKsKBhU0A34xsACLw%3D%3D\"}]}",
+        "rndr-id": "5543fcc6-c832-4de4",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "54f7d45f-039b-435d-819a-a72b40a76d5b",
+        "x-render-origin-server": "Render"
+      },
+      "body": []
+    },
+    "overview2026": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd1780efe5e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "164",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:41 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=PFUu874N45SVqQ%2FKrHSY5uyfKouSNYvoL93NNN5YD%2BgvUpzHqmGphcCy4frDBURb7geUu6vyOjU3Fbv35bHryCft74z7V1OYyosN6IqhATPgs1IoNpweBNcDMn3N31JFRV4EL4SRQU%2BJe%2B%2BYOw%3D%3D\"}]}",
+        "rndr-id": "753fcfcc-0845-48a5",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "275c63c4-8068-4aec-9cb4-95515d2b5469",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "year": "2026",
+        "holidays": [],
+        "offices": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "overview2027": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd1787ff32e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "164",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:42 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2NpqRyLSKkitze3M%2BlfuUYibgzk1uQsUP2rL0qIkWhnDPfTeqhf7GiG%2FLkzYb96KgzgM%2F3M7nnL8k7GZxrwWqd56154zFIvANs6oyasiCwIF84l8zlAuj42tztllQXLt0XxYuYIc8QVELEg0Ag%3D%3D\"}]}",
+        "rndr-id": "e61403e0-cfd4-4051",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "680907f7-812c-45cf-890f-ab0abb818c32",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "year": "2027",
+        "holidays": [],
+        "offices": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "impact_2026-10-20": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd178ebdb1e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "174",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:43 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wIezAfBDk02LWQZSM4BjD6xDZbWjj4r1q%2FA3jIMSU%2FgbwKusXWlMyLgBLyyGqg1KBc8Zy0A2OV4aizywOYE1yzBM%2FAZfGx4LbvhAY3iFgtkxu0mLXNx2nSR9Goozz1xrutFmJdwZShki4rAsFw%3D%3D\"}]}",
+        "rndr-id": "dd5f50c5-1a98-4313",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "822fa8a3-08d6-44f0-abf0-0d4dd81a66c0",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "date": "2026-10-20",
+        "affectedEmployees": [],
+        "holiday": null,
+        "approvedLeaveCount": 0,
+        "trackedCount": 0,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 0,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "impact_2026-12-19": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd1795bd27e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "225",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:44 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SWGcCzTBJxlIb%2FpUpqk0C9i1h%2B9PdZ5W81S9c7E97FUYofMk2Ly0tpv1rTYKgfMJiAn7yBtQgYCx7526%2BanTOlfGjUXlaFDk%2BRNyAqf2R9POiiwkiJGeCxWaEPp8TH9v4PwOXO8YDdlxnNnNKg%3D%3D\"}]}",
+        "rndr-id": "ef4efe16-ec33-4d6c",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "9a19b10e-680d-492f-b8e1-b121ef90c895",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "date": "2026-12-19",
+        "affectedEmployees": [
+          {
+            "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "avatarUrl": null
+          }
+        ],
+        "holiday": null,
+        "approvedLeaveCount": 1,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "impact_2026-12-20": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd179dcf62e28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "224",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:46 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wp01fhD0eb2BG8q3F%2BAgrpFtVQoH8%2FycS49B4ASk0HojHWoFh6S2l4ie8rjvPIYGkGXkMXye%2FWJ4s4TwGLzOxLgYf0o8s4Ijho11Ya0g9vxigpnjwiBeLCMjL8xWOI%2Bbu9gDjl13Xs7fSRkc5Q%3D%3D\"}]}",
+        "rndr-id": "c242ddac-7e0f-4f96",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "fe7ba403-866d-4049-86e5-8655a6c23a64",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "date": "2026-12-20",
+        "affectedEmployees": [
+          {
+            "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "avatarUrl": null
+          }
+        ],
+        "holiday": null,
+        "approvedLeaveCount": 1,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "impact_2026-12-25": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a6cd17a81dede28a-MRS",
+        "connection": "keep-alive",
+        "content-encoding": "br",
+        "content-length": "175",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Sun, 20 Dec 2026 07:56:47 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Brru04VQdh4isscq3BNQm0sUCPpon23m1mb84bWgS7uJB7klwxCEWNm1Ez3i101TSesTJMMdf1EgKvesCGXMVpzSdpFCQCWZVItKCMijaySk%2BdeSby9y5Yz9RSTj806hkHo2x5yUlBZtS0bpWQ%3D%3D\"}]}",
+        "rndr-id": "7857b32d-e3ef-4aa0",
+        "server": "cloudflare",
+        "speculation-rules": "\"/cdn-cgi/speculation\"",
+        "vary": "Origin, Accept-Encoding",
+        "x-correlation-id": "b4bbe998-7416-49a0-be59-0d17de9b1970",
+        "x-render-origin-server": "Render"
+      },
+      "body": {
+        "date": "2026-12-25",
+        "affectedEmployees": [],
+        "holiday": null,
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "template": {
+      "status": 200,
+      "ct": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "cd": "attachment; filename=\"fenzit-holidays-template.xlsx\"",
+      "bytes": 10469,
+      "sha256": "5eedb1c234629cb1ef6b5226218b5169c3fdc221c0b918c7ccd4acc249b5a944"
+    }
+  },
+  "ui": {
+    "calendar": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "iw": 1256,
+      "sw": 1256,
+      "title": "Console · Fenzit",
+      "emptyTextHasOfficial": true,
+      "textStart": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owne"
+    },
+    "schedule": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "iw": 1256,
+      "sw": 1256,
+      "title": "Console · Fenzit",
+      "emptyTextHasOfficial": false,
+      "textStart": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owne"
+    },
+    "upload": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "iw": 1256,
+      "sw": 1256,
+      "title": "Console · Fenzit",
+      "emptyTextHasOfficial": false,
+      "textStart": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owne"
+    },
+    "logs": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "responses": []
+    }
+  },
+  "compare": {
+    "listEqual": true,
+    "overview2026Equal": true,
+    "overview2027Equal": true,
+    "impactsEqual": true,
+    "templateShaEqual": false,
+    "p0TemplateSha": "1bbf4119488ab6ccfe68142167013f347a5bd7eb34370a41101c1d954cf0936e",
+    "finalTemplateSha": "5eedb1c234629cb1ef6b5226218b5169c3fdc221c0b918c7ccd4acc249b5a944"
+  }
+}

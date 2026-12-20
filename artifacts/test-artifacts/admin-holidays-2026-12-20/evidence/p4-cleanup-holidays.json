@@ -1,0 +1,178 @@
+{
+  "beforeCount": 18,
+  "results": [
+    {
+      "id": "ee734038-51fe-46d2-a43f-a9e31c8bab73",
+      "date": "2025-12-25",
+      "name": "QA HOLIDAY — Past Year Christmas",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+      "date": "2026-01-26",
+      "name": "QA HOLIDAY — Republic Day",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+      "date": "2026-09-05",
+      "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+      "date": "2026-11-15",
+      "name": "QA HOLIDAY — Diwali QA",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+      "date": "2026-12-10",
+      "name": "QA HOLIDAY — Training Day",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "558549a3-5c09-4c57-ae04-c313034fdd13",
+      "date": "2026-12-14",
+      "name": "QA HOLIDAY — Future to past 0321",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "1881e298-83dc-44a1-a040-235073fca4fb",
+      "date": "2026-12-15",
+      "name": "QA HOLIDAY — UI Office2 Scoped Edited",
+      "scope": "offices",
+      "officeIds": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+      "date": "2026-12-16",
+      "name": "QA HOLIDAY — Founder's Day",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+      "date": "2026-12-17",
+      "name": "QA HOLIDAY — Team Offsite",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+      "date": "2026-12-18",
+      "name": "QA HOLIDAY — Scoped TestOffice",
+      "scope": "offices",
+      "officeIds": [
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+      ],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "579459c5-7539-4010-b2e0-4689c587c496",
+      "date": "2026-12-19",
+      "name": "QA HOLIDAY — Long Weekend Saturday",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+      "date": "2026-12-20",
+      "name": "QA HOLIDAY — Today Celebration",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "995761a1-2af3-4391-84ed-4aa8fc366bcb",
+      "date": "2027-03-16",
+      "name": "QA HOLIDAY — Future O2 0316",
+      "scope": "offices",
+      "officeIds": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "4fc9d9d9-b352-4545-92b7-3d88a9269057",
+      "date": "2027-03-17",
+      "name": "QA HOLIDAY — Future all 0317 renamed",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "88378a52-dc03-4cb0-851a-a0008e3078bd",
+      "date": "2027-03-18",
+      "name": "QA HOLIDAY — Future applicability change 0318",
+      "scope": "offices",
+      "officeIds": [
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "bfb01e1a-6c92-42ce-940c-476cc0f33f83",
+      "date": "2027-03-20",
+      "name": "QA HOLIDAY — Future date move 0319",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "36b8c903-1941-485d-bb15-5438d774c2f2",
+      "date": "2027-03-22",
+      "name": "QA HOLIDAY — Past then future 1213",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "887bd284-9676-45f4-a722-eddbf44ea852",
+      "date": "2027-03-24",
+      "name": "QA HOLIDAY — Future O1 to all 0324",
+      "scope": "all",
+      "officeIds": [],
+      "status": 204,
+      "error_code": null
+    }
+  ],
+  "afterStatus": 200,
+  "after": []
+}

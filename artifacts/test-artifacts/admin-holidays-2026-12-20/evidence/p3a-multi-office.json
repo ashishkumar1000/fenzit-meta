@@ -1,0 +1,1095 @@
+{
+  "capturedAt": "2026-12-20T07:49:53.312Z",
+  "cases": {
+    "overview_2026_f1": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2026",
+        "holidays": [
+          {
+            "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+            "date": "2026-01-26",
+            "name": "QA HOLIDAY — Republic Day",
+            "description": "National holiday — flags and parade",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+            "date": "2026-09-05",
+            "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+            "date": "2026-11-15",
+            "name": "QA HOLIDAY — Diwali QA",
+            "description": "Festival of lights",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+            "date": "2026-12-10",
+            "name": "QA HOLIDAY — Training Day",
+            "description": "Annual learning day",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+            "date": "2026-12-16",
+            "name": "QA HOLIDAY — Founder's Day",
+            "description": "Company foundation celebration",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+            "date": "2026-12-17",
+            "name": "QA HOLIDAY — Team Offsite",
+            "description": "Annual team outing",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "579459c5-7539-4010-b2e0-4689c587c496",
+            "date": "2026-12-19",
+            "name": "QA HOLIDAY — Long Weekend Saturday",
+            "description": "Bridges Sunday and Monday weekly offs",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+            "date": "2026-12-20",
+            "name": "QA HOLIDAY — Today Celebration",
+            "description": "Today's holiday with approved leave overlap",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          }
+        ],
+        "offices": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "overview_2027_f1": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2027",
+        "holidays": [],
+        "offices": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "template_two_offices": {
+      "status": 200,
+      "ct": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "bytes": 11048,
+      "sha256": "7fecb97123c14b2368fab909fd7ef6b724d4004e3713915e0fd457ae64ed26f0",
+      "reference": [
+        [
+          "Your offices — copy the exact name into the Holidays sheet when a holiday closes only some offices:"
+        ],
+        [
+          null
+        ],
+        [
+          "QA HOLIDAY — Office 2"
+        ],
+        [
+          "TestOffice"
+        ],
+        [
+          null
+        ],
+        [
+          null
+        ],
+        [
+          "Rules: Dates as 2026-08-15. Holiday Name required (up to 80 letters). Description optional (up to 280). Leave Offices blank for every office."
+        ],
+        [
+          "Pre-filled rows are your calendar: leave them as they are and the upload skips them; change a name, description, or offices and that holiday is updated. Add new holidays below. Every row is checked first: if any row is wrong, nothing changes and you get the exact rows back to fix."
+        ]
+      ],
+      "holidayRows": [
+        [
+          "Date",
+          "Holiday Name",
+          "Description (optional)",
+          "Offices (optional)",
+          null,
+          "Generated on 2026-12-20"
+        ],
+        [
+          "2025-12-25",
+          "QA HOLIDAY — Past Year Christmas",
+          "Previous year holiday for year switching",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-01-26",
+          "QA HOLIDAY — Republic Day",
+          "National holiday — flags and parade",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-09-05",
+          "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-11-15",
+          "QA HOLIDAY — Diwali QA",
+          "Festival of lights",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          "QA HOLIDAY — Training Day",
+          "Annual learning day",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          "QA HOLIDAY — Founder's Day",
+          "Company foundation celebration",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-17",
+          "QA HOLIDAY — Team Offsite",
+          "Annual team outing",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-19",
+          "QA HOLIDAY — Long Weekend Saturday",
+          "Bridges Sunday and Monday weekly offs",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-20",
+          "QA HOLIDAY — Today Celebration",
+          "Today's holiday with approved leave overlap",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "impact_2026_12_18_before": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-18",
+        "affectedEmployees": [],
+        "holiday": null,
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 0,
+            "closed": false
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "impact_2026_12_20_today": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-20",
+        "affectedEmployees": [
+          {
+            "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "avatarUrl": null
+          }
+        ],
+        "holiday": {
+          "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+          "date": "2026-12-20",
+          "name": "QA HOLIDAY — Today Celebration",
+          "description": "Today's holiday with approved leave overlap",
+          "scope": "all",
+          "officeIds": []
+        },
+        "approvedLeaveCount": 1,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1,
+            "closed": true
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "create_scoped_testoffice_2026-12-18": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Scoped TestOffice",
+        "description": "Closes TestOffice only",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "overview_2026_with_scoped": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2026",
+        "holidays": [
+          {
+            "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+            "date": "2026-01-26",
+            "name": "QA HOLIDAY — Republic Day",
+            "description": "National holiday — flags and parade",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+            "date": "2026-09-05",
+            "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+            "date": "2026-11-15",
+            "name": "QA HOLIDAY — Diwali QA",
+            "description": "Festival of lights",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+            "date": "2026-12-10",
+            "name": "QA HOLIDAY — Training Day",
+            "description": "Annual learning day",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+            "date": "2026-12-16",
+            "name": "QA HOLIDAY — Founder's Day",
+            "description": "Company foundation celebration",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+            "date": "2026-12-17",
+            "name": "QA HOLIDAY — Team Offsite",
+            "description": "Annual team outing",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+            "date": "2026-12-18",
+            "name": "QA HOLIDAY — Scoped TestOffice",
+            "description": "Closes TestOffice only",
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 2
+          },
+          {
+            "id": "579459c5-7539-4010-b2e0-4689c587c496",
+            "date": "2026-12-19",
+            "name": "QA HOLIDAY — Long Weekend Saturday",
+            "description": "Bridges Sunday and Monday weekly offs",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+            "date": "2026-12-20",
+            "name": "QA HOLIDAY — Today Celebration",
+            "description": "Today's holiday with approved leave overlap",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          }
+        ],
+        "offices": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "impact_2026_12_18_scoped_testoffice": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-18",
+        "affectedEmployees": [],
+        "holiday": {
+          "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+          "date": "2026-12-18",
+          "name": "QA HOLIDAY — Scoped TestOffice",
+          "description": "Closes TestOffice only",
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 0,
+            "closed": false
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "impact_2026_12_20_today_split": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-20",
+        "affectedEmployees": [
+          {
+            "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "avatarUrl": null
+          }
+        ],
+        "holiday": {
+          "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+          "date": "2026-12-20",
+          "name": "QA HOLIDAY — Today Celebration",
+          "description": "Today's holiday with approved leave overlap",
+          "scope": "all",
+          "officeIds": []
+        },
+        "approvedLeaveCount": 1,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1,
+            "closed": true
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "create_scope_archived_office_2026-12-08": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+        "date": "2026-12-08",
+        "name": "QA HOLIDAY — Archived office scope",
+        "description": "Probe archived office acceptance",
+        "scope": "offices",
+        "officeIds": [
+          "af9e34e2-4f95-46ec-8945-c93c071bb373"
+        ]
+      }
+    },
+    "overview_2026_with_archived_scope": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2026",
+        "holidays": [
+          {
+            "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+            "date": "2026-01-26",
+            "name": "QA HOLIDAY — Republic Day",
+            "description": "National holiday — flags and parade",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+            "date": "2026-09-05",
+            "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+            "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+            "date": "2026-11-15",
+            "name": "QA HOLIDAY — Diwali QA",
+            "description": "Festival of lights",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+            "date": "2026-12-08",
+            "name": "QA HOLIDAY — Archived office scope",
+            "description": "Probe archived office acceptance",
+            "scope": "offices",
+            "officeIds": [
+              "af9e34e2-4f95-46ec-8945-c93c071bb373"
+            ],
+            "employeesOff": 0
+          },
+          {
+            "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+            "date": "2026-12-10",
+            "name": "QA HOLIDAY — Training Day",
+            "description": "Annual learning day",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+            "date": "2026-12-16",
+            "name": "QA HOLIDAY — Founder's Day",
+            "description": "Company foundation celebration",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+            "date": "2026-12-17",
+            "name": "QA HOLIDAY — Team Offsite",
+            "description": "Annual team outing",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+            "date": "2026-12-18",
+            "name": "QA HOLIDAY — Scoped TestOffice",
+            "description": "Closes TestOffice only",
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 2
+          },
+          {
+            "id": "579459c5-7539-4010-b2e0-4689c587c496",
+            "date": "2026-12-19",
+            "name": "QA HOLIDAY — Long Weekend Saturday",
+            "description": "Bridges Sunday and Monday weekly offs",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          },
+          {
+            "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+            "date": "2026-12-20",
+            "name": "QA HOLIDAY — Today Celebration",
+            "description": "Today's holiday with approved leave overlap",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          }
+        ],
+        "offices": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 1
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 1
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "impact_2026_12_08_archived_scope": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-08",
+        "affectedEmployees": [],
+        "holiday": {
+          "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+          "date": "2026-12-08",
+          "name": "QA HOLIDAY — Archived office scope",
+          "description": "Probe archived office acceptance",
+          "scope": "offices",
+          "officeIds": [
+            "af9e34e2-4f95-46ec-8945-c93c071bb373"
+          ]
+        },
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "e13270b8-54b6-4604-9a47-0c782ca9e808",
+            "name": "QA HOLIDAY — Office 2",
+            "staffCount": 0,
+            "closed": false
+          },
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "template_with_archived_scope": {
+      "status": 200,
+      "rows": [
+        [
+          "Date",
+          "Holiday Name",
+          "Description (optional)",
+          "Offices (optional)",
+          null,
+          "Generated on 2026-12-20"
+        ],
+        [
+          "2025-12-25",
+          "QA HOLIDAY — Past Year Christmas",
+          "Previous year holiday for year switching",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-01-26",
+          "QA HOLIDAY — Republic Day",
+          "National holiday — flags and parade",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-09-05",
+          "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-11-15",
+          "QA HOLIDAY — Diwali QA",
+          "Festival of lights",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          "QA HOLIDAY — Archived office scope",
+          "Probe archived office acceptance",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          "QA HOLIDAY — Training Day",
+          "Annual learning day",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          "QA HOLIDAY — Founder's Day",
+          "Company foundation celebration",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-17",
+          "QA HOLIDAY — Team Offsite",
+          "Annual team outing",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-18",
+          "QA HOLIDAY — Scoped TestOffice",
+          "Closes TestOffice only",
+          "TestOffice",
+          null,
+          null
+        ],
+        [
+          "2026-12-19",
+          "QA HOLIDAY — Long Weekend Saturday",
+          "Bridges Sunday and Monday weekly offs",
+          null,
+          null,
+          null
+        ],
+        [
+          "2026-12-20",
+          "QA HOLIDAY — Today Celebration",
+          "Today's holiday with approved leave overlap",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "reupload_template_with_archived_scope": {
+      "status": 200,
+      "body": {
+        "created": 0,
+        "updated": 1,
+        "skipped": 10,
+        "holidays": [],
+        "updates": [
+          {
+            "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+            "date": "2026-12-08",
+            "name": "QA HOLIDAY — Archived office scope",
+            "description": "Probe archived office acceptance",
+            "scope": "all",
+            "officeIds": []
+          }
+        ]
+      }
+    },
+    "list_after_archived_template_reupload": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": [
+        {
+          "id": "ee734038-51fe-46d2-a43f-a9e31c8bab73",
+          "date": "2025-12-25",
+          "name": "QA HOLIDAY — Past Year Christmas",
+          "description": "Previous year holiday for year switching",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+          "date": "2026-01-26",
+          "name": "QA HOLIDAY — Republic Day",
+          "description": "National holiday — flags and parade",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+          "date": "2026-09-05",
+          "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+          "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+          "date": "2026-11-15",
+          "name": "QA HOLIDAY — Diwali QA",
+          "description": "Festival of lights",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+          "date": "2026-12-08",
+          "name": "QA HOLIDAY — Archived office scope",
+          "description": "Probe archived office acceptance",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+          "date": "2026-12-10",
+          "name": "QA HOLIDAY — Training Day",
+          "description": "Annual learning day",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+          "date": "2026-12-16",
+          "name": "QA HOLIDAY — Founder's Day",
+          "description": "Company foundation celebration",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+          "date": "2026-12-17",
+          "name": "QA HOLIDAY — Team Offsite",
+          "description": "Annual team outing",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+          "date": "2026-12-18",
+          "name": "QA HOLIDAY — Scoped TestOffice",
+          "description": "Closes TestOffice only",
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "579459c5-7539-4010-b2e0-4689c587c496",
+          "date": "2026-12-19",
+          "name": "QA HOLIDAY — Long Weekend Saturday",
+          "description": "Bridges Sunday and Monday weekly offs",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+          "date": "2026-12-20",
+          "name": "QA HOLIDAY — Today Celebration",
+          "description": "Today's holiday with approved leave overlap",
+          "scope": "all",
+          "officeIds": []
+        }
+      ]
+    },
+    "delete_archived_probe_holiday": {
+      "status": 204,
+      "ct": "",
+      "headers": {},
+      "body": ""
+    },
+    "me_monthly_tt_f1": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "from": "2026-12-01",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "summary": {
+          "daysWorked": 0,
+          "halfDays": 0,
+          "lateCount": 0,
+          "leave": 0,
+          "weeklyOffs": 5,
+          "holidays": 5,
+          "workedOnHoliday": 0,
+          "absent": 10,
+          "checkoutMissing": 0
+        },
+        "weeklyOffs": [
+          1,
+          7
+        ],
+        "upcomingHolidays": [
+          {
+            "holidayDate": "2026-12-20",
+            "holidayName": "QA HOLIDAY — Today Celebration"
+          }
+        ]
+      }
+    },
+    "me_monthly_emp_f1": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "from": "2026-12-01",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "summary": {
+          "daysWorked": 0,
+          "halfDays": 0,
+          "lateCount": 0,
+          "leave": 0,
+          "weeklyOffs": 5,
+          "holidays": 5,
+          "workedOnHoliday": 0,
+          "absent": 9,
+          "checkoutMissing": 0
+        },
+        "weeklyOffs": [
+          1,
+          7
+        ],
+        "upcomingHolidays": [
+          {
+            "holidayDate": "2026-12-20",
+            "holidayName": "QA HOLIDAY — Today Celebration"
+          }
+        ]
+      }
+    }
+  },
+  "created": [
+    {
+      "id": "d5748977-8bcd-472f-afae-a89af106ec4b",
+      "date": "2026-12-18",
+      "name": "QA HOLIDAY — Scoped TestOffice",
+      "source": "create_scoped_testoffice_2026-12-18"
+    },
+    {
+      "id": "a1afcca8-306e-4d07-86ac-16a005775e71",
+      "date": "2026-12-08",
+      "name": "QA HOLIDAY — Archived office scope",
+      "source": "create_scope_archived_office_2026-12-08"
+    }
+  ]
+}

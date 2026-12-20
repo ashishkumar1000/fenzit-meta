@@ -1,0 +1,2415 @@
+{
+  "capturedAt": "2026-12-20T07:13:00.269Z",
+  "cases": {
+    "baseline_list": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": []
+    },
+    "CRUD02_create_today_minimal": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+        "date": "2026-12-20",
+        "name": "QA HOLIDAY — Today minimal",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD03_create_scoped_office": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+        "date": "2026-12-17",
+        "name": "QA HOLIDAY — Scoped weekday",
+        "description": "Scoped to TestOffice",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD04_create_trim_probe": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe",
+        "description": "desc with spaces",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "VAL_bad_date_feb30": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_month13": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_nopad": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_slash": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_empty": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_null": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_bad_date_missing": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "date must be a valid calendar date in YYYY-MM-DD format"
+        ]
+      }
+    },
+    "VAL_leap_2028_02_29_impact": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2028-02-29",
+        "affectedEmployees": [],
+        "holiday": null,
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "VAL_name_missing": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must be shorter than or equal to 80 characters",
+          "name should not be empty",
+          "name must be a string"
+        ]
+      }
+    },
+    "VAL_name_empty": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name should not be empty"
+        ]
+      }
+    },
+    "VAL_name_whitespace": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name should not be empty"
+        ]
+      }
+    },
+    "VAL_name_null": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must be shorter than or equal to 80 characters",
+          "name should not be empty",
+          "name must be a string"
+        ]
+      }
+    },
+    "VAL_name_81": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name must be shorter than or equal to 80 characters"
+        ]
+      }
+    },
+    "VAL_name_80_pass": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+        "date": "2026-06-01",
+        "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_desc_281": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "description must be shorter than or equal to 280 characters"
+        ]
+      }
+    },
+    "VAL_desc_280_pass": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "b57a96c4-fc28-4c46-8ea5-206768a30c5e",
+        "date": "2026-06-02",
+        "name": "QA HOLIDAY — desc 280",
+        "description": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_desc_whitespace_only": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "d64a806a-8afd-4109-982a-311df8166884",
+        "date": "2026-06-03",
+        "name": "QA HOLIDAY — blank desc probe",
+        "description": "",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_nul_name": {
+      "status": 500,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 500,
+        "error_code": "INTERNAL_SERVER_ERROR",
+        "message": "Failed to add holiday"
+      }
+    },
+    "VAL_nul_description": {
+      "status": 500,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 500,
+        "error_code": "INTERNAL_SERVER_ERROR",
+        "message": "Failed to add holiday"
+      }
+    },
+    "VAL_crlf_name_desc": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "edd515ef-2034-42e5-b182-419867d0c51e",
+        "date": "2026-06-05",
+        "name": "QA HOLIDAY — CRLF\r\nName",
+        "description": "line1\r\nline2",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_scope_unknown": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "scope must be one of the following values: all, offices",
+          "scope 'offices' requires a non-empty officeIds list"
+        ]
+      }
+    },
+    "VAL_scope_offices_missing": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "scope 'offices' requires a non-empty officeIds list"
+        ]
+      }
+    },
+    "VAL_scope_offices_empty": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "scope 'offices' requires a non-empty officeIds list"
+        ]
+      }
+    },
+    "VAL_officeIds_201": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "officeIds must contain no more than 200 elements"
+        ]
+      }
+    },
+    "VAL_officeIds_nonuuid": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "each value in officeIds must be a UUID"
+        ]
+      }
+    },
+    "VAL_officeIds_foreign": {
+      "status": 400,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Unknown office in officeIds"
+      }
+    },
+    "VAL_scope_all_with_officeIds": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "c8924d15-eed1-4a57-8648-af1bbde7d915",
+        "date": "2026-06-06",
+        "name": "QA HOLIDAY — Scope all with officeIds",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_duplicate_officeIds": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "eb82e35d-0db8-41a2-add7-f29ed74517fd",
+        "date": "2026-06-07",
+        "name": "QA HOLIDAY — Duplicate officeIds",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "VAL_mass_assignment": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "dc41392c-7c2b-4951-a767-273d532708a6",
+        "date": "2026-06-08",
+        "name": "QA HOLIDAY — Mass assignment",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD06_patch_name_only": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed",
+        "description": "desc with spaces",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD07_patch_desc_whitespace": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed",
+        "description": "",
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD07_patch_desc_null": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD08_patch_scope_all_clears_joins": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL09_patch_scope_all_officeIds": {
+      "status": 400,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "officeIds only apply when the scope is offices."
+      }
+    },
+    "VAL09_patch_officeIds_without_scope": {
+      "status": 400,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "officeIds only apply when the scope is offices."
+      }
+    },
+    "VAL09_patch_scope_offices_empty": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "scope 'offices' requires a non-empty officeIds list"
+        ]
+      }
+    },
+    "VAL09_patch_scope_offices_no_ids": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "scope 'offices' requires a non-empty officeIds list"
+        ]
+      }
+    },
+    "VAL_name_null_patch": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "VAL_name_empty_patch": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name should not be empty"
+        ]
+      }
+    },
+    "VAL_name_whitespace_patch": {
+      "status": 422,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 422,
+        "error_code": "VALIDATION_ERROR",
+        "message": [
+          "name should not be empty"
+        ]
+      }
+    },
+    "VAL_unknown_fields_patch": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed 2",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD09_patch_scope_offices": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed 2",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "VAL_officeIds_foreign_patch_rollback": {
+      "status": 400,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 400,
+        "error_code": "VALIDATION_ERROR",
+        "message": "Unknown office in officeIds"
+      }
+    },
+    "CRUD11_patch_same_date": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-18",
+        "name": "QA HOLIDAY — Trim probe renamed 2",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD09_patch_date_move": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+        "date": "2026-12-16",
+        "name": "QA HOLIDAY — Trim probe renamed 2",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD10_collision_A": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+        "date": "2026-06-10",
+        "name": "QA HOLIDAY — Collision A",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD10_collision_B": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "c3e3496a-79e0-4df8-b0b2-77dc44d07a71",
+        "date": "2026-06-11",
+        "name": "QA HOLIDAY — Collision B",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD10_patch_date_collision": {
+      "status": 409,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 409,
+        "error_code": "ATTENDANCE_HOLIDAY_TAKEN",
+        "message": "A holiday on this date already exists"
+      }
+    },
+    "CRUD10_patch_same_date_B": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+        "date": "2026-06-10",
+        "name": "QA HOLIDAY — Collision A",
+        "description": null,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "CRUD03_scoped_for_patch_dup": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+        "date": "2026-06-12",
+        "name": "QA HOLIDAY — Patch duplicate offices",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "VAL_duplicate_officeIds_patch": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+        "date": "2026-06-12",
+        "name": "QA HOLIDAY — Patch duplicate offices",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "CRUD13_delete_scope_fixture": {
+      "status": 204,
+      "ct": "",
+      "headers": {},
+      "body": ""
+    },
+    "CRUD13_delete_retry": {
+      "status": 404,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 404,
+        "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND",
+        "message": "Holiday not found"
+      }
+    },
+    "CRUD13_delete_scope_all_officeIds": {
+      "status": 204,
+      "ct": "",
+      "headers": {},
+      "body": ""
+    },
+    "ADV09_concurrent_post_A": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "d78a23b2-8100-4447-ac75-64ad1eaf8c61",
+        "date": "2026-06-15",
+        "name": "QA HOLIDAY — Concurrent A",
+        "description": null,
+        "scope": "offices",
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    "ADV09_concurrent_post_B": {
+      "status": 409,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 409,
+        "error_code": "ATTENDANCE_HOLIDAY_TAKEN",
+        "message": "A holiday on this date already exists"
+      }
+    },
+    "ADV08_concurrent_patch_setup": {
+      "status": 201,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+        "date": "2026-06-16",
+        "name": "QA HOLIDAY — Concurrent patch",
+        "description": "initial",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "ADV08_concurrent_patch_A": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+        "date": "2026-06-16",
+        "name": "QA HOLIDAY — Patch name winner?",
+        "description": "initial",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "ADV08_concurrent_patch_B": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+        "date": "2026-06-16",
+        "name": "QA HOLIDAY — Concurrent patch",
+        "description": "desc winner?",
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    "ADV08_concurrent_patch_final": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": [
+        {
+          "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+          "date": "2026-06-01",
+          "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "b57a96c4-fc28-4c46-8ea5-206768a30c5e",
+          "date": "2026-06-02",
+          "name": "QA HOLIDAY — desc 280",
+          "description": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "d64a806a-8afd-4109-982a-311df8166884",
+          "date": "2026-06-03",
+          "name": "QA HOLIDAY — blank desc probe",
+          "description": "",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "edd515ef-2034-42e5-b182-419867d0c51e",
+          "date": "2026-06-05",
+          "name": "QA HOLIDAY — CRLF\r\nName",
+          "description": "line1\r\nline2",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "dc41392c-7c2b-4951-a767-273d532708a6",
+          "date": "2026-06-08",
+          "name": "QA HOLIDAY — Mass assignment",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+          "date": "2026-06-10",
+          "name": "QA HOLIDAY — Collision A",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "c3e3496a-79e0-4df8-b0b2-77dc44d07a71",
+          "date": "2026-06-11",
+          "name": "QA HOLIDAY — Collision B",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+          "date": "2026-06-12",
+          "name": "QA HOLIDAY — Patch duplicate offices",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "d78a23b2-8100-4447-ac75-64ad1eaf8c61",
+          "date": "2026-06-15",
+          "name": "QA HOLIDAY — Concurrent A",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+          "date": "2026-06-16",
+          "name": "QA HOLIDAY — Patch name winner?",
+          "description": "initial",
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+          "date": "2026-12-16",
+          "name": "QA HOLIDAY — Trim probe renamed 2",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+          "date": "2026-12-17",
+          "name": "QA HOLIDAY — Scoped weekday",
+          "description": "Scoped to TestOffice",
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+          "date": "2026-12-20",
+          "name": "QA HOLIDAY — Today minimal",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        }
+      ]
+    },
+    "OVERVIEW_populated_2026": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2026",
+        "holidays": [
+          {
+            "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+            "date": "2026-06-01",
+            "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "b57a96c4-fc28-4c46-8ea5-206768a30c5e",
+            "date": "2026-06-02",
+            "name": "QA HOLIDAY — desc 280",
+            "description": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "d64a806a-8afd-4109-982a-311df8166884",
+            "date": "2026-06-03",
+            "name": "QA HOLIDAY — blank desc probe",
+            "description": "",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "edd515ef-2034-42e5-b182-419867d0c51e",
+            "date": "2026-06-05",
+            "name": "QA HOLIDAY — CRLF\r\nName",
+            "description": "line1\r\nline2",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "dc41392c-7c2b-4951-a767-273d532708a6",
+            "date": "2026-06-08",
+            "name": "QA HOLIDAY — Mass assignment",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+            "date": "2026-06-10",
+            "name": "QA HOLIDAY — Collision A",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "c3e3496a-79e0-4df8-b0b2-77dc44d07a71",
+            "date": "2026-06-11",
+            "name": "QA HOLIDAY — Collision B",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+            "date": "2026-06-12",
+            "name": "QA HOLIDAY — Patch duplicate offices",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 0
+          },
+          {
+            "id": "d78a23b2-8100-4447-ac75-64ad1eaf8c61",
+            "date": "2026-06-15",
+            "name": "QA HOLIDAY — Concurrent A",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 0
+          },
+          {
+            "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+            "date": "2026-06-16",
+            "name": "QA HOLIDAY — Patch name winner?",
+            "description": "initial",
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 0
+          },
+          {
+            "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+            "date": "2026-12-16",
+            "name": "QA HOLIDAY — Trim probe renamed 2",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 2
+          },
+          {
+            "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+            "date": "2026-12-17",
+            "name": "QA HOLIDAY — Scoped weekday",
+            "description": "Scoped to TestOffice",
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ],
+            "employeesOff": 2
+          },
+          {
+            "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+            "date": "2026-12-20",
+            "name": "QA HOLIDAY — Today minimal",
+            "description": null,
+            "scope": "all",
+            "officeIds": [],
+            "employeesOff": 2
+          }
+        ],
+        "offices": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "OVERVIEW_populated_2025": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2025",
+        "holidays": [],
+        "offices": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": []
+      }
+    },
+    "OVERVIEW_populated_2027": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "year": "2027",
+        "holidays": [],
+        "offices": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2
+          }
+        ],
+        "unassignedCount": 0,
+        "weeklyOffDefaults": [
+          {
+            "valid": "[2026-10-21,)",
+            "days": [
+              1,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    "IMPACT_populated_2026-12-20": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-20",
+        "affectedEmployees": [
+          {
+            "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+            "employeeName": "Test Employee",
+            "avatarUrl": null
+          }
+        ],
+        "holiday": {
+          "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+          "date": "2026-12-20",
+          "name": "QA HOLIDAY — Today minimal",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        "approvedLeaveCount": 1,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "IMPACT_populated_2026-12-17": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-17",
+        "affectedEmployees": [],
+        "holiday": {
+          "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+          "date": "2026-12-17",
+          "name": "QA HOLIDAY — Scoped weekday",
+          "description": "Scoped to TestOffice",
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "IMPACT_populated_2026-12-16": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-12-16",
+        "affectedEmployees": [],
+        "holiday": {
+          "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+          "date": "2026-12-16",
+          "name": "QA HOLIDAY — Trim probe renamed 2",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "IMPACT_populated_2026-06-01_pre_enrolment": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-06-01",
+        "affectedEmployees": [],
+        "holiday": {
+          "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+          "date": "2026-06-01",
+          "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        "approvedLeaveCount": 0,
+        "trackedCount": 0,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 0,
+            "closed": true
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "IMPACT_populated_2026-11-08_foreign_date": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "date": "2026-11-08",
+        "affectedEmployees": [],
+        "holiday": null,
+        "approvedLeaveCount": 0,
+        "trackedCount": 2,
+        "perOffice": [
+          {
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "name": "TestOffice",
+            "staffCount": 2,
+            "closed": false
+          }
+        ],
+        "unassignedCount": 0
+      }
+    },
+    "IMPACT_populated_2026-12-17_me_tt": {
+      "status": 403,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "statusCode": 403,
+        "error_code": "FORBIDDEN",
+        "message": "Insufficient permissions"
+      }
+    },
+    "SEAM_daystatuses_testtech_1215_1220": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "employeeId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "from": "2026-12-15",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "days": [
+          {
+            "workDate": "2026-12-15",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-16",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Trim probe renamed 2",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-17",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Scoped weekday",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-18",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-19",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-20",
+            "status": "weekly_off",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": true,
+            "holidayName": "QA HOLIDAY — Today minimal",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          }
+        ]
+      }
+    },
+    "SEAM_daystatuses_employee_1215_1220": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+        "from": "2026-12-15",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "days": [
+          {
+            "workDate": "2026-12-15",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-16",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Trim probe renamed 2",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-17",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Scoped weekday",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-18",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-19",
+            "status": "leave",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 1,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": "36f9ea6b-51eb-4d33-a762-09662a97ded0"
+          },
+          {
+            "workDate": "2026-12-20",
+            "status": "weekly_off",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": true,
+            "holidayName": "QA HOLIDAY — Today minimal",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": "36f9ea6b-51eb-4d33-a762-09662a97ded0"
+          }
+        ]
+      }
+    },
+    "SEAM_me_daystatuses_testtech_1215_1220": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "from": "2026-12-15",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "days": [
+          {
+            "workDate": "2026-12-15",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-16",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Trim probe renamed 2",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-17",
+            "status": "holiday",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": "QA HOLIDAY — Scoped weekday",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-18",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-19",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-12-20",
+            "status": "weekly_off",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": true,
+            "holidayName": "QA HOLIDAY — Today minimal",
+            "isWorkingDay": false,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          }
+        ]
+      }
+    },
+    "SEAM_me_summary_testtech": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+        "officeName": "TestOffice",
+        "startTime": "09:30",
+        "endTime": "18:30",
+        "lateCutOffMinutes": 15,
+        "weeklyOffDays": [
+          1,
+          7
+        ],
+        "officeLatitude": 12.9768067114754,
+        "officeLongitude": 77.7383926324546,
+        "officeRadius": 100,
+        "today": {
+          "date": "2026-12-20",
+          "isWeeklyOff": true,
+          "isHoliday": true,
+          "holidayName": "QA HOLIDAY — Today minimal",
+          "isWorkingDay": false,
+          "leaveState": null,
+          "leavePart": null
+        },
+        "todayRecord": null
+      }
+    },
+    "SEAM_me_summary_employee": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+        "officeName": "TestOffice",
+        "startTime": "09:30",
+        "endTime": "18:30",
+        "lateCutOffMinutes": 15,
+        "weeklyOffDays": [
+          1,
+          7
+        ],
+        "officeLatitude": 12.9768067114754,
+        "officeLongitude": 77.7383926324546,
+        "officeRadius": 100,
+        "today": {
+          "date": "2026-12-20",
+          "isWeeklyOff": true,
+          "isHoliday": true,
+          "holidayName": "QA HOLIDAY — Today minimal",
+          "isWorkingDay": false,
+          "leaveState": "approved",
+          "leavePart": "full_day"
+        },
+        "todayRecord": null
+      }
+    },
+    "SEAM_me_monthly_testtech_dec": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "from": "2026-12-01",
+        "to": "2026-12-20",
+        "today": "2026-12-20",
+        "summary": {
+          "daysWorked": 0,
+          "halfDays": 0,
+          "lateCount": 0,
+          "leave": 0,
+          "weeklyOffs": 5,
+          "holidays": 2,
+          "workedOnHoliday": 0,
+          "absent": 13,
+          "checkoutMissing": 0
+        },
+        "weeklyOffs": [
+          1,
+          7
+        ],
+        "upcomingHolidays": [
+          {
+            "holidayDate": "2026-12-20",
+            "holidayName": "QA HOLIDAY — Today minimal"
+          }
+        ]
+      }
+    },
+    "SEAM_me_leave_preview_testtech": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "ok": true,
+        "workingDays": 1,
+        "totalDays": 3,
+        "part": "full_day",
+        "dates": [
+          {
+            "date": "2026-12-16",
+            "isWorkingDay": false,
+            "kind": "holiday"
+          },
+          {
+            "date": "2026-12-17",
+            "isWorkingDay": false,
+            "kind": "holiday"
+          },
+          {
+            "date": "2026-12-18",
+            "isWorkingDay": true,
+            "kind": "working"
+          }
+        ]
+      }
+    },
+    "SEAM_me_leave_preview_employee": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "ok": true,
+        "workingDays": 1,
+        "totalDays": 3,
+        "part": "full_day",
+        "dates": [
+          {
+            "date": "2026-12-16",
+            "isWorkingDay": false,
+            "kind": "holiday"
+          },
+          {
+            "date": "2026-12-17",
+            "isWorkingDay": false,
+            "kind": "holiday"
+          },
+          {
+            "date": "2026-12-18",
+            "isWorkingDay": true,
+            "kind": "working"
+          }
+        ]
+      }
+    },
+    "SEAM_daystatuses_ge_oct21_testtech": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "body": {
+        "employeeId": "1ff82783-a5ab-4ef3-87e2-2e79f013ccd5",
+        "from": "2026-10-19",
+        "to": "2026-10-23",
+        "today": "2026-12-20",
+        "days": [
+          {
+            "workDate": "2026-10-19",
+            "status": "not_tracked",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": null,
+            "officeName": null,
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-10-20",
+            "status": "not_tracked",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": null,
+            "officeName": null,
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-10-21",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-10-22",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          },
+          {
+            "workDate": "2026-10-23",
+            "status": "absent",
+            "lateMinutes": null,
+            "isLate": false,
+            "earlyCheckoutMinutes": null,
+            "earlyCheckout": false,
+            "workedMinutes": null,
+            "daysWorked": 0,
+            "leaveCredit": 0,
+            "workedOnHolidayCredit": 0,
+            "isWeeklyOff": false,
+            "holidayName": null,
+            "isWorkingDay": true,
+            "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+            "officeName": "TestOffice",
+            "checkinAt": null,
+            "checkoutAt": null,
+            "checkinSource": null,
+            "checkoutSource": null,
+            "checkinDistanceM": null,
+            "checkoutDistanceM": null,
+            "markers": [],
+            "leaveRequestId": null
+          }
+        ]
+      }
+    }
+  },
+  "createdIds": [
+    {
+      "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+      "date": "2026-12-20",
+      "name": "QA HOLIDAY — Today minimal",
+      "source": "CRUD02_create_today_minimal"
+    },
+    {
+      "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+      "date": "2026-12-17",
+      "name": "QA HOLIDAY — Scoped weekday",
+      "source": "CRUD03_create_scoped_office"
+    },
+    {
+      "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+      "date": "2026-12-18",
+      "name": "QA HOLIDAY — Trim probe",
+      "source": "CRUD04_create_trim_probe"
+    },
+    {
+      "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+      "date": "2026-06-01",
+      "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+      "source": "VAL_name_80_pass"
+    },
+    {
+      "id": "b57a96c4-fc28-4c46-8ea5-206768a30c5e",
+      "date": "2026-06-02",
+      "name": "QA HOLIDAY — desc 280",
+      "source": "VAL_desc_280_pass"
+    },
+    {
+      "id": "d64a806a-8afd-4109-982a-311df8166884",
+      "date": "2026-06-03",
+      "name": "QA HOLIDAY — blank desc probe",
+      "source": "VAL_desc_whitespace_only"
+    },
+    {
+      "id": "edd515ef-2034-42e5-b182-419867d0c51e",
+      "date": "2026-06-05",
+      "name": "QA HOLIDAY — CRLF\r\nName",
+      "source": "VAL_crlf_name_desc"
+    },
+    {
+      "id": "c8924d15-eed1-4a57-8648-af1bbde7d915",
+      "date": "2026-06-06",
+      "name": "QA HOLIDAY — Scope all with officeIds",
+      "source": "VAL_scope_all_with_officeIds"
+    },
+    {
+      "id": "eb82e35d-0db8-41a2-add7-f29ed74517fd",
+      "date": "2026-06-07",
+      "name": "QA HOLIDAY — Duplicate officeIds",
+      "source": "VAL_duplicate_officeIds"
+    },
+    {
+      "id": "dc41392c-7c2b-4951-a767-273d532708a6",
+      "date": "2026-06-08",
+      "name": "QA HOLIDAY — Mass assignment",
+      "source": "VAL_mass_assignment"
+    },
+    {
+      "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+      "date": "2026-06-10",
+      "name": "QA HOLIDAY — Collision A",
+      "source": "CRUD10_collision_A"
+    },
+    {
+      "id": "c3e3496a-79e0-4df8-b0b2-77dc44d07a71",
+      "date": "2026-06-11",
+      "name": "QA HOLIDAY — Collision B",
+      "source": "CRUD10_collision_B"
+    },
+    {
+      "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+      "date": "2026-06-12",
+      "name": "QA HOLIDAY — Patch duplicate offices",
+      "source": "CRUD03_scoped_for_patch_dup"
+    },
+    {
+      "id": "d78a23b2-8100-4447-ac75-64ad1eaf8c61",
+      "date": "2026-06-15",
+      "name": "QA HOLIDAY — Concurrent A",
+      "source": "ADV09_concurrent_post"
+    },
+    {
+      "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+      "date": "2026-06-16",
+      "name": "QA HOLIDAY — Concurrent patch",
+      "source": "ADV08_concurrent_patch_setup"
+    }
+  ],
+  "cleanup": [
+    {
+      "id": "9a413e24-b512-4566-aa61-447d58ab6e92",
+      "date": "2026-12-20",
+      "name": "QA HOLIDAY — Today minimal",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "348fa0d2-47b4-4f70-b529-3cb269ef54b3",
+      "date": "2026-12-17",
+      "name": "QA HOLIDAY — Scoped weekday",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "800eb06a-8ec5-4cd7-8bcd-8aa9ecd49233",
+      "date": "2026-12-18",
+      "name": "QA HOLIDAY — Trim probe",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "faa24231-e44e-4937-b32e-301aaa13e3aa",
+      "date": "2026-06-01",
+      "name": "QA HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "b57a96c4-fc28-4c46-8ea5-206768a30c5e",
+      "date": "2026-06-02",
+      "name": "QA HOLIDAY — desc 280",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "d64a806a-8afd-4109-982a-311df8166884",
+      "date": "2026-06-03",
+      "name": "QA HOLIDAY — blank desc probe",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "edd515ef-2034-42e5-b182-419867d0c51e",
+      "date": "2026-06-05",
+      "name": "QA HOLIDAY — CRLF\r\nName",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "c8924d15-eed1-4a57-8648-af1bbde7d915",
+      "date": "2026-06-06",
+      "name": "QA HOLIDAY — Scope all with officeIds",
+      "status": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND"
+    },
+    {
+      "id": "eb82e35d-0db8-41a2-add7-f29ed74517fd",
+      "date": "2026-06-07",
+      "name": "QA HOLIDAY — Duplicate officeIds",
+      "status": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND"
+    },
+    {
+      "id": "dc41392c-7c2b-4951-a767-273d532708a6",
+      "date": "2026-06-08",
+      "name": "QA HOLIDAY — Mass assignment",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "386b777d-30f8-4a3e-8725-6ecce1952896",
+      "date": "2026-06-10",
+      "name": "QA HOLIDAY — Collision A",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "c3e3496a-79e0-4df8-b0b2-77dc44d07a71",
+      "date": "2026-06-11",
+      "name": "QA HOLIDAY — Collision B",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "2fc12e98-7e1c-41ba-b6a0-2d651c76785f",
+      "date": "2026-06-12",
+      "name": "QA HOLIDAY — Patch duplicate offices",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "d78a23b2-8100-4447-ac75-64ad1eaf8c61",
+      "date": "2026-06-15",
+      "name": "QA HOLIDAY — Concurrent A",
+      "status": 204,
+      "error_code": null
+    },
+    {
+      "id": "9d8bd59a-4dd8-424c-8d79-09e2a8758e59",
+      "date": "2026-06-16",
+      "name": "QA HOLIDAY — Concurrent patch",
+      "status": 204,
+      "error_code": null
+    }
+  ],
+  "finalList": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "access-control-expose-headers": "Retry-After, x-correlation-id, Content-Disposition, X-Esi-Mc-Rows, X-Esi-Mc-Warnings",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a6ccd9d48b39e15a-MRS",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-length": "6",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Sun, 20 Dec 2026 07:14:34 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XaPuJMt95mkdxhH2OsU1%2FQqxN81CxR7JkVYJnxwvCsatW0zpJ7hyLHXa1ObBc%2B4%2Fzcki7RfhjEl0OcxAyh4Qr862gd%2F41EMYf9Ezkzh%2FgUtbbKmSFMqPLAgDc3jEQhYZIM2%2F%2B1ovHU3iuluhcA%3D%3D\"}]}",
+      "rndr-id": "9dd48347-c47f-451a",
+      "server": "cloudflare",
+      "speculation-rules": "\"/cdn-cgi/speculation\"",
+      "vary": "Origin, Accept-Encoding",
+      "x-correlation-id": "55351ee3-e444-4f00-8aec-efee94e68c27",
+      "x-render-origin-server": "Render"
+    },
+    "body": []
+  }
+}

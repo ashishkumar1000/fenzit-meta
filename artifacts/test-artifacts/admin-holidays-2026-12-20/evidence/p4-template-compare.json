@@ -1,0 +1,90 @@
+{
+  "sheetsEqual": true,
+  "dataEqual": true,
+  "finalSha": "04c81142e411c26fc888641e3b2c584ca03dc50a005fd7e5df35aeb2f2f373f0",
+  "baselineRows": [
+    [
+      "Date",
+      "Holiday Name",
+      "Description (optional)",
+      "Offices (optional)",
+      null,
+      "Generated on 2026-12-20"
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "finalRows": [
+    [
+      "Date",
+      "Holiday Name",
+      "Description (optional)",
+      "Offices (optional)",
+      null,
+      "Generated on 2026-12-20"
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "referenceEqual": true
+}

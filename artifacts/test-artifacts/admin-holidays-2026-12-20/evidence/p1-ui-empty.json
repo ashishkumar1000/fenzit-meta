@@ -1,0 +1,2611 @@
+{
+  "capturedAt": "2026-12-20T07:06:34.782Z",
+  "browserVersion": "159.0.8154.108",
+  "screens": {
+    "empty-calendar": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "title": "Console · Fenzit",
+      "viewport": {
+        "w": 1256,
+        "h": 905,
+        "sw": 1256,
+        "sh": 1070
+      },
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n0 official holidays · all 1 office\n\n0 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n0 Long Weekends in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\nNo long weekends this year.\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\nUpcoming in 20260 Holidays\nSee Full List →\n\nNo upcoming holidays.\n\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "h1": [
+        "Hello, Test Admin"
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Collapse sidebar",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Menu",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Log Out",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "+ Add Holiday",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "‹",
+          "aria": "Previous month",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Today",
+          "aria": null,
+          "disabled": true,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "›",
+          "aria": "Next month",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "1",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "2",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "3",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "4",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "5",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "6",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "7",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "8",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "9",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "10",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "11",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "12",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "13",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "14",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "15",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "16",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "17",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "18",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "19",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "20",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "21",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "22",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "23",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "24",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "25",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "26",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "27",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "28",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "29",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "30",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "31",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "ⓘ How?",
+          "aria": "How long weekends are calculated",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        }
+      ],
+      "links": [
+        {
+          "text": "FenzitPRO",
+          "href": "/",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Overview",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Customers",
+          "href": "/admin/company/customers",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jobs",
+          "href": "/admin/company/jobs",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Employees",
+          "href": "/admin/company/employees",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Leave",
+          "href": "/admin/company/leave",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Attendance",
+          "href": "/admin/company/attendance",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Holidays",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": "page"
+        },
+        {
+          "text": "Salary",
+          "href": "/admin/company/payroll",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/settings",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Help & Support",
+          "href": "/admin/help",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Workspace",
+          "href": "/admin",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Calendar",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": "page"
+        },
+        {
+          "text": "Full List",
+          "href": "/admin/company/holidays/schedule",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Bulk Upload",
+          "href": "/admin/company/holidays/upload",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2025",
+          "href": "/admin/company/holidays?year=2025",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2026Current",
+          "href": "/admin/company/holidays?year=2026",
+          "ariaCurrent": null
+        },
+        {
+          "text": "2027",
+          "href": "/admin/company/holidays?year=2027",
+          "ariaCurrent": null
+        },
+        {
+          "text": "See Full List →",
+          "href": "/admin/company/holidays/schedule?year=2026",
+          "ariaCurrent": null
+        }
+      ],
+      "dialogs": [],
+      "bodyAttrs": {
+        "lang": "en"
+      },
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "responses": []
+      }
+    },
+    "empty-schedule": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "title": "Console · Fenzit",
+      "viewport": {
+        "w": 1256,
+        "h": 905,
+        "sw": 1256,
+        "sh": 905
+      },
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n0\n\n0 Days Off\n\nINDIAN OFFICES\n\n1\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\n\nNo holidays match these filters. Clear the office or month filter, or add a holiday.\n\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nTestOffice\n2 staff",
+      "h1": [
+        "Hello, Test Admin"
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Collapse sidebar",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Menu",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Log Out",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Print",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Export Calendar",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "+ Add Holiday",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "All Offices",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "TestOffice",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "All",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jan",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Feb",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Mar",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Apr",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "May",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jun",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jul",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Aug",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Sep",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Oct",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Nov",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Dec",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        }
+      ],
+      "links": [
+        {
+          "text": "FenzitPRO",
+          "href": "/",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Overview",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Customers",
+          "href": "/admin/company/customers",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jobs",
+          "href": "/admin/company/jobs",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Employees",
+          "href": "/admin/company/employees",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Leave",
+          "href": "/admin/company/leave",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Attendance",
+          "href": "/admin/company/attendance",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Holidays",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": "page"
+        },
+        {
+          "text": "Salary",
+          "href": "/admin/company/payroll",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/settings",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Help & Support",
+          "href": "/admin/help",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Workspace",
+          "href": "/admin",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Calendar",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Full List",
+          "href": "/admin/company/holidays/schedule",
+          "ariaCurrent": "page"
+        },
+        {
+          "text": "Bulk Upload",
+          "href": "/admin/company/holidays/upload",
+          "ariaCurrent": null
+        }
+      ],
+      "dialogs": [],
+      "bodyAttrs": {
+        "lang": "en"
+      },
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "responses": []
+      }
+    },
+    "empty-upload": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload",
+      "title": "Console · Fenzit",
+      "viewport": {
+        "w": 1256,
+        "h": 905,
+        "sw": 1256,
+        "sh": 997
+      },
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\nCalendar\nFull List\nBulk Upload\nAdd Many Holidays at Once\nBatch Processing\n\nAdd several holidays together using an Excel sheet. Download the pre-formatted sheet, add new national/regional holidays or update existing ones, and upload it here.\n\nSafe Preview: You can review and verify all changes before saving. Nothing will be committed until you confirm.\n\n1\n\nDownload the Excel Sheet\n\nDownload the sheet to see your existing holidays and office names.\n\nYour current holidays are already pre-filled.\nYou can add new holidays.\nYou can update details of existing holidays.\nUse the exact office branch names shown in the template.\nDownload Excel Sheet\n\nIncludes 0 holidays · .XLSX format\n\n2\n\nAdd or Update Holidays\n\nOpen the downloaded sheet and make your changes.\n\nAdd one holiday in each row.\nEnter the date in YYYY-MM-DD format (example: 2026-08-15).\nEnter the holiday name (e.g., Independence Day).\nAdd a description if needed (optional).\nLeave the Offices column empty if the holiday applies to all offices.\nIf the holiday applies only to some offices, enter their names separated by commas.\n\nUpdating an existing holiday: change the details in its existing row. Leave the row unchanged if you don't want to update that holiday.\n\n3\n\nReview and Save\n\nUpload your completed Excel sheet here to validate:\n\nWe will automatically check every row for formatting mistakes.\nIf something is incorrect, nothing will be saved and errors will be highlighted.\nYou will see an interactive summary of new holidays and changes to existing ones.\nReview the proposed changes and confirm to publish them instantly.\n\nAutomated syntax validation\n\n \n\nDrag and drop your completed Excel sheet here, or click to select a file.\nUpload the .xlsx file you downloaded from this page. Supports Excel files up to 10MB.\nBrowse Files",
+      "h1": [
+        "Hello, Test Admin"
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Collapse sidebar",
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Menu",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Log Out",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        },
+        {
+          "text": "Download Excel Sheet",
+          "aria": null,
+          "disabled": false,
+          "ariaPressed": null,
+          "ariaCurrent": null
+        }
+      ],
+      "links": [
+        {
+          "text": "FenzitPRO",
+          "href": "/",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Overview",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Customers",
+          "href": "/admin/company/customers",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Jobs",
+          "href": "/admin/company/jobs",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Employees",
+          "href": "/admin/company/employees",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Leave",
+          "href": "/admin/company/leave",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Attendance",
+          "href": "/admin/company/attendance",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Holidays",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": "page"
+        },
+        {
+          "text": "Salary",
+          "href": "/admin/company/payroll",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/settings",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Help & Support",
+          "href": "/admin/help",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Workspace",
+          "href": "/admin",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Settings",
+          "href": "/admin/company",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Calendar",
+          "href": "/admin/company/holidays",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Full List",
+          "href": "/admin/company/holidays/schedule",
+          "ariaCurrent": null
+        },
+        {
+          "text": "Bulk Upload",
+          "href": "/admin/company/holidays/upload",
+          "ariaCurrent": "page"
+        }
+      ],
+      "dialogs": [],
+      "bodyAttrs": {
+        "lang": "en"
+      },
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failedRequests": [],
+        "responses": []
+      }
+    }
+  },
+  "urls": {
+    "cal-year-2025": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2025",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-2027": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2027",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-0000": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=0000",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-0001": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=0001",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-9999": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=9999",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-year-month-mismatch": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2027&month=2026-06",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-bad": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=bad",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-13": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-13",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-6": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-6",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "cal-month-2026-06": {
+      "url": "https://console.fenzit.com/admin/company/holidays?month=2026-06",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-office-unknown": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?office=00000000-0000-4000-8000-000000000000",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-13": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=13",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=1",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-month-08": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?month=08",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-plain": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-25",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-badshape": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=notadate",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-baddate": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-02-30",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-inspect-filtered": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-25&month=08",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-year-2029": {
+      "url": "https://console.fenzit.com/admin/company/holidays/upload?year=2029",
+      "text": "Checking your access…",
+      "sw": 1256,
+      "iw": 1256,
+      "aside": false,
+      "dialogOpen": false,
+      "errorAlert": [],
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    }
+  },
+  "failed": {
+    "failed-calendar": {
+      "intercepted": 1,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays",
+        "text": "Checking your access…",
+        "buttons": []
+      },
+      "retryFound": false,
+      "afterText": "",
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=2026",
+            "status": 500
+          }
+        ]
+      }
+    },
+    "failed-schedule": {
+      "intercepted": 0,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+        "text": "Checking your access…",
+        "buttons": []
+      },
+      "retryFound": false,
+      "afterText": "",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "failed-upload": {
+      "intercepted": 0,
+      "failedText": {
+        "url": "https://console.fenzit.com/admin/company/holidays/upload",
+        "text": "Checking your access…",
+        "buttons": []
+      },
+      "retryFound": false,
+      "afterText": "",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    }
+  },
+  "roles": {
+    "owner": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "text": "Checking your access…",
+      "href": "/admin/company/holidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "admin": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "text": "Checking your access…",
+      "href": "/admin/company/holidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "viewer": {
+      "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nMy Details\nJobs\nSettings\nHelp & Support\nQA EMP Viewer\nTeam Member\nLog Out\n\nYou do not have permission to open that page.\nDismiss\n\nHello, QA EMP Viewer",
+      "href": "/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "employee": {
+      "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nMy Details\nJobs\nSettings\nHelp & Support\nTest Employee\nTeam Member\nLog Out\n\nYou do not have permission to open that page.\nDismiss\n\nHello, Test Employee",
+      "href": "/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "testtech": {
+      "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nMy Details\nJobs\nSettings\nHelp & Support\nTestTech\nTeam Member\nLog Out\n\nYou do not have permission to open that page.\nDismiss\n\nHello, TestTech",
+      "href": "/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "platform1": {
+      "url": "https://console.fenzit.com/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "text": "Skip to content\nFenzit\nPRO\nInspect Person\nAccount Details\nReports\nDelete Requests\nApp Settings\nSettings\nHelp & Support\nFenzit Staff\nLog Out\n\nThat page is for company admins.\nDismiss\n\nHello\n\nManage the entire system from one place.\n\nInspect Person\nView all details about a person in one place.\nAccount Details\nManage staff access and sign-in settings.\nReports\nReview job photos reported by users. You can hide or dismiss them.\nDelete Requests\nView requests from people who want their data deleted and check what action was taken.\nApp Settings\nManage app updates and support contact details.\nSettings\nHelp & Support\nAnswers to common questions and a direct line to the Fenzit team.\n\nYou cannot delete anything from this page.",
+      "href": "/admin?denied=%2Fadmin%2Fcompany%2Fholidays",
+      "session": "present",
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "bogus": {
+      "url": "https://console.fenzit.com/login",
+      "text": "Skip to main content\nLog in to Fenzit\nPhone or email\n\nUse the phone number or the email linked to your account.\n\nLogin",
+      "href": "/login",
+      "session": "absent",
+      "logs": {
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 401 ()"
+        ],
+        "pageErrors": [],
+        "responses": [
+          {
+            "url": "https://api.fenzit.com/api/v1/users/me",
+            "status": 401
+          }
+        ]
+      }
+    }
+  },
+  "modal": {
+    "add_single_office": {
+      "open": true,
+      "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nSunday\nFull Day Off\n\nFull day holiday for employees\n\nCancel\nSave Holiday",
+      "inputs": [
+        {
+          "type": "hidden",
+          "name": "intent",
+          "id": "",
+          "value": "create",
+          "required": false,
+          "maxLength": -1
+        },
+        {
+          "type": "text",
+          "name": "name",
+          "id": "",
+          "value": "",
+          "required": true,
+          "maxLength": 80
+        },
+        {
+          "type": "text",
+          "name": "description",
+          "id": "",
+          "value": "",
+          "required": false,
+          "maxLength": 280
+        },
+        {
+          "type": "date",
+          "name": "date",
+          "id": "",
+          "value": "2026-12-20",
+          "required": true,
+          "maxLength": -1
+        }
+      ],
+      "officePickerText": true,
+      "activeElement": "BUTTON:×"
+    },
+    "closed_after_cancel": true,
+    "logs": {
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "responses": []
+    }
+  },
+  "prints": {
+    "empty-calendar": {},
+    "empty-schedule": {},
+    "empty-upload": {},
+    "empty-calendar-print": {
+      "bytes": 276507
+    },
+    "empty-schedule-print": {
+      "bytes": 175419
+    },
+    "empty-upload-print": {
+      "bytes": 252631
+    }
+  },
+  "responsive": {
+    "calendar-360": {
+      "innerWidth": 360,
+      "scrollWidth": 360,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33
+        }
+      ],
+      "targetCount": 50,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "calendar-390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33
+        }
+      ],
+      "targetCount": 50,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "calendar-768": {
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "A",
+          "text": "See Full List →",
+          "w": 97,
+          "h": 24
+        }
+      ],
+      "targetCount": 50,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "calendar-1280": {
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "A",
+          "text": "2025",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "A",
+          "text": "2026Current",
+          "w": 138,
+          "h": 42
+        },
+        {
+          "tag": "A",
+          "text": "2027",
+          "w": 69,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Previous month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Today",
+          "w": 66,
+          "h": 33
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Next month",
+          "w": 31,
+          "h": 33
+        },
+        {
+          "tag": "A",
+          "text": "See Full List →",
+          "w": 97,
+          "h": 24
+        }
+      ],
+      "targetCount": 61,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-360": {
+      "innerWidth": 360,
+      "scrollWidth": 360,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30
+        }
+      ],
+      "targetCount": 27,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 39
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30
+        }
+      ],
+      "targetCount": 27,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-768": {
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30
+        }
+      ],
+      "targetCount": 27,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "schedule-1280": {
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Print",
+          "w": 75,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Export Calendar",
+          "w": 153,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "+ Add Holiday",
+          "w": 127,
+          "h": 41
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All Offices",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "TestOffice",
+          "w": 86,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "All",
+          "w": 41,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jan",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Feb",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Mar",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Apr",
+          "w": 47,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "May",
+          "w": 51,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jun",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Jul",
+          "w": 43,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Aug",
+          "w": 50,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Sep",
+          "w": 48,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Oct",
+          "w": 46,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Nov",
+          "w": 49,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Dec",
+          "w": 49,
+          "h": 30
+        }
+      ],
+      "targetCount": 38,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-360": {
+      "innerWidth": 360,
+      "scrollWidth": 360,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 262,
+          "h": 41
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "targetCount": 11,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-390": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "coarse": true,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 292,
+          "h": 41
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "targetCount": 11,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-768": {
+      "innerWidth": 768,
+      "scrollWidth": 768,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 152,
+          "h": 32
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 670,
+          "h": 41
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "targetCount": 11,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    },
+    "upload-1280": {
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "coarse": false,
+      "smallTargets": [
+        {
+          "tag": "A",
+          "text": "Fenzit home",
+          "w": 140,
+          "h": 30
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Collapse sidebar",
+          "w": 28,
+          "h": 28
+        },
+        {
+          "tag": "A",
+          "text": "Overview",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Customers",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Jobs",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Employees",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Leave",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Attendance",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Holidays",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Salary",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "A",
+          "text": "Help & Support",
+          "w": 231,
+          "h": 34
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Log Out",
+          "w": 231,
+          "h": 36
+        },
+        {
+          "tag": "A",
+          "text": "Workspace",
+          "w": 64,
+          "h": 24
+        },
+        {
+          "tag": "A",
+          "text": "Settings",
+          "w": 46,
+          "h": 24
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Download Excel Sheet",
+          "w": 279,
+          "h": 41
+        },
+        {
+          "tag": "INPUT",
+          "text": "",
+          "w": 1,
+          "h": 1
+        }
+      ],
+      "targetCount": 22,
+      "logs": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "responses": []
+      }
+    }
+  },
+  "a11y": {
+    "calendarAria": "- link \"Skip to content\":\n  - /url: \"#console-content\"\n- complementary \"Console sidebar\":\n  - link \"Fenzit home\":\n    - /url: /\n    - text: Fenzit PRO\n  - button \"Collapse sidebar\" [expanded]\n  - text: TestOwnerWorks\n  - navigation \"Console Menu\":\n    - link \"Overview\":\n      - /url: /admin/company\n    - paragraph: Business\n    - link \"Customers\":\n      - /url: /admin/company/customers\n    - link \"Jobs\":\n      - /url: /admin/company/jobs\n    - paragraph: Team\n    - link \"Employees\":\n      - /url: /admin/company/employees\n    - link \"Leave\":\n      - /url: /admin/company/leave\n    - link \"Attendance\":\n      - /url: /admin/company/attendance\n    - link \"Holidays\":\n      - /url: /admin/company/holidays\n    - paragraph: Payroll\n    - link \"Salary\":\n      - /url: /admin/company/payroll\n    - paragraph: Preferences\n    - link \"Settings\":\n      - /url: /admin/settings\n    - link \"Help & Support\":\n      - /url: /admin/help\n  - text: Test Admin Company Owner\n  - button \"Log Out\"\n- main:\n  - navigation \"Breadcrumb\":\n    - link \"Workspace\":\n      - /url: /admin\n    - link \"Settings\":\n      - /url: /admin/company\n    - text: Holidays & Time-off\n  - heading \"Hello, Test Admin\" [level=1]\n  - paragraph: Official holidays for all 1 office · TestOffice\n  - button \"+ Add Holiday\"\n  - navigation \"Page sections\":\n    - link \"Calendar\":\n      - /url: /admin/company/holidays\n    - link \"Full List\":\n      - /url: /admin/company/holidays/schedule\n    - link \"Bulk Upload\":\n      - /url: /admin/company/holidays/upload\n  - navigation \"Calendar year\":\n    - link \"2025\":\n      - /url: /admin/company/holidays?year=2025\n    - link \"2026 Current\":\n      - /url: /admin/company/holidays?year=2026\n    - link \"2027\":\n      - /url: /admin/company/holidays?year=2027\n  - heading \"December 2026\" [level=2]\n  - button \"Previous month\": ‹\n  - button \"Today\" [disabled]\n  - button \"Next month\": ›\n  - region \"Holiday calendar, December 2026\":\n    - text: SUN MON TUE WED THU FRI SAT\n    - button \"1\"\n    - button \"2\"\n    - button \"3\"\n    - button \"4\"\n    - button \"5\"\n    - button \"6\"\n    - button \"7\"\n    - button \"8\"\n    - button \"9\"\n    - button \"10\"\n    - button \"11\"\n    - button \"12\"\n    - button \"13\"\n    - button \"14\"\n    - button \"15\"\n    - button \"16\"\n    - button \"17\"\n    - button \"18\"\n    - button \"19\"\n    - button \"20\"\n    - button \"21\"\n    - button \"22\"\n    - button \"23\"\n    - button \"24\"\n    - button \"25\"\n    - button \"26\"\n    - button \"27\"\n    - button \"28\"\n    - button \"29\"\n    - button \"30\"\n    - button \"31\"\n  - text: ● Holiday (offices it covers are closed) All times in Indian Standard Time (IST)\n  - paragraph: TOTAL PAID HOLIDAYS 2026\n  - paragraph: 0 official holidays · all 1 office\n  - text: 0 Days Off\n  - paragraph: LONG WEEKEND BREAKS\n  - paragraph: Extended time off\n  - text: 3+ Day Breaks\n  - button \"How long weekends are calculated\": ⓘ How?\n  - heading \"0 Long Weekends in 2026\" [level=3]\n  - paragraph: A long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n  - paragraph: No long weekends this year.\n  - paragraph: \"★ Tip: great time for team vacation planning without affecting leave balance.\"\n  - heading \"Upcoming in 20260 Holidays\" [level=3]\n  - link \"See Full List →\":\n    - /url: /admin/company/holidays/schedule?year=2026\n  - paragraph: No upcoming holidays.\n  - heading \"Past Holidays This Year\" [level=3]\n  - text: 0 Passed\n  - paragraph: No past holidays this year.",
+    "calendarHeadings": [
+      {
+        "tag": "H1",
+        "level": null,
+        "text": "Hello, Test Admin"
+      },
+      {
+        "tag": "H2",
+        "level": null,
+        "text": "December 2026"
+      },
+      {
+        "tag": "H3",
+        "level": null,
+        "text": "0 Long Weekends in 2026"
+      },
+      {
+        "tag": "H3",
+        "level": null,
+        "text": "Upcoming in 20260 Holidays"
+      },
+      {
+        "tag": "H3",
+        "level": null,
+        "text": "Past Holidays This Year"
+      }
+    ],
+    "calendarPills": [
+      {
+        "tag": "A",
+        "text": "2025",
+        "ariaCurrent": null,
+        "ariaPressed": null,
+        "dataActive": true,
+        "cls": "_yearChip_vsiip_115"
+      },
+      {
+        "tag": "A",
+        "text": "2026Current",
+        "ariaCurrent": null,
+        "ariaPressed": null,
+        "dataActive": true,
+        "cls": "_yearChip_vsiip_115"
+      },
+      {
+        "tag": "A",
+        "text": "2027",
+        "ariaCurrent": null,
+        "ariaPressed": null,
+        "dataActive": true,
+        "cls": "_yearChip_vsiip_115"
+      }
+    ],
+    "scheduleAria": "- link \"Skip to content\":\n  - /url: \"#console-content\"\n- complementary \"Console sidebar\":\n  - link \"Fenzit home\":\n    - /url: /\n    - text: Fenzit PRO\n  - button \"Collapse sidebar\" [expanded]\n  - text: TestOwnerWorks\n  - navigation \"Console Menu\":\n    - link \"Overview\":\n      - /url: /admin/company\n    - paragraph: Business\n    - link \"Customers\":\n      - /url: /admin/company/customers\n    - link \"Jobs\":\n      - /url: /admin/company/jobs\n    - paragraph: Team\n    - link \"Employees\":\n      - /url: /admin/company/employees\n    - link \"Leave\":\n      - /url: /admin/company/leave\n    - link \"Attendance\":\n      - /url: /admin/company/attendance\n    - link \"Holidays\":\n      - /url: /admin/company/holidays\n    - paragraph: Payroll\n    - link \"Salary\":\n      - /url: /admin/company/payroll\n    - paragraph: Preferences\n    - link \"Settings\":\n      - /url: /admin/settings\n    - link \"Help & Support\":\n      - /url: /admin/help\n  - text: Test Admin Company Owner\n  - button \"Log Out\"\n- main:\n  - navigation \"Breadcrumb\":\n    - link \"Workspace\":\n      - /url: /admin\n    - link \"Settings\":\n      - /url: /admin/company\n    - text: Holidays & Time-off\n  - heading \"Hello, Test Admin\" [level=1]\n  - paragraph: Official holidays for all 1 office · TestOffice\n  - button \"Print\"\n  - button \"Export Calendar\"\n  - button \"+ Add Holiday\"\n  - navigation \"Page sections\":\n    - link \"Calendar\":\n      - /url: /admin/company/holidays\n    - link \"Full List\":\n      - /url: /admin/company/holidays/schedule\n    - link \"Bulk Upload\":\n      - /url: /admin/company/holidays/upload\n  - paragraph: TOTAL HOLIDAYS\n  - paragraph: \"0\"\n  - paragraph: 0 Days Off\n  - paragraph: INDIAN OFFICES\n  - paragraph: \"1\"\n  - paragraph: 2 Employees tracked\n  - paragraph: LONG WEEKEND BREAKS\n  - paragraph: \"0\"\n  - paragraph: 3+ day breaks\n  - text: Office\n  - button \"All Offices\"\n  - button \"TestOffice\"\n  - text: Month\n  - button \"All\"\n  - button \"Jan\"\n  - button \"Feb\"\n  - button \"Mar\"\n  - button \"Apr\"\n  - button \"May\"\n  - button \"Jun\"\n  - button \"Jul\"\n  - button \"Aug\"\n  - button \"Sep\"\n  - button \"Oct\"\n  - button \"Nov\"\n  - button \"Dec\"\n  - paragraph: No holidays match these filters. Clear the office or month filter, or add a holiday.\n  - heading \"Branch Office Coverage\" [level=2]\n  - paragraph: How many employees work at each office and which holidays apply to them.\n  - list:\n    - listitem:\n      - text: TestOffice\n      - img \"2 staff\"\n      - text: 2 staff",
+    "scheduleFilters": [
+      {
+        "text": "All Offices",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "TestOffice",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "All",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jan",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Feb",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Mar",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Apr",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "May",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jun",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Jul",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Aug",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Sep",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Oct",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Nov",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      },
+      {
+        "text": "Dec",
+        "ariaPressed": null,
+        "ariaCurrent": null,
+        "dataOn": true,
+        "cls": "_pill_jll4b_230"
+      }
+    ]
+  }
+}

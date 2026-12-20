@@ -1,0 +1,269 @@
+{
+  "created": [
+    {
+      "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+      "date": "2026-01-26",
+      "name": "QA HOLIDAY — Republic Day",
+      "description": "National holiday — flags and parade",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+      "date": "2026-09-05",
+      "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+      "date": "2026-11-15",
+      "name": "QA HOLIDAY — Diwali QA",
+      "description": "Festival of lights",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+      "date": "2026-12-10",
+      "name": "QA HOLIDAY — Training Day",
+      "description": "Annual learning day",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+      "date": "2026-12-16",
+      "name": "QA HOLIDAY — Founder's Day",
+      "description": "Company foundation celebration",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+      "date": "2026-12-17",
+      "name": "QA HOLIDAY — Team Offsite",
+      "description": "Annual team outing",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "579459c5-7539-4010-b2e0-4689c587c496",
+      "date": "2026-12-19",
+      "name": "QA HOLIDAY — Long Weekend Saturday",
+      "description": "Bridges Sunday and Monday weekly offs",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+      "date": "2026-12-20",
+      "name": "QA HOLIDAY — Today Celebration",
+      "description": "Today's holiday with approved leave overlap",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "ee734038-51fe-46d2-a43f-a9e31c8bab73",
+      "date": "2025-12-25",
+      "name": "QA HOLIDAY — Past Year Christmas",
+      "description": "Previous year holiday for year switching",
+      "scope": "all",
+      "officeIds": []
+    }
+  ],
+  "list": [
+    {
+      "id": "ee734038-51fe-46d2-a43f-a9e31c8bab73",
+      "date": "2025-12-25",
+      "name": "QA HOLIDAY — Past Year Christmas",
+      "description": "Previous year holiday for year switching",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+      "date": "2026-01-26",
+      "name": "QA HOLIDAY — Republic Day",
+      "description": "National holiday — flags and parade",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+      "date": "2026-09-05",
+      "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+      "date": "2026-11-15",
+      "name": "QA HOLIDAY — Diwali QA",
+      "description": "Festival of lights",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+      "date": "2026-12-10",
+      "name": "QA HOLIDAY — Training Day",
+      "description": "Annual learning day",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+      "date": "2026-12-16",
+      "name": "QA HOLIDAY — Founder's Day",
+      "description": "Company foundation celebration",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+      "date": "2026-12-17",
+      "name": "QA HOLIDAY — Team Offsite",
+      "description": "Annual team outing",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "579459c5-7539-4010-b2e0-4689c587c496",
+      "date": "2026-12-19",
+      "name": "QA HOLIDAY — Long Weekend Saturday",
+      "description": "Bridges Sunday and Monday weekly offs",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+      "date": "2026-12-20",
+      "name": "QA HOLIDAY — Today Celebration",
+      "description": "Today's holiday with approved leave overlap",
+      "scope": "all",
+      "officeIds": []
+    }
+  ],
+  "overview2026": {
+    "year": "2026",
+    "holidays": [
+      {
+        "id": "d9df75b4-60ca-411f-8ad5-e485f85439a5",
+        "date": "2026-01-26",
+        "name": "QA HOLIDAY — Republic Day",
+        "description": "National holiday — flags and parade",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 0
+      },
+      {
+        "id": "25234762-b29b-4426-98fe-a3bd9e3b9c32",
+        "date": "2026-09-05",
+        "name": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+        "description": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 0
+      },
+      {
+        "id": "d8ed73e9-0104-40bd-ab7b-49a35deac37a",
+        "date": "2026-11-15",
+        "name": "QA HOLIDAY — Diwali QA",
+        "description": "Festival of lights",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      },
+      {
+        "id": "3f37d003-e374-4955-88f6-7a360780eebd",
+        "date": "2026-12-10",
+        "name": "QA HOLIDAY — Training Day",
+        "description": "Annual learning day",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      },
+      {
+        "id": "51aa256d-f595-4ff4-8048-72386feecf6a",
+        "date": "2026-12-16",
+        "name": "QA HOLIDAY — Founder's Day",
+        "description": "Company foundation celebration",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      },
+      {
+        "id": "1f8d0925-600e-42b3-8886-9327aac85d7f",
+        "date": "2026-12-17",
+        "name": "QA HOLIDAY — Team Offsite",
+        "description": "Annual team outing",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      },
+      {
+        "id": "579459c5-7539-4010-b2e0-4689c587c496",
+        "date": "2026-12-19",
+        "name": "QA HOLIDAY — Long Weekend Saturday",
+        "description": "Bridges Sunday and Monday weekly offs",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      },
+      {
+        "id": "41497ae2-47db-4cff-8b73-fe71fe745165",
+        "date": "2026-12-20",
+        "name": "QA HOLIDAY — Today Celebration",
+        "description": "Today's holiday with approved leave overlap",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 2
+      }
+    ],
+    "offices": [
+      {
+        "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+        "name": "TestOffice",
+        "staffCount": 2
+      }
+    ],
+    "unassignedCount": 0,
+    "weeklyOffDefaults": [
+      {
+        "valid": "[2026-10-21,)",
+        "days": [
+          1,
+          7
+        ]
+      }
+    ]
+  },
+  "overview2025": {
+    "year": "2025",
+    "holidays": [
+      {
+        "id": "ee734038-51fe-46d2-a43f-a9e31c8bab73",
+        "date": "2025-12-25",
+        "name": "QA HOLIDAY — Past Year Christmas",
+        "description": "Previous year holiday for year switching",
+        "scope": "all",
+        "officeIds": [],
+        "employeesOff": 0
+      }
+    ],
+    "offices": [
+      {
+        "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+        "name": "TestOffice",
+        "staffCount": 2
+      }
+    ],
+    "unassignedCount": 0,
+    "weeklyOffDefaults": []
+  },
+  "longName": "QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "longDesc": "This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th"
+}

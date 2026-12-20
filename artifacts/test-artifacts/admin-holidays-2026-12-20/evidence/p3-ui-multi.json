@@ -1,0 +1,425 @@
+{
+  "capturedAt": "2026-12-20T07:52:23.100Z",
+  "calendar": {
+    "initialText": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n● QA HOLIDAY — Training Day\n11\n12\n13\n14\n● QA HOLIDAY — Future to past 0321\n15\n16\n● QA HOLIDAY — Founder's Day\n17\n● QA HOLIDAY — Team Offsite\n18\n● QA HOLIDAY — Scoped TestOffice\n19\n● QA HOLIDAY — Long Weekend Saturday\n20\n● QA HOLIDAY — Today Celebration\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n10 official holidays · across 2 offices — some holidays are office-specific\n\n10 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n1 Long Weekend in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\n● QA HOLIDAY — Founder's Day + QA HOLIDAY — Team Offsite + QA HOLIDAY — Scoped TestOffice + QA HOLIDAY — Long Weekend Saturday + QA HOLIDAY — Today Celebration · Wed, Dec 16 – Dec 21\n6 Days Off\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\n UPCOMING HOLIDAY\n\nQA HOLIDAY — Today Celebration\n\nSunday, 20 Dec 2026\n\nIN\n0\nDAYS\nUpcoming in 20261 Holiday\nSee Full List →\nDEC\n20\nQA HOLIDAY — Today Celebration\nSunday · 2 get the day off\nAll Offices\nEdit\nPast Holidays This Year\n9 Passed\n✓\n19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday\n✓\n18 Dec 2026 ",
+    "year2027": {
+      "url": "https://console.fenzit.com/admin/company/holidays?year=2027",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2026\nCurrent\n2027\n2028\nDecember 2027\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2027\n\n6 official holidays · across 2 offices — some holidays are office-specific\n\n6 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n2 Long Weekends in 2027\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\n● QA HOLIDAY — Future O2 0316 + QA HOLIDAY — Future all 0317 renamed + QA HOLIDAY — Future applicability change 0318 · Sun, Mar 14 – Mar 18\n5 Days Off\n● QA HOLIDAY — Future date move 0319 + QA HOLIDAY — Past then future 1213 · Sat, Mar 20 – Mar 22\n3 Days Off\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\n UPCOMING HOLIDAY\n\nQA HOLIDAY — Future O2 0316\n\nTuesday, 16 Mar 2027\n\nIN\n86\nDAYS\nUpcoming in 20276 Holidays\nSee Full List →\nMAR\n16\nQA HOLIDAY — Future O2 0316\nTuesday · 1 get the day off\nQA HOLIDAY — Office 2\nEdit\nMAR\n17\nQA HOLIDAY — Future all 0317 renamed\nWednesday · 2 get the day off\nAll Offices\nEdit\nMAR\n18\nQA HOLIDAY — Future applicability change 0318\nThursday · 2 get the day off\nTestOffice, QA HOLIDAY — Office 2\nEdit\nMAR\n20\nQA HOLIDAY — Future date move 0319\nSaturday · 2 get the day off\nAll Offices\nEdit\nPast Holidays This Year\n0 Passed\n\nNo past holidays this year.",
+      "rows": [],
+      "dialogs": [],
+      "inspector": []
+    }
+  },
+  "schedule": {
+    "initial": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n11\n\n11 Days Off\n\nINDIAN OFFICES\n\n2\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nQA HOLIDAY — Office 2\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDATE\tHOLIDAY\tDAY\tDURATION\tOFFICES\t\nEDIT\n\nJANUARY 2026\n\n26\nJAN\n\t\nQA HOLIDAY — Republic Day\nNational holiday — flags and parade\n\tMonday\tFull Day\tAll Offices\t\nSEPTEMBER 2026\n\n05\nSEP\n\t\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\tSaturday\tFull Day\tAll Offices\t\nNOVEMBER 2026\n\n15\nNOV\n\t\nQA HOLIDAY — Diwali QA\nFestival of lights\n\tSunday\tFull Day\tAll Offices\t\nDECEMBER 2026\n\n10\nDEC\n\t\nQA HOLIDAY — Training Day\nAnnual learning day\n\tThursday\tFull Day\tAll Offices\t\n\n14\nDEC\n\t\nQA HOLIDAY — Future to past 0321\n\tMonday\tFull Day\tAll Offices\t\n\n15\nDEC\n\t\nQA HOLIDAY — UI Office2 Scoped Edited\nScoped edit works\n\tTuesday\tFull Day\tQA HOLIDAY — Office 2\t\n\n16\nDEC\n\t\nQA HOLIDAY — Founder's Day\nCompany foundation celebration\n\tWednesday\tFull Day\tAll Offices\t\n\n17\nDEC\n\t\nQA HOLIDAY — Team Offsite\nAnnual team outing\n\tThursday\tFull Day\tAll Offices\t\n\n18\nDEC\n\t\nQA HOLIDAY — Scoped TestOffice\nCloses TestOffice only\n\tFriday\tFull Day\tTestOffice\t\n\n19\nDEC\n\t\nQA HOLIDAY — Long Weekend Saturday\nBridges Sunday and Monday weekly offs\n\tSaturday\tFull Day\tAll Offices\t\n\n20\nDEC\n\t\nQA HOLIDAY — Today Celebration\nToday's holiday with approved leave overlap\n\tSunday\tFull Day\tAll Offices\t\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragi",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "dialogs": [],
+      "inspector": []
+    },
+    "coverage": {
+      "text": "Branch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff",
+      "bars": [
+        {
+          "aria": "1 staff",
+          "style": null
+        },
+        {
+          "aria": "1 staff",
+          "style": null
+        }
+      ]
+    },
+    "filterO2": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\nLoading…",
+      "rows": [],
+      "dialogs": [],
+      "inspector": []
+    },
+    "filterO1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?office=e13270b8-54b6-4604-9a47-0c782ca9e808",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\nLoading…",
+      "rows": [],
+      "dialogs": [],
+      "inspector": []
+    },
+    "inspectorScopedO1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-18",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n11\n\n11 Days Off\n\nINDIAN OFFICES\n\n2\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nQA HOLIDAY — Office 2\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDATE\tHOLIDAY\tDAY\tDURATION\tOFFICES\t\nEDIT\n\nJANUARY 2026\n\n26\nJAN\n\t\nQA HOLIDAY — Republic Day\nNational holiday — flags and parade\n\tMonday\tFull Day\tAll Offices\t\nSEPTEMBER 2026\n\n05\nSEP\n\t\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\tSaturday\tFull Day\tAll Offices\t\nNOVEMBER 2026\n\n15\nNOV\n\t\nQA HOLIDAY — Diwali QA\nFestival of lights\n\tSunday\tFull Day\tAll Offices\t\nDECEMBER 2026\n\n10\nDEC\n\t\nQA HOLIDAY — Training Day\nAnnual learning day\n\tThursday\tFull Day\tAll Offices\t\n\n14\nDEC\n\t\nQA HOLIDAY — Future to past 0321\n\tMonday\tFull Day\tAll Offices\t\n\n15\nDEC\n\t\nQA HOLIDAY — UI Office2 Scoped Edited\nScoped edit works\n\tTuesday\tFull Day\tQA HOLIDAY — Office 2\t\n\n16\nDEC\n\t\nQA HOLIDAY — Founder's Day\nCompany foundation celebration\n\tWednesday\tFull Day\tAll Offices\t\n\n17\nDEC\n\t\nQA HOLIDAY — Team Offsite\nAnnual team outing\n\tThursday\tFull Day\tAll Offices\t\n\n18\nDEC\n\t\nQA HOLIDAY — Scoped TestOffice\nCloses TestOffice only\n\tFriday\tFull Day\tTestOffice\t\n\n19\nDEC\n\t\nQA HOLIDAY — Long Weekend Saturday\nBridges Sunday and Monday weekly offs\n\tSaturday\tFull Day\tAll Offices\t\n\n20\nDEC\n\t\nQA HOLIDAY — Today Celebration\nToday's holiday with approved leave overlap\n\tSunday\tFull Day\tAll Offices\t\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff\n\n● Official Holiday\n\n Edit\n×\nFriday, 18 Dec 2026\n\n● QA HOLIDAY — Scoped TestOffice\nDay off for testoffice\n\nQA HOLIDAY — Scoped TestOffice\n● Holiday\n\nCloses TestOffice only\n\n Paid holiday — TestOffice\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n TestOffice (2 staff)\nNEXT UPCOMING HOLIDAY\n19\nQA HOLIDAY — Long Weekend Saturday Saturday, Dec · Holiday\n Delete Holiday\n Edit Holiday Details",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragi",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "dialogs": [],
+      "inspector": [
+        "● Official Holiday\n\n Edit\n×\nFriday, 18 Dec 2026\n\n● QA HOLIDAY — Scoped TestOffice\nDay off for testoffice\n\nQA HOLIDAY — Scoped TestOffice\n● Holiday\n\nCloses TestOffice only\n\n Paid holiday — TestOffice\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n TestOffice (2 staff)\nNEXT UPCOMING HOLIDAY\n19\nQA HOLIDAY — Long Weekend Saturday Saturday, Dec · Holiday\n Delete Holiday\n Edit Holiday Details"
+      ]
+    },
+    "inspectorScopedO2": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-15",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n11\n\n11 Days Off\n\nINDIAN OFFICES\n\n2\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nQA HOLIDAY — Office 2\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDATE\tHOLIDAY\tDAY\tDURATION\tOFFICES\t\nEDIT\n\nJANUARY 2026\n\n26\nJAN\n\t\nQA HOLIDAY — Republic Day\nNational holiday — flags and parade\n\tMonday\tFull Day\tAll Offices\t\nSEPTEMBER 2026\n\n05\nSEP\n\t\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\tSaturday\tFull Day\tAll Offices\t\nNOVEMBER 2026\n\n15\nNOV\n\t\nQA HOLIDAY — Diwali QA\nFestival of lights\n\tSunday\tFull Day\tAll Offices\t\nDECEMBER 2026\n\n10\nDEC\n\t\nQA HOLIDAY — Training Day\nAnnual learning day\n\tThursday\tFull Day\tAll Offices\t\n\n14\nDEC\n\t\nQA HOLIDAY — Future to past 0321\n\tMonday\tFull Day\tAll Offices\t\n\n15\nDEC\n\t\nQA HOLIDAY — UI Office2 Scoped Edited\nScoped edit works\n\tTuesday\tFull Day\tQA HOLIDAY — Office 2\t\n\n16\nDEC\n\t\nQA HOLIDAY — Founder's Day\nCompany foundation celebration\n\tWednesday\tFull Day\tAll Offices\t\n\n17\nDEC\n\t\nQA HOLIDAY — Team Offsite\nAnnual team outing\n\tThursday\tFull Day\tAll Offices\t\n\n18\nDEC\n\t\nQA HOLIDAY — Scoped TestOffice\nCloses TestOffice only\n\tFriday\tFull Day\tTestOffice\t\n\n19\nDEC\n\t\nQA HOLIDAY — Long Weekend Saturday\nBridges Sunday and Monday weekly offs\n\tSaturday\tFull Day\tAll Offices\t\n\n20\nDEC\n\t\nQA HOLIDAY — Today Celebration\nToday's holiday with approved leave overlap\n\tSunday\tFull Day\tAll Offices\t\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff\n\n● Official Holiday\n\n Edit\n×\nTuesday, 15 Dec 2026\n\n● QA HOLIDAY — UI Office2 Scoped Edited\nDay off for qa holiday — office 2\n\nQA HOLIDAY — UI Office2 Scoped Edited\n● Holiday\n\nScoped edit works\n\n Paid holiday — QA HOLIDAY — Office 2\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n QA HOLIDAY — Office 2 (0 staff)\nNEXT UPCOMING HOLIDAY\n16\nQA HOLIDAY — Founder's Day Wednesday, Dec · Holiday\n Delete Holiday\n Edit Holiday Details",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragi",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "dialogs": [],
+      "inspector": [
+        "● Official Holiday\n\n Edit\n×\nTuesday, 15 Dec 2026\n\n● QA HOLIDAY — UI Office2 Scoped Edited\nDay off for qa holiday — office 2\n\nQA HOLIDAY — UI Office2 Scoped Edited\n● Holiday\n\nScoped edit works\n\n Paid holiday — QA HOLIDAY — Office 2\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n QA HOLIDAY — Office 2 (0 staff)\nNEXT UPCOMING HOLIDAY\n16\nQA HOLIDAY — Founder's Day Wednesday, Dec · Holiday\n Delete Holiday\n Edit Holiday Details"
+      ]
+    },
+    "inspectorAll": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?inspect=2026-12-20",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n11\n\n11 Days Off\n\nINDIAN OFFICES\n\n2\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n0\n\n3+ day breaks\n\nOFFICE\nAll Offices\nQA HOLIDAY — Office 2\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDATE\tHOLIDAY\tDAY\tDURATION\tOFFICES\t\nEDIT\n\nJANUARY 2026\n\n26\nJAN\n\t\nQA HOLIDAY — Republic Day\nNational holiday — flags and parade\n\tMonday\tFull Day\tAll Offices\t\nSEPTEMBER 2026\n\n05\nSEP\n\t\nQA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nThis is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\n\tSaturday\tFull Day\tAll Offices\t\nNOVEMBER 2026\n\n15\nNOV\n\t\nQA HOLIDAY — Diwali QA\nFestival of lights\n\tSunday\tFull Day\tAll Offices\t\nDECEMBER 2026\n\n10\nDEC\n\t\nQA HOLIDAY — Training Day\nAnnual learning day\n\tThursday\tFull Day\tAll Offices\t\n\n14\nDEC\n\t\nQA HOLIDAY — Future to past 0321\n\tMonday\tFull Day\tAll Offices\t\n\n15\nDEC\n\t\nQA HOLIDAY — UI Office2 Scoped Edited\nScoped edit works\n\tTuesday\tFull Day\tQA HOLIDAY — Office 2\t\n\n16\nDEC\n\t\nQA HOLIDAY — Founder's Day\nCompany foundation celebration\n\tWednesday\tFull Day\tAll Offices\t\n\n17\nDEC\n\t\nQA HOLIDAY — Team Offsite\nAnnual team outing\n\tThursday\tFull Day\tAll Offices\t\n\n18\nDEC\n\t\nQA HOLIDAY — Scoped TestOffice\nCloses TestOffice only\n\tFriday\tFull Day\tTestOffice\t\n\n19\nDEC\n\t\nQA HOLIDAY — Long Weekend Saturday\nBridges Sunday and Monday weekly offs\n\tSaturday\tFull Day\tAll Offices\t\n\n20\nDEC\n\t\nQA HOLIDAY — Today Celebration\nToday's holiday with approved leave overlap\n\tSunday\tFull Day\tAll Offices\t\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff\n\n● Official Holiday\n\n Edit\n×\nSunday, 20 Dec 2026\n\n● QA HOLIDAY — Today Celebration\nDay off for all offices\n\nQA HOLIDAY — Today Celebration\n● Holiday\n\nToday's holiday with approved leave overlap\n\n Paid holiday — All Offices\n\nTeam Attendance & Leave\n\n1 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n QA HOLIDAY — Office 2 (1 staff)\n TestOffice (1 staff)\n Delete Holiday\n Edit Holiday Details",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragi",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "dialogs": [],
+      "inspector": [
+        "● Official Holiday\n\n Edit\n×\nSunday, 20 Dec 2026\n\n● QA HOLIDAY — Today Celebration\nDay off for all offices\n\nQA HOLIDAY — Today Celebration\n● Holiday\n\nToday's holiday with approved leave overlap\n\n Paid holiday — All Offices\n\nTeam Attendance & Leave\n\n1 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n QA HOLIDAY — Office 2 (1 staff)\n TestOffice (1 staff)\n Delete Holiday\n Edit Holiday Details"
+      ]
+    }
+  },
+  "schedule2027": {
+    "initial": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n\nTOTAL HOLIDAYS\n\n6\n\n6 Days Off\n\nINDIAN OFFICES\n\n2\n\n2 Employees tracked\n\nLONG WEEKEND BREAKS\n\n2\n\n3+ day breaks\n\nOFFICE\nAll Offices\nQA HOLIDAY — Office 2\nTestOffice\nMONTH\nAll\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDATE\tHOLIDAY\tDAY\tDURATION\tOFFICES\t\nEDIT\n\nMARCH 2027\n\n16\nMAR\n\t\nQA HOLIDAY — Future O2 0316\nO2 only\n\tTuesday\tFull Day\tQA HOLIDAY — Office 2\t\n\n17\nMAR\n\t\nQA HOLIDAY — Future all 0317 renamed\nRenamed only\n\tWednesday\tFull Day\tAll Offices\t\n\n18\nMAR\n\t\nQA HOLIDAY — Future applicability change 0318\n\tThursday\tFull Day\tTestOffice, QA HOLIDAY — Office 2\t\n\n20\nMAR\n\t\nQA HOLIDAY — Future date move 0319\n\tSaturday\tFull Day\tAll Offices\t\n\n22\nMAR\n\t\nQA HOLIDAY — Past then future 1213\n\tMonday\tFull Day\tAll Offices\t\n\n24\nMAR\n\t\nQA HOLIDAY — Future O1 to all 0324\n\tWednesday\tFull Day\tAll Offices\t\nBranch Office Coverage\n\nHow many employees work at each office and which holidays apply to them.\n\nQA HOLIDAY — Office 2\n1 staff\nTestOffice\n1 staff",
+      "rows": [
+        "16 MAR QA HOLIDAY — Future O2 0316 O2 only Tuesday Full Day QA HOLIDAY — Office 2",
+        "17 MAR QA HOLIDAY — Future all 0317 renamed Renamed only Wednesday Full Day All Offices",
+        "18 MAR QA HOLIDAY — Future applicability change 0318 Thursday Full Day TestOffice, QA HOLIDAY — Office 2",
+        "20 MAR QA HOLIDAY — Future date move 0319 Saturday Full Day All Offices",
+        "22 MAR QA HOLIDAY — Past then future 1213 Monday Full Day All Offices",
+        "24 MAR QA HOLIDAY — Future O1 to all 0324 Wednesday Full Day All Offices"
+      ],
+      "dialogs": [],
+      "inspector": []
+    },
+    "filterO1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\nLoading…",
+      "rows": [],
+      "dialogs": [],
+      "inspector": []
+    },
+    "filterO2": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027&office=a2021b0d-b3ce-4098-bd90-443547f75c6e",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n Print\n Export Calendar\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\nLoading…",
+      "rows": [],
+      "dialogs": [],
+      "inspector": []
+    }
+  },
+  "modal": {
+    "open": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 2 offices · QA HOLIDAY — Office 2 & TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n● QA HOLIDAY — Training Day\n11\n12\n13\n14\n● QA HOLIDAY — Future to past 0321\n15\n16\n● QA HOLIDAY — Founder's Day\n17\n● QA HOLIDAY — Team Offsite\n18\n● QA HOLIDAY — Scoped TestOffice\n19\n● QA HOLIDAY — Long Weekend Saturday\n20\n● QA HOLIDAY — Today Celebration\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n10 official holidays · across 2 offices — some holidays are office-specific\n\n10 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n1 Long Weekend in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\n● QA HOLIDAY — Founder's Day + QA HOLIDAY — Team Offsite + QA HOLIDAY — Scoped TestOffice + QA HOLIDAY — Long Weekend Saturday + QA HOLIDAY — Today Celebration · Wed, Dec 16 – Dec 21\n6 Days Off\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\n UPCOMING HOLIDAY\n\nQA HOLIDAY — Today Celebration\n\nSunday, 20 Dec 2026\n\nIN\n0\nDAYS\nUpcoming in 20261 Holiday\nSee Full List →\nDEC\n20\nQA HOLIDAY — Today Celebration\nSunday · 2 get the day off\nAll Offices\nEdit\nPast Holidays This Year\n9 Passed\n✓\n19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday\n✓\n18 Dec 2026 · QA HOLIDAY — Scoped TestOffice\n✓\n17 Dec 2026 · QA HOLIDAY — Team Offsite\n✓\n16 Dec 2026 · QA HOLIDAY — Founder's Day\n✓\n14 Dec 2026 · QA HOLIDAY — Future to past 0321\n✓\n10 Dec 2026 · QA HOLIDAY — Training Day\n✓\n15 Nov 2026 · QA HOLIDAY — Diwali QA\n✓\n05 Sep 2026 · QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n✓\n26 Jan 2026 · QA HOLIDAY — Republic Day\nAdd New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nSunday\nFull Day Off\n\nFull day holiday for employees\n\nWhich Offices Does This Apply To? *\n\nEvery office closes\n\n All Offices\n QA HOLIDAY — Office 2\n TestOffice\nCancel\nSave Holiday",
+      "rows": [],
+      "dialogs": [
+        {
+          "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nSunday\nFull Day Off\n\nFull day holiday for employees\n\nWhich Offices Does This Apply To? *\n\nEvery office closes\n\n All Offices\n QA HOLIDAY — Office 2\n TestOffice\nCancel\nSave Holiday",
+          "buttons": [
+            {
+              "text": "Close",
+              "dataOn": null,
+              "ariaPressed": null
+            },
+            {
+              "text": "All Offices",
+              "dataOn": "true",
+              "ariaPressed": null
+            },
+            {
+              "text": "QA HOLIDAY — Office 2",
+              "dataOn": "false",
+              "ariaPressed": null
+            },
+            {
+              "text": "TestOffice",
+              "dataOn": "false",
+              "ariaPressed": null
+            },
+            {
+              "text": "Cancel",
+              "dataOn": null,
+              "ariaPressed": null
+            },
+            {
+              "text": "Save Holiday",
+              "dataOn": null,
+              "ariaPressed": null
+            }
+          ],
+          "inputs": [
+            {
+              "type": "hidden",
+              "name": "intent",
+              "value": "create"
+            },
+            {
+              "type": "text",
+              "name": "name",
+              "value": ""
+            },
+            {
+              "type": "text",
+              "name": "description",
+              "value": ""
+            },
+            {
+              "type": "date",
+              "name": "date",
+              "value": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "inspector": []
+    },
+    "afterPickO2": {
+      "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nSunday\nFull Day Off\n\nFull day holiday for employees\n\nWhich Offices Does This Apply To? *\n\n1 office selected\n\n All Offices\n QA HOLIDAY — Office 2 ✓\n TestOffice\nCancel\nSave Holiday",
+      "officeInputs": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ],
+      "buttons": [
+        {
+          "text": "×",
+          "dataOn": null,
+          "ariaPressed": null
+        },
+        {
+          "text": "All Offices",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2 ✓",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Cancel",
+          "dataOn": null,
+          "ariaPressed": null
+        },
+        {
+          "text": "Save Holiday",
+          "dataOn": null,
+          "ariaPressed": null
+        }
+      ]
+    },
+    "afterPickBoth": {
+      "officeInputs": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808",
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+      ],
+      "meta": []
+    },
+    "afterAll": {
+      "officeInputs": [],
+      "buttons": [
+        {
+          "text": "×",
+          "dataOn": null
+        },
+        {
+          "text": "All Offices",
+          "dataOn": "true"
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false"
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false"
+        },
+        {
+          "text": "Cancel",
+          "dataOn": null
+        },
+        {
+          "text": "Save Holiday",
+          "dataOn": null
+        }
+      ]
+    },
+    "beforeCreate": {
+      "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nTuesday\nFull Day Off\n\nFull day holiday for employees\n\nWhich Offices Does This Apply To? *\n\n1 office selected\n\n All Offices\n QA HOLIDAY — Office 2 ✓\n TestOffice\nCancel\nSave Holiday",
+      "officeInputs": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ]
+    },
+    "created": {
+      "id": "1881e298-83dc-44a1-a040-235073fca4fb",
+      "date": "2026-12-15",
+      "name": "QA HOLIDAY — UI Office2 Scoped",
+      "description": "Created with QA Office 2 chip",
+      "scope": "offices",
+      "officeIds": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ]
+    },
+    "editOpen": {
+      "text": "Edit Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nTuesday\nFull Day Off\n\nFull day holiday for employees\n\nWhich Offices Does This Apply To? *\n\n1 office selected\n\n All Offices\n QA HOLIDAY — Office 2 ✓\n TestOffice\nCancel\nSave Changes",
+      "officeInputs": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ],
+      "inputs": [
+        {
+          "name": "name",
+          "value": "QA HOLIDAY — UI Office2 Scoped"
+        },
+        {
+          "name": "description",
+          "value": "Created with QA Office 2 chip"
+        },
+        {
+          "name": "date",
+          "value": "2026-12-15"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "×",
+          "dataOn": null
+        },
+        {
+          "text": "All Offices",
+          "dataOn": "false"
+        },
+        {
+          "text": "QA HOLIDAY — Office 2 ✓",
+          "dataOn": "true"
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false"
+        },
+        {
+          "text": "Cancel",
+          "dataOn": null
+        },
+        {
+          "text": "Save Changes",
+          "dataOn": null
+        }
+      ]
+    },
+    "edited": {
+      "id": "1881e298-83dc-44a1-a040-235073fca4fb",
+      "date": "2026-12-15",
+      "name": "QA HOLIDAY — UI Office2 Scoped Edited",
+      "description": "Scoped edit works",
+      "scope": "offices",
+      "officeIds": [
+        "e13270b8-54b6-4604-9a47-0c782ca9e808"
+      ]
+    },
+    "editDialogClosed": true
+  },
+  "network": [
+    {
+      "phase": "req",
+      "method": "POST",
+      "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+      "body": "{\"date\":\"2026-12-15\",\"name\":\"QA HOLIDAY — UI Office2 Scoped\",\"description\":\"Created with QA Office 2 chip\",\"officeIds\":[\"e13270b8-54b6-4604-9a47-0c782ca9e808\"],\"scope\":\"offices\"}"
+    },
+    {
+      "phase": "res",
+      "method": "POST",
+      "status": 201,
+      "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+      "body": {
+        "id": "1881e298-83dc-44a1-a040-235073fca4fb",
+        "date": "2026-12-15",
+        "name": "QA HOLIDAY — UI Office2 Scoped",
+        "description": "Created with QA Office 2 chip",
+        "scope": "offices",
+        "officeIds": [
+          "e13270b8-54b6-4604-9a47-0c782ca9e808"
+        ]
+      }
+    },
+    {
+      "phase": "req",
+      "method": "PATCH",
+      "url": "https://api.fenzit.com/api/v1/attendance/holidays/1881e298-83dc-44a1-a040-235073fca4fb",
+      "body": "{\"date\":\"2026-12-15\",\"name\":\"QA HOLIDAY — UI Office2 Scoped Edited\",\"description\":\"Scoped edit works\",\"officeIds\":[\"e13270b8-54b6-4604-9a47-0c782ca9e808\"],\"scope\":\"offices\"}"
+    },
+    {
+      "phase": "res",
+      "method": "PATCH",
+      "status": 200,
+      "url": "https://api.fenzit.com/api/v1/attendance/holidays/1881e298-83dc-44a1-a040-235073fca4fb",
+      "body": {
+        "id": "1881e298-83dc-44a1-a040-235073fca4fb",
+        "date": "2026-12-15",
+        "name": "QA HOLIDAY — UI Office2 Scoped Edited",
+        "description": "Scoped edit works",
+        "scope": "offices",
+        "officeIds": [
+          "e13270b8-54b6-4604-9a47-0c782ca9e808"
+        ]
+      }
+    }
+  ],
+  "logs": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [
+      {
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays/overview?year=2026",
+        "err": "net::ERR_ABORTED"
+      }
+    ],
+    "responses": []
+  }
+}

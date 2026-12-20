@@ -1,0 +1,1948 @@
+{
+  "capturedAt": "2026-12-20T07:15:28.950Z",
+  "workbooks": [],
+  "cases": {
+    "template_empty": {
+      "status": 200,
+      "ct": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "cd": "attachment; filename=\"fenzit-holidays-template.xlsx\"",
+      "bytes": 10469,
+      "sha256": "12db6af88c80775edea7b7797b7ab0287a2b473090ea55c036f52dfca92581d2",
+      "workbook": {
+        "sheets": [
+          "Holidays",
+          "Reference"
+        ],
+        "data": {
+          "Holidays": [
+            [
+              "Date",
+              "Holiday Name",
+              "Description (optional)",
+              "Offices (optional)",
+              null,
+              "Generated on 2026-12-20"
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          "Reference": [
+            [
+              "Your offices — copy the exact name into the Holidays sheet when a holiday closes only some offices:"
+            ],
+            [
+              null
+            ],
+            [
+              "TestOffice"
+            ],
+            [
+              null
+            ],
+            [
+              null
+            ],
+            [
+              "Rules: Dates as 2026-08-15. Holiday Name required (up to 80 letters). Description optional (up to 280). Leave Offices blank for every office."
+            ],
+            [
+              "Pre-filled rows are your calendar: leave them as they are and the upload skips them; change a name, description, or offices and that holiday is updated. Add new holidays below. Every row is checked first: if any row is wrong, nothing changes and you get the exact rows back to fix."
+            ]
+          ]
+        }
+      }
+    },
+    "02-clean-create": {
+      "workbook": {
+        "Holidays": [
+          [
+            "Date",
+            "Holiday Name",
+            "Description (optional)",
+            "Offices (optional)"
+          ],
+          [
+            "2025-04-01",
+            "QA HOLIDAY — Bulk all",
+            null,
+            null
+          ],
+          [
+            "2025-04-02",
+            "QA HOLIDAY — Bulk TestOffice",
+            "bulk desc",
+            "TestOffice"
+          ],
+          [
+            "2025-04-03",
+            "QA HOLIDAY — Bulk case/dup",
+            null,
+            "testoffice; TESTOffice"
+          ],
+          [
+            "2025-04-04",
+            "QA HOLIDAY — Bulk ALL OFFICES",
+            null,
+            "ALL OFFICES"
+          ],
+          [
+            "2025-04-05",
+            "QA HOLIDAY — Bulk comma mixed",
+            null,
+            "testoffice, TestOffice"
+          ]
+        ]
+      },
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "body": {
+        "created": 5,
+        "updated": 0,
+        "skipped": 0,
+        "holidays": [
+          {
+            "id": "52cf2cb5-db70-4429-be5b-ceca57c43a56",
+            "date": "2025-04-01",
+            "name": "QA HOLIDAY — Bulk all",
+            "description": null,
+            "scope": "all",
+            "officeIds": []
+          },
+          {
+            "id": "a62d66ec-9514-40d1-8a1e-93b183a1d96d",
+            "date": "2025-04-02",
+            "name": "QA HOLIDAY — Bulk TestOffice",
+            "description": "bulk desc",
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ]
+          },
+          {
+            "id": "68b5889a-26a5-44bf-ba12-88eaf2799a1d",
+            "date": "2025-04-03",
+            "name": "QA HOLIDAY — Bulk case/dup",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ]
+          },
+          {
+            "id": "02a3fe9b-d69f-4b89-a561-ecb03aa8c973",
+            "date": "2025-04-04",
+            "name": "QA HOLIDAY — Bulk ALL OFFICES",
+            "description": null,
+            "scope": "all",
+            "officeIds": []
+          },
+          {
+            "id": "c946d8ae-a2c8-4e04-8284-b867d8840c1b",
+            "date": "2025-04-05",
+            "name": "QA HOLIDAY — Bulk comma mixed",
+            "description": null,
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ]
+          }
+        ],
+        "updates": []
+      }
+    },
+    "template_populated": {
+      "status": 200,
+      "bytes": 10637,
+      "sha256": "e25a4b3f72fc7c2bb73dae6f41e8194fdb47a5893bdec452b746f81b3c5f8649",
+      "workbook": {
+        "sheets": [
+          "Holidays",
+          "Reference"
+        ],
+        "data": {
+          "Holidays": [
+            [
+              "Date",
+              "Holiday Name",
+              "Description (optional)",
+              "Offices (optional)",
+              null,
+              "Generated on 2026-12-20"
+            ],
+            [
+              "2025-04-01",
+              "QA HOLIDAY — Bulk all",
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2025-04-02",
+              "QA HOLIDAY — Bulk TestOffice",
+              "bulk desc",
+              "TestOffice",
+              null,
+              null
+            ],
+            [
+              "2025-04-03",
+              "QA HOLIDAY — Bulk case/dup",
+              null,
+              "TestOffice",
+              null,
+              null
+            ],
+            [
+              "2025-04-04",
+              "QA HOLIDAY — Bulk ALL OFFICES",
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "2025-04-05",
+              "QA HOLIDAY — Bulk comma mixed",
+              null,
+              "TestOffice",
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ],
+          "Reference": [
+            [
+              "Your offices — copy the exact name into the Holidays sheet when a holiday closes only some offices:"
+            ],
+            [
+              null
+            ],
+            [
+              "TestOffice"
+            ],
+            [
+              null
+            ],
+            [
+              null
+            ],
+            [
+              "Rules: Dates as 2026-08-15. Holiday Name required (up to 80 letters). Description optional (up to 280). Leave Offices blank for every office."
+            ],
+            [
+              "Pre-filled rows are your calendar: leave them as they are and the upload skips them; change a name, description, or offices and that holiday is updated. Add new holidays below. Every row is checked first: if any row is wrong, nothing changes and you get the exact rows back to fix."
+            ]
+          ]
+        }
+      }
+    },
+    "04-unchanged-template-upload": {
+      "status": 200,
+      "body": {
+        "created": 0,
+        "updated": 0,
+        "skipped": 5,
+        "holidays": [],
+        "updates": []
+      }
+    },
+    "05-update-case-desc": {
+      "workbook": {
+        "Holidays": [
+          [
+            "Date",
+            "Holiday Name",
+            "Description (optional)",
+            "Offices (optional)"
+          ],
+          [
+            "2025-04-01",
+            "QA HOLIDAY — Bulk all",
+            null,
+            null
+          ],
+          [
+            "2025-04-02",
+            "qa holiday — bulk testoffice",
+            "changed desc",
+            "TestOffice"
+          ],
+          [
+            "2025-04-03",
+            "QA HOLIDAY — Bulk case/dup",
+            null,
+            "testoffice; TESTOffice"
+          ],
+          [
+            "2025-04-04",
+            "QA HOLIDAY — Bulk ALL OFFICES",
+            null,
+            "ALL OFFICES"
+          ],
+          [
+            "2025-04-05",
+            "QA HOLIDAY — Bulk comma mixed",
+            null,
+            "testoffice, TestOffice"
+          ]
+        ]
+      },
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "body": {
+        "created": 0,
+        "updated": 1,
+        "skipped": 4,
+        "holidays": [],
+        "updates": [
+          {
+            "id": "a62d66ec-9514-40d1-8a1e-93b183a1d96d",
+            "date": "2025-04-02",
+            "name": "QA HOLIDAY — Bulk TestOffice",
+            "description": "changed desc",
+            "scope": "offices",
+            "officeIds": [
+              "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+            ]
+          }
+        ]
+      }
+    },
+    "final_list": {
+      "status": 200,
+      "body": [
+        {
+          "id": "52cf2cb5-db70-4429-be5b-ceca57c43a56",
+          "date": "2025-04-01",
+          "name": "QA HOLIDAY — Bulk all",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "a62d66ec-9514-40d1-8a1e-93b183a1d96d",
+          "date": "2025-04-02",
+          "name": "QA HOLIDAY — Bulk TestOffice",
+          "description": "changed desc",
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "68b5889a-26a5-44bf-ba12-88eaf2799a1d",
+          "date": "2025-04-03",
+          "name": "QA HOLIDAY — Bulk case/dup",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        },
+        {
+          "id": "02a3fe9b-d69f-4b89-a561-ecb03aa8c973",
+          "date": "2025-04-04",
+          "name": "QA HOLIDAY — Bulk ALL OFFICES",
+          "description": null,
+          "scope": "all",
+          "officeIds": []
+        },
+        {
+          "id": "c946d8ae-a2c8-4e04-8284-b867d8840c1b",
+          "date": "2025-04-05",
+          "name": "QA HOLIDAY — Bulk comma mixed",
+          "description": null,
+          "scope": "offices",
+          "officeIds": [
+            "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+          ]
+        }
+      ]
+    }
+  },
+  "createdIds": [
+    {
+      "id": "52cf2cb5-db70-4429-be5b-ceca57c43a56",
+      "date": "2025-04-01",
+      "name": "QA HOLIDAY — Bulk all",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "a62d66ec-9514-40d1-8a1e-93b183a1d96d",
+      "date": "2025-04-02",
+      "name": "QA HOLIDAY — Bulk TestOffice",
+      "scope": "offices",
+      "officeIds": [
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+      ]
+    },
+    {
+      "id": "68b5889a-26a5-44bf-ba12-88eaf2799a1d",
+      "date": "2025-04-03",
+      "name": "QA HOLIDAY — Bulk case/dup",
+      "scope": "offices",
+      "officeIds": [
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+      ]
+    },
+    {
+      "id": "02a3fe9b-d69f-4b89-a561-ecb03aa8c973",
+      "date": "2025-04-04",
+      "name": "QA HOLIDAY — Bulk ALL OFFICES",
+      "scope": "all",
+      "officeIds": []
+    },
+    {
+      "id": "c946d8ae-a2c8-4e04-8284-b867d8840c1b",
+      "date": "2025-04-05",
+      "name": "QA HOLIDAY — Bulk comma mixed",
+      "scope": "offices",
+      "officeIds": [
+        "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+      ]
+    }
+  ]
+}

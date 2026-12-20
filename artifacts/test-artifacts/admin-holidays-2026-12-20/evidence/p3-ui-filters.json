@@ -1,0 +1,693 @@
+{
+  "capturedAt": "2026-12-20T07:53:35.493Z",
+  "cases": {
+    "sched2026_all": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. Supercalifra",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 11
+    },
+    "sched2026_filter_O2": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?office=e13270b8-54b6-4604-9a47-0c782ca9e808",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. Supercalifra",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 10
+    },
+    "sched2026_filter_O1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?office=a2021b0d-b3ce-4098-bd90-443547f75c6e",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. Supercalifra",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 10
+    },
+    "sched2026_back_all": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule",
+      "rows": [
+        "26 JAN QA HOLIDAY — Republic Day National holiday — flags and parade Monday Full Day All Offices",
+        "05 SEP QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW This is a deliberately long description for clipping and wrapping verification. Supercalifra",
+        "15 NOV QA HOLIDAY — Diwali QA Festival of lights Sunday Full Day All Offices",
+        "10 DEC QA HOLIDAY — Training Day Annual learning day Thursday Full Day All Offices",
+        "14 DEC QA HOLIDAY — Future to past 0321 Monday Full Day All Offices",
+        "15 DEC QA HOLIDAY — UI Office2 Scoped Edited Scoped edit works Tuesday Full Day QA HOLIDAY — Office 2",
+        "16 DEC QA HOLIDAY — Founder's Day Company foundation celebration Wednesday Full Day All Offices",
+        "17 DEC QA HOLIDAY — Team Offsite Annual team outing Thursday Full Day All Offices",
+        "18 DEC QA HOLIDAY — Scoped TestOffice Closes TestOffice only Friday Full Day TestOffice",
+        "19 DEC QA HOLIDAY — Long Weekend Saturday Bridges Sunday and Monday weekly offs Saturday Full Day All Offices",
+        "20 DEC QA HOLIDAY — Today Celebration Today's holiday with approved leave overlap Sunday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 11
+    },
+    "sched2027_all": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027",
+      "rows": [
+        "16 MAR QA HOLIDAY — Future O2 0316 O2 only Tuesday Full Day QA HOLIDAY — Office 2",
+        "17 MAR QA HOLIDAY — Future all 0317 renamed Renamed only Wednesday Full Day All Offices",
+        "18 MAR QA HOLIDAY — Future applicability change 0318 Thursday Full Day TestOffice, QA HOLIDAY — Office 2",
+        "20 MAR QA HOLIDAY — Future date move 0319 Saturday Full Day All Offices",
+        "22 MAR QA HOLIDAY — Past then future 1213 Monday Full Day All Offices",
+        "24 MAR QA HOLIDAY — Future O1 to all 0324 Wednesday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 6
+    },
+    "sched2027_filter_O1": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027&office=a2021b0d-b3ce-4098-bd90-443547f75c6e",
+      "rows": [
+        "17 MAR QA HOLIDAY — Future all 0317 renamed Renamed only Wednesday Full Day All Offices",
+        "18 MAR QA HOLIDAY — Future applicability change 0318 Thursday Full Day TestOffice, QA HOLIDAY — Office 2",
+        "20 MAR QA HOLIDAY — Future date move 0319 Saturday Full Day All Offices",
+        "22 MAR QA HOLIDAY — Past then future 1213 Monday Full Day All Offices",
+        "24 MAR QA HOLIDAY — Future O1 to all 0324 Wednesday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 5
+    },
+    "sched2027_filter_O2": {
+      "url": "https://console.fenzit.com/admin/company/holidays/schedule?year=2027&office=e13270b8-54b6-4604-9a47-0c782ca9e808",
+      "rows": [
+        "16 MAR QA HOLIDAY — Future O2 0316 O2 only Tuesday Full Day QA HOLIDAY — Office 2",
+        "17 MAR QA HOLIDAY — Future all 0317 renamed Renamed only Wednesday Full Day All Offices",
+        "18 MAR QA HOLIDAY — Future applicability change 0318 Thursday Full Day TestOffice, QA HOLIDAY — Office 2",
+        "20 MAR QA HOLIDAY — Future date move 0319 Saturday Full Day All Offices",
+        "22 MAR QA HOLIDAY — Past then future 1213 Monday Full Day All Offices",
+        "24 MAR QA HOLIDAY — Future O1 to all 0324 Wednesday Full Day All Offices"
+      ],
+      "pills": [
+        {
+          "text": "All Offices",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "QA HOLIDAY — Office 2",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "TestOffice",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "All",
+          "dataOn": "true",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jan",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Feb",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Mar",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Apr",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "May",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jun",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Jul",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Aug",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Sep",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Oct",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Nov",
+          "dataOn": "false",
+          "ariaPressed": null
+        },
+        {
+          "text": "Dec",
+          "dataOn": "false",
+          "ariaPressed": null
+        }
+      ],
+      "emptyMsg": false,
+      "rowCount": 6
+    }
+  },
+  "logs": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "responses": []
+  }
+}

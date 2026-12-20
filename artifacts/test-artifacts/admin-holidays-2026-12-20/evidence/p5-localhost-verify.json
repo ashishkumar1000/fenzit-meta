@@ -1,0 +1,920 @@
+{
+  "startedAt": "2026-12-20T10:20:00.950Z",
+  "checks": [
+    {
+      "name": "local login send OTP",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "local login verify master OTP",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "name": "Test Admin"
+      }
+    },
+    {
+      "name": "baseline holiday list is empty array",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "count": 0
+      }
+    },
+    {
+      "name": "baseline overview loads office TestOffice",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "office": "TestOffice",
+        "staff": 2
+      }
+    },
+    {
+      "name": "overview year=0001 returns 200",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "year": "0001"
+      }
+    },
+    {
+      "name": "overview year=0000 returns 400",
+      "pass": true,
+      "detail": {
+        "status": 400
+      }
+    },
+    {
+      "name": "POST all + empty officeIds accepted 201",
+      "pass": true,
+      "detail": {
+        "status": 201,
+        "description": null
+      }
+    },
+    {
+      "name": "blank description normalized to null",
+      "pass": true,
+      "detail": {
+        "description": null
+      }
+    },
+    {
+      "name": "PATCH all + non-empty officeIds rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "PATCH name:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "PATCH NUL name rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "POST NUL name rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "POST scope:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "POST officeIds:null rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422
+      }
+    },
+    {
+      "name": "POST offices dedupes officeIds to one",
+      "pass": true,
+      "detail": {
+        "status": 201,
+        "officeIds": [
+          "a2021b0d-b3ce-4098-bd90-443547f75c6e"
+        ]
+      }
+    },
+    {
+      "name": "PATCH offices -> all + officeIds:[] accepted 200",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "scope": "all",
+        "officeIds": []
+      }
+    },
+    {
+      "name": "PATCH blank description clears to null",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "description": null
+      }
+    },
+    {
+      "name": "API contract fixtures cleaned before UI checks",
+      "pass": true,
+      "detail": {
+        "count": 0
+      }
+    },
+    {
+      "name": "bulk template downloads xlsx",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "bytes": 10469,
+        "ct": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+      }
+    },
+    {
+      "name": "bulk header-only sheet rejected 422",
+      "pass": true,
+      "detail": {
+        "status": 422,
+        "error_code": "ATTENDANCE_HOLIDAY_BULK_INVALID",
+        "errors": [
+          {
+            "row": 0,
+            "date": null,
+            "name": null,
+            "message": "The sheet has no holidays on it. Add the new holidays below the pre-filled rows, or pick the sheet you downloaded from this page."
+          }
+        ]
+      }
+    },
+    {
+      "name": "UI fixture created on past date 2026-12-09",
+      "pass": true,
+      "detail": {
+        "status": 201,
+        "id": "2297ba2b-8601-4d05-9df3-d57511dc1546"
+      }
+    },
+    {
+      "name": "calendar year=0000 canonical redirect drops year",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays",
+        "textHasError": false
+      }
+    },
+    {
+      "name": "calendar year=0001 stays and renders 0001 window",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays?year=0001",
+        "hasYear0001": true
+      }
+    },
+    {
+      "name": "calendar mismatched month canonical redirect drops month",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays?year=2027"
+      }
+    },
+    {
+      "name": "schedule invalid month canonical redirect drops month",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "schedule unknown office canonical redirect drops office",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "schedule invalid inspect canonical redirect drops inspect",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+      }
+    },
+    {
+      "name": "upload invalid year canonical redirect drops year",
+      "pass": true,
+      "detail": {
+        "finalUrl": "http://localhost:5173/admin/company/holidays/upload"
+      }
+    },
+    {
+      "name": "calendar aria-current on active year 2026",
+      "pass": true,
+      "detail": "2026Current"
+    },
+    {
+      "name": "calendar today cell aria-current=date with descriptive label",
+      "pass": true,
+      "detail": "20 December 2026, today, weekly off"
+    },
+    {
+      "name": "calendar holiday cell has descriptive aria-label",
+      "pass": true,
+      "detail": "9 December 2026, holiday: QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+    },
+    {
+      "name": "calendar shows singular \"1 official holiday\" copy",
+      "pass": true,
+      "detail": {
+        "present": true
+      }
+    },
+    {
+      "name": "calendar no horizontal page overflow at 1280",
+      "pass": true,
+      "detail": {
+        "scrollWidth": 1280,
+        "innerWidth": 1280
+      }
+    },
+    {
+      "name": "calendar past long holiday name wraps",
+      "pass": true,
+      "detail": {
+        "text": "✓\n09 Dec 2026 · QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+        "w": 328.78125,
+        "scrollW": 329,
+        "overflowWrap": "anywhere"
+      }
+    },
+    {
+      "name": "no page overflow at 1280 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280,
+        "calGridOverflow": "visible"
+      }
+    },
+    {
+      "name": "no page overflow at 1280 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 1280,
+        "iw": 1280
+      }
+    },
+    {
+      "name": "schedule table wrap is focusable named scroll region at 1280",
+      "pass": true,
+      "detail": {
+        "role": "region",
+        "tabIndex": "0"
+      }
+    },
+    {
+      "name": "schedule long name stays inside row at 1280",
+      "pass": true,
+      "detail": {
+        "rowScrollOverflow": 0
+      }
+    },
+    {
+      "name": "no page overflow at 768 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 768,
+        "iw": 768,
+        "calGridOverflow": "visible"
+      }
+    },
+    {
+      "name": "no page overflow at 768 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 768,
+        "iw": 768
+      }
+    },
+    {
+      "name": "schedule table wrap is focusable named scroll region at 768",
+      "pass": true,
+      "detail": {
+        "role": "region",
+        "tabIndex": "0"
+      }
+    },
+    {
+      "name": "schedule long name stays inside row at 768",
+      "pass": true,
+      "detail": {
+        "rowScrollOverflow": 0
+      }
+    },
+    {
+      "name": "no page overflow at 360 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360,
+        "calGridOverflow": "auto"
+      }
+    },
+    {
+      "name": "no page overflow at 360 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 360,
+        "iw": 360
+      }
+    },
+    {
+      "name": "schedule table wrap is focusable named scroll region at 360",
+      "pass": true,
+      "detail": {
+        "role": "region",
+        "tabIndex": "0"
+      }
+    },
+    {
+      "name": "schedule long name stays inside row at 360",
+      "pass": true,
+      "detail": {
+        "rowScrollOverflow": 0
+      }
+    },
+    {
+      "name": "no page overflow at 320 calendar",
+      "pass": true,
+      "detail": {
+        "sw": 320,
+        "iw": 320,
+        "calGridOverflow": "auto"
+      }
+    },
+    {
+      "name": "no page overflow at 320 schedule",
+      "pass": true,
+      "detail": {
+        "sw": 320,
+        "iw": 320
+      }
+    },
+    {
+      "name": "schedule table wrap is focusable named scroll region at 320",
+      "pass": true,
+      "detail": {
+        "role": "region",
+        "tabIndex": "0"
+      }
+    },
+    {
+      "name": "schedule long name stays inside row at 320",
+      "pass": true,
+      "detail": {
+        "rowScrollOverflow": 0
+      }
+    },
+    {
+      "name": "forced-colors media applies in browser",
+      "pass": true,
+      "detail": {
+        "matches": true
+      }
+    },
+    {
+      "name": "forced-colors holiday cell gets Highlight border",
+      "pass": true,
+      "detail": "2px solid rgba(5, 0, 73, 0.8)"
+    },
+    {
+      "name": "forced-colors today cell gets Highlight outline",
+      "pass": true,
+      "detail": "2px solid rgba(5, 0, 73, 0.8)"
+    },
+    {
+      "name": "forced-colors active schedule pill gets Highlight border",
+      "pass": true,
+      "detail": "2px solid rgba(5, 0, 73, 0.8)"
+    },
+    {
+      "name": "print calendar: shell sidebar/tabs hidden",
+      "pass": true,
+      "detail": {
+        "sidebarDisplay": "none",
+        "tabBarDisplay": "none",
+        "firstHeaderButton": {
+          "display": "inline-flex",
+          "visible": false
+        },
+        "bodyTextHasLongName": true
+      }
+    },
+    {
+      "name": "print calendar: populated content present in DOM",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "print calendar: PDF generated",
+      "pass": true,
+      "detail": {
+        "bytes": 218741
+      }
+    },
+    {
+      "name": "print schedule: shell sidebar/tabs hidden",
+      "pass": true,
+      "detail": {
+        "sidebarDisplay": "none",
+        "tabBarDisplay": "none",
+        "firstHeaderButton": {
+          "display": "inline-flex",
+          "visible": false
+        },
+        "bodyTextHasLongName": true
+      }
+    },
+    {
+      "name": "print schedule: populated content present in DOM",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "print schedule: PDF generated",
+      "pass": true,
+      "detail": {
+        "bytes": 119367
+      }
+    },
+    {
+      "name": "print upload: shell sidebar/tabs hidden",
+      "pass": true,
+      "detail": {
+        "sidebarDisplay": "none",
+        "tabBarDisplay": "none",
+        "firstHeaderButton": null,
+        "bodyTextHasLongName": false
+      }
+    },
+    {
+      "name": "print upload: populated content present in DOM",
+      "pass": true,
+      "detail": false
+    },
+    {
+      "name": "print upload: PDF generated",
+      "pass": true,
+      "detail": {
+        "bytes": 150030
+      }
+    },
+    {
+      "name": "ICS export downloads with CRLF normalized and newline escaped",
+      "pass": true,
+      "detail": {
+        "file": "local-export.ics",
+        "bytes": 468,
+        "filename": "fenzit-holidays-2026.ics",
+        "rawCrOutsideCrlf": false,
+        "descLine": "DESCRIPTION:Line one\\nLine two DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+      }
+    },
+    {
+      "name": "upload template button downloads xlsx",
+      "pass": true,
+      "detail": {
+        "filename": "fenzit-holidays-2026-12-20.xlsx",
+        "bytes": 10559
+      }
+    },
+    {
+      "name": "upload header-only sheet shows row error alert",
+      "pass": true,
+      "detail": {
+        "alert": "Nothing was changed — 1 row needs fixing:\n\nSHEET ROW\tHOLIDAY\tWHAT TO FIX\n0\t—\tThe sheet has no holidays on it. Add the new holidays below the pre-filled rows, or pick the sheet you downloaded from this"
+      }
+    },
+    {
+      "name": "schedule filter pills expose aria-pressed",
+      "pass": true,
+      "detail": {
+        "text": "All Offices"
+      }
+    },
+    {
+      "name": "inspector is native modal dialog",
+      "pass": true,
+      "detail": {
+        "tag": "DIALOG",
+        "open": true,
+        "isModal": true
+      }
+    },
+    {
+      "name": "inspector shows holiday detail and all offices copy",
+      "pass": true,
+      "detail": {
+        "snippet": "● Official Holiday\n\nEdit\n×\nWednesday, 9 Dec 2026\n\n● QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nDay off for all offices\n\nQA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+      }
+    },
+    {
+      "name": "inspector Esc closes and clears inspect URL param",
+      "pass": true,
+      "detail": "http://localhost:5173/admin/company/holidays/schedule?year=2026"
+    },
+    {
+      "name": "inspector Esc returns focus to invoking row",
+      "pass": true,
+      "detail": {
+        "activeLabel": "Inspect QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW on 2026-12-09"
+      }
+    },
+    {
+      "name": "add modal initial focus is Holiday Name field",
+      "pass": true,
+      "detail": {
+        "tag": "INPUT",
+        "name": "name",
+        "isModal": true
+      }
+    },
+    {
+      "name": "duplicate-date server error keeps modal open and shows alert",
+      "pass": true,
+      "detail": {
+        "text": "A holiday on this date already exists. Pick another date or edit the existing one.",
+        "activeRole": "alert",
+        "activeTag": "P",
+        "dialogOpen": true
+      }
+    },
+    {
+      "name": "server error focus lands on alert",
+      "pass": true,
+      "detail": {
+        "text": "A holiday on this date already exists. Pick another date or edit the existing one.",
+        "activeRole": "alert",
+        "activeTag": "P",
+        "dialogOpen": true
+      }
+    },
+    {
+      "name": "delete in-flight shows Deleting… and disables close/edit",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Edit",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "×",
+          "disabled": true,
+          "label": "Close inspector"
+        },
+        {
+          "text": "Cancel",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "Deleting…",
+          "disabled": true,
+          "label": null
+        }
+      ]
+    },
+    {
+      "name": "delete in-flight Esc does not close inspector",
+      "pass": true,
+      "detail": {
+        "escWhileRemoving": true
+      }
+    },
+    {
+      "name": "delete closes inspector once and clears inspect param",
+      "pass": true,
+      "detail": {
+        "url": "http://localhost:5173/admin/company/holidays/schedule?year=2026",
+        "hasDialog": false
+      }
+    },
+    {
+      "name": "UI fixture removed from list after delete",
+      "pass": true,
+      "detail": {
+        "count": 0
+      }
+    },
+    {
+      "name": "cleanup restored holiday baseline (0 holidays)",
+      "pass": true,
+      "detail": {
+        "remainingIds": [],
+        "finalListStatus": 200,
+        "finalListCount": 0,
+        "finalOverviewHolidays": 0
+      }
+    },
+    {
+      "name": "no unexpected console errors during browser checks",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no uncaught page errors during browser checks",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "no failed network requests excluding cancellation aborts",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "cleanup": {
+    "remainingIds": [],
+    "finalListStatus": 200,
+    "finalListCount": 0,
+    "finalOverviewHolidays": 0
+  },
+  "screenshots": [
+    "calendar-1280.png",
+    "schedule-1280.png",
+    "calendar-768.png",
+    "schedule-768.png",
+    "calendar-360.png",
+    "schedule-360.png",
+    "calendar-320.png",
+    "schedule-320.png"
+  ],
+  "pdfs": [
+    {
+      "key": "calendar",
+      "file": "print-calendar.pdf",
+      "bytes": 218741
+    },
+    {
+      "key": "schedule",
+      "file": "print-schedule.pdf",
+      "bytes": 119367
+    },
+    {
+      "key": "upload",
+      "file": "print-upload.pdf",
+      "bytes": 150030
+    }
+  ],
+  "urlChecks": {
+    "calendarYear0000": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays",
+      "textHasError": false
+    },
+    "calendarYear0001": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays?year=0001",
+      "hasYear0001": true
+    },
+    "calendarMismatchMonth": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays?year=2027"
+    },
+    "scheduleBadMonth": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+    },
+    "scheduleUnknownOffice": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+    },
+    "scheduleBadInspect": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays/schedule"
+    },
+    "uploadYear0000": {
+      "finalUrl": "http://localhost:5173/admin/company/holidays/upload"
+    }
+  },
+  "calendar": {
+    "scrollWidth": 1280,
+    "innerWidth": 1280,
+    "activeYear": "2026Current",
+    "holidayCellLabel": "9 December 2026, holiday: QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+    "todayCellLabel": "20 December 2026, today, weekly off",
+    "todayCellTag": "BUTTON",
+    "hasLongName": true,
+    "pastRowWrapped": {
+      "text": "✓\n09 Dec 2026 · QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "w": 328.78125,
+      "scrollW": 329,
+      "overflowWrap": "anywhere"
+    },
+    "singularCopyPresent": true
+  },
+  "layout": {
+    "320": {
+      "calendar": {
+        "sw": 320,
+        "iw": 320,
+        "calGridOverflow": "auto"
+      },
+      "schedule": {
+        "sw": 320,
+        "iw": 320,
+        "tableLayout": "fixed",
+        "wrapOverflow": "auto",
+        "wrapTabIndex": "0",
+        "wrapRole": "region",
+        "rowScrollOverflow": 0,
+        "nameWrap": {
+          "w": 86,
+          "sw": 86
+        }
+      }
+    },
+    "360": {
+      "calendar": {
+        "sw": 360,
+        "iw": 360,
+        "calGridOverflow": "auto"
+      },
+      "schedule": {
+        "sw": 360,
+        "iw": 360,
+        "tableLayout": "fixed",
+        "wrapOverflow": "auto",
+        "wrapTabIndex": "0",
+        "wrapRole": "region",
+        "rowScrollOverflow": 0,
+        "nameWrap": {
+          "w": 86,
+          "sw": 86
+        }
+      }
+    },
+    "768": {
+      "calendar": {
+        "sw": 768,
+        "iw": 768,
+        "calGridOverflow": "visible"
+      },
+      "schedule": {
+        "sw": 768,
+        "iw": 768,
+        "tableLayout": "fixed",
+        "wrapOverflow": "auto",
+        "wrapTabIndex": "0",
+        "wrapRole": "region",
+        "rowScrollOverflow": 0,
+        "nameWrap": {
+          "w": 140,
+          "sw": 140
+        }
+      }
+    },
+    "1280": {
+      "calendar": {
+        "sw": 1280,
+        "iw": 1280,
+        "calGridOverflow": "visible"
+      },
+      "schedule": {
+        "sw": 1280,
+        "iw": 1280,
+        "tableLayout": "fixed",
+        "wrapOverflow": "auto",
+        "wrapTabIndex": "0",
+        "wrapRole": "region",
+        "rowScrollOverflow": 0,
+        "nameWrap": {
+          "w": 380,
+          "sw": 380
+        }
+      }
+    }
+  },
+  "forcedColors": {
+    "mediaMatches": true,
+    "holidayCellBorder": "2px solid rgba(5, 0, 73, 0.8)",
+    "todayCellOutline": "2px solid rgba(5, 0, 73, 0.8)",
+    "pillBorder": "2px solid rgba(5, 0, 73, 0.8)"
+  },
+  "printProbe": {
+    "calendar": {
+      "sidebarDisplay": "none",
+      "tabBarDisplay": "none",
+      "firstHeaderButton": {
+        "display": "inline-flex",
+        "visible": false
+      },
+      "bodyTextHasLongName": true
+    },
+    "schedule": {
+      "sidebarDisplay": "none",
+      "tabBarDisplay": "none",
+      "firstHeaderButton": {
+        "display": "inline-flex",
+        "visible": false
+      },
+      "bodyTextHasLongName": true
+    },
+    "upload": {
+      "sidebarDisplay": "none",
+      "tabBarDisplay": "none",
+      "firstHeaderButton": null,
+      "bodyTextHasLongName": false
+    }
+  },
+  "ics": {
+    "file": "local-export.ics",
+    "bytes": 468,
+    "filename": "fenzit-holidays-2026.ics",
+    "rawCrOutsideCrlf": false,
+    "descLine": "DESCRIPTION:Line one\\nLine two DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
+  },
+  "upload": {
+    "templateBytes": 10559,
+    "headerOnlyAlert": "Nothing was changed — 1 row needs fixing:\n\nSHEET ROW\tHOLIDAY\tWHAT TO FIX\n0\t—\tThe sheet has no holidays on it. Add the new holidays below the pre-filled rows, or pick the sheet you downloaded from this page.\nUpload a fixed sheet",
+    "dropzonePosition": null
+  },
+  "inspector": {
+    "tag": "DIALOG",
+    "open": true,
+    "isModal": true,
+    "text": "● Official Holiday\n\nEdit\n×\nWednesday, 9 Dec 2026\n\n● QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\nDay off for all offices\n\nQA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n● Holiday\n\nLine one Line two DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD\n\n Paid holiday — All Offices\n\nTeam Attendance & Leave\n\n0 out of 2 employees are on leave\n\nOFFICES CLOSED ON THIS DAY\n TestOffice (2 staff)\nDelete Holiday\nEdit Holiday Details",
+    "activeTag": "BUTTON"
+  },
+  "afterEsc": {
+    "url": "http://localhost:5173/admin/company/holidays/schedule?year=2026",
+    "activeLabel": "Inspect QA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW on 2026-12-09",
+    "activeText": "09DecQA HOLIDAY — WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWLine on"
+  },
+  "modalError": {
+    "text": "A holiday on this date already exists. Pick another date or edit the existing one.",
+    "activeRole": "alert",
+    "activeTag": "P",
+    "dialogOpen": true
+  },
+  "deleteInflight": {
+    "inflight": {
+      "open": true,
+      "buttons": [
+        {
+          "text": "Edit",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "×",
+          "disabled": true,
+          "label": "Close inspector"
+        },
+        {
+          "text": "Cancel",
+          "disabled": true,
+          "label": null
+        },
+        {
+          "text": "Deleting…",
+          "disabled": true,
+          "label": null
+        }
+      ]
+    },
+    "escWhileRemoving": true,
+    "delayedHandled": false
+  },
+  "afterDelete": {
+    "url": "http://localhost:5173/admin/company/holidays/schedule?year=2026",
+    "hasDialog": false
+  },
+  "finishedAt": "2026-12-20T10:21:04.260Z",
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 409 (Conflict)"
+  ],
+  "pageErrors": [],
+  "failedRequests": [
+    {
+      "url": "http://localhost:5173/api/v1/attendance/holidays/impact?date=2026-12-09",
+      "err": "net::ERR_ABORTED"
+    }
+  ],
+  "summary": {
+    "total": 82,
+    "pass": 82,
+    "fail": 0,
+    "failedNames": []
+  }
+}

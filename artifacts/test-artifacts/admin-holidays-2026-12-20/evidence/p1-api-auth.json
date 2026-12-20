@@ -1,0 +1,683 @@
+{
+  "unauth_list_GET": {
+    "status": 401,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 401,
+      "error_code": "UNAUTHORIZED",
+      "message": "Missing or malformed Authorization header"
+    }
+  },
+  "bad_token_list_GET": {
+    "status": 401,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 401,
+      "error_code": "UNAUTHORIZED",
+      "message": "Invalid or expired token"
+    }
+  },
+  "owner_list_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+  },
+  "admin_list_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+  },
+  "viewer_list_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+  },
+  "testtech_list_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "employee_list_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "empactive_list_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "platform_list_noheader_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Name the company with the X-Company-Id header"
+    }
+  },
+  "platform_list_validheader_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+  },
+  "platform_list_malformedheader_GET": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "RESOURCE_NOT_FOUND",
+      "message": "Company not found"
+    }
+  },
+  "platform_list_unknownheader_GET": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "RESOURCE_NOT_FOUND",
+      "message": "Company not found"
+    }
+  },
+  "platform_list_foreignheader_GET": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "RESOURCE_NOT_FOUND",
+      "message": "Company not found"
+    }
+  },
+  "platform2_template_validheader_GET": {
+    "status": 200,
+    "ct": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "headers": {
+      "content-disposition": "attachment; filename=\"fenzit-holidays-template.xlsx\"",
+      "content-type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    "body": "PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]o)�Ah\u0001\u0000\u0000�\u0005\u0000\u0000\u0013\u0000\u0000\u0000[Content_Types].xmlŔ�n�0\u0010E����[�\u0018XTUE`Q�e�T�\u0001�=\u0010\u000b��1���$@UU4\b\u0011��X���s�\u001cMv�d\u001b���+٠�\f��J�e�>�/�\u0003�0\t���\u000eJ�\u0007d���h�\u000f�\u0019�\u001d��J)<r��\u0002+��\u0001\u001c�,|�\"�o\\� �J,�\u000f��{.�K�R�j\u000f6\u001eMa!�&e�;�>\u0004�`�eO�U2\u0011��R$\u001a�\u001b�~Q�#� eS��\u000eأ\u0002��\u0012ꑿ\u0001G�\u001b�L�\n����UX��;÷>�>�_\u0015�&gR��BKP^�-I\n\f\u0011��\n YS4ma�v����\u0018y�\f:\u000e��e��?�Ht���})\u001a�\u000b@L{\u0003���7��ȕ���S�\u000b�y���-Wgs#���(�Di����.Ʈ��ɷm�I:�> ��p=��\u0014��<�\u0011Ĥ�w��H�7O\u0018�R�ΰy�n��\u0000PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\u0000\u0000_rels/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�I��\u0000\u0000\u0000K\u0002\u0000\u0000\u000b\u0000\u0000\u0000_rels/.rels���N�0\f@�|E���nH\b��� ��&4>�$n\u001b���ă�@\f�i\u0007�q��g���<��R�\u001c\f,�\u001a\u0014\u0005�·����iq\u000f*\u000b\u0006�#\u00072p�\f��f�L#J�ɽ�Y\u0015H�\u0006z���u�=M�+�\u0014�O�iB)���v������t�ɀ愩��@ں%��1�5ln[o��a� gZ��(dL\u001d��y�W�*P��]V׻�=��HС���h\u0011S�N��Z�u\u001c�]\t�όKB���\u001c���#wY\tc�2�'7�|\u0000PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000xl/PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000xl/_rels/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�����\u0000\u0000\u0000F\u0003\u0000\u0000\u001a\u0000\u0000\u0000xl/_rels/workbook.xml.rels���j�0\u0010��}\n��Z��C)�s)�\\[�\u0001���LlIh�?~��\rm\u001c\b�\u0007ӓ�\u0015;�1�f�1\u000e�\r#��)(�\u001c\u0004�ƛ�u\n^���;\u0010��\u0019=x�\n&$�V\u0017�'\u001c4�\u001d�} �L\u001c)���^Jj,��2\u001fХ���Qs���A7{ݡ,��Vƹ\u0007T'�bg\u0014ĝ)@�S��x���\u001b|��눎�DH�iH��ֱCVp�Y�\u0001y>�\\3��.\u001eӿ�aX,1\\�Z��\u0011�3����&��%��5a�}ܓE�#���\u000b5\u001d����3L�\u0003#O��\tPK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0000\u0000xl/worksheets/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]���F�\u0005\u0000\u0000�%\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet1.xml��Ks�6\u0010\u0000�{\u0005���\u0010S\u0000��FR&��i�N�i��\f���\tI� dY��\u0005 Y��l�=vڋM�\u0016��3%\u0013\\���;r'ͤ�����,\"r�t���2����E\u0011�Ɋ�\u0016�\u001e�2��)z��a�����Ji�\u000b0L˨�v���T��\u0017Ӆ\u001e��Z\u001amza]�l�i4R�aP��l6��^�!:D���FUr��m/\u0007{\bbd'�[�Ԫqz��W�\u0013�\u0017��v|Q�~t!nU��>\u0004�H_��n\u0006m�m�N��rQ=�\u000e��𽪌�tc/\\��B�Ϲ���EZ-j���g�\u0018�,�Wt~Eg�(^-B�J�G��'�V�O��^F3\u0017c\u0014�$�\u000f�[��v\u0011�z�����]�\"���ʪ;�^�+w��սo\u000fWԺ����r\bs�NV>�d|�ٵƧe<>~X�UH�{Cjوmg׻��ڴ~MiD��vj���Nv�ɯ�Iݥ�B]��ޯ�T�k�����]�n\n?I��p���\u000f�w���;�\u0011���[�Ǌ��\u0000v\u001c�N\u0003�o\u000fH�\u0003��\u0000ξ9�\u001f\u0007�/3\u0014_\u001b\u0010\u001fN%�l-�X-��\u0011\u0013��'���9��])w=�_\u0017�;�S�9t9$=T�%nv�R���_�0΅v\r���[�\u0016�_ͱ���\u001e�i���\u001e�i��y��i��C��Q\u000f~�\u0011�D���\u001e�t�Og�BT\u001e��8H�\t�\u0000A8&\b\u0007��� )\u0010$�\u0004ɀ 9&H\u000e\u0004)0A\n H�\tR\u0002A�\f\u0013%��j\u0018�\nC�0(�\u0014rKQp)$���R�.Eᥐ^��K!�\u0014\u0005�B�)�0�\fS\u0014b\n)f(�\fR�P�\u0019���n��b�R� �\f��A�\u0019J1�\u00143�b\u0006)f(�\fR�P�\u0019���\u00143Hq�R�@�\u0013��\u0004R��\u0014'�w\bܗ\bHq�R�@�\u0013��\u0004R��\u0014'��\u0004�8�\u0014'(�\t�8A)N �\u001c��C�9J1�\u0014s�b\u000e)�(�\u001c�.��2\f)�(�\u001cR�Q�9���\u0014sH1G)�b�R�!�)Jq\n)NQ�SHq�R�B�S��\u0014R��\u0014���t�� �)Jq\n)NQ�SHq�R�B�S��\u0014R��\u0014g��\f�8�\u0014g(�\u0019�8C)� �\u0019Jq\u0006)�P�3��\u0004��\u0004�8C)� �\u0019Jq\u0006)�P�3Hq�R�C�s��\u001cR��\u0014��\u001c�8�\u0014�(�9�8G)�!�9Jq\u000e>c�=d�\u0014�(�9�8G)�!�\u0005Jq\u0001).P�\u000bHq�R\\@�\u000b��\u0002R\\�\u0014\u0017��\u0002���\u0014\u0017(�\u0005��@).�gŸ�Ő�\u0002���\u0014�(�%��D).!�%Jq\t).Q�KHq�R\\B�K��\u0012R\\�\u0014���\u0012���\u0014�(�%����w=��\u001eg��G\u001b����Qt�>l��Jo}\b\u001e=o\"v?�ed彽��ƶ\u0011ѣ4�j7K'��\u0015�o��_[ѹ\t[�{c�6�\\��ȰM)}�\u0007����;a\u00065l��7���k=lH���{2�^\u001e��ѯ�0\u0011۪�t��FZ�\nS\u0013���_'~��$���P\u000bC~�T�,)f?]�_�\u001c�+�a�\u0013��nu�\u001d��t6��Z�W\u0002����b��O�E�4\u0007����IJj�ݨ��y���K���T[Kt�@9a�Lʥ�r�,+���\\2tV�UL�\r��|'�F��u�\t�/w#6��\u001f±�c8r�\u0016��R\u001eJ�S.�/��`��}(ć�\u001f�ݎD\u001b�n�a�e4jc�P�\rv���k�֣�\u000f[K^f9�Iw�XU}�a�\t:ނ\u001beo���C��k\u001bn\u0005�܈j�6b�.\u00151sU/#�f�F|z{j�7PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000xl/worksheets/_rels/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]��\u001f�\u0000\u0000\u0000�\u0001\u0000\u0000#\u0000\u0000\u0000xl/worksheets/_rels/sheet1.xml.rels��ˊ\u00021\u0010E��\u0015��&�.D\u0006�nDp+�\u0001ER�`:\u000fR�տ7\"\f6���,�^�ԡ6ۛ\u001b�D���5Բ\u0002A�\u0004;�N���_�ApFoq\f�4܉a�|m�4b.;�\u000f�E�x���\u001c��bӓC�!�/M\u001b��\\�ԩ��\u0007;R˪Z��΀f�\u0014\u0007�!\u001dl\r�t��\u0017vh���.��#�?�P&�gŅ����A�߰��\u0007���?5&7�\u0012^ˋg\"������^Nj���\u0001PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]\b�dڬ\u0001\u0000\u0000*\u0003\u0000\u0000\u0010\u0000\u0000\u0000xl/comments1.xml�R�j�0\u0010}�W\fz(-Ėw�!4��B\u0013(\r-��\u0003��x-�[5���w|�B���Ş3\u0017�\u001c��\u001fN��\u0001\u0013��\u001b�*+\u0001軠��5���Sq'���Z��\u0011g$�о���\u001c�L��\u001a1�\u001c?KI݀NQ\u0019\"z��!9�\u0019����Pi\u001a\u0010��r]U��)�E[�}\u001eB�K�n�_-\u0017x\t�a���P�\u000b a߈�J���U7��S3����s��#�p��\t�`�V�\u0012^�\u0011!\u000f\bZe\u0004E��ַEuW�>�@H`1��C\u000b�����\u001d{�4U�7�\bې\u0007���W\u000e\t��\u001b�ߡ.k�\u001c�a�#\u0017����r��3�\u0003��*�\u000b>0�c2L���}����9�8�\u0004d'�\u0010��tL�3\u0014�3\f�$�@\u0017�y�2s�Sp\u0013|�\u001e\u0013{�����9U\u0010F�X�k٬�h��ǋ\u0003\u0004�\u0000[���x=oG�\u001bkQ�VQ\t��d�B~�%���퉧ؔ�0\b��6(}�Ʃ�8h��\u0014\r��\u0007�g��vE�|�c\u0017D�\u001fPK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\f\u0000\u0000\u0000xl/drawings/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�3\rC�\u0002\u0000\u0000b\n\u0000\u0000\u001b\u0000\u0000\u0000xl/drawings/vmlDrawing1.vml�V[o�0\u0018}߯���\u0000\t\u0014ں$�.��.�ƴ���Ll�[�_d�4���s\u0012h��i�^�\u0000\u0012�}����\u000f\u0011�˦Ԥ��)0)M�1%�� �Y����jpF���\b��Ȕn���٫y(ïq�N��\u001a��B��\rJ�[p��\u001cJV���y�<X�T.�Ǯ���\n��R�l\u000e�\u0015���oa�I��O�\u0014ʷ1%J^\u001d�Dp���t��G\u0007�ټ�~[I�DJo�\u0018?7~\u001c�)�\u0001�p�\u0001�\u0018'�8�ڑ\u0012�Qa�6��Hi\u0019�.h�D�=\u001aI�-��;InA\u0019�\u001aە�K\u001b��,4 k˅�Ʒd�.�>쒃12��\\J-��\u0013<������K�񔒮������+pʣ\t\u0018_:�\u001b//H��Z���+ϒx:�T���<T\b\r���+�\u000bv~:<�E!պ�lz>Lp�0PFȆ%\u0017�rj���[V(!��d���A�M�2+x�󻵅�\u0011��Y|\u001dx\u0005��\f��C<�\u000e\u0012�bҗ �5�xh�\f�H�<~�ߨ�E�=y����\u001b+E\u0010��\u0006~Q;�wQ�FZB�Ӯt0\u0010*\\\u0006\n8�ڳ�\u0017i��_դ,�n\u001c\u000f��\u0011y\u000bU�z��X�ֆ\u0005��[�7��\r{��\u0019ޣm���-�hI}\u0002\u001f\fհ�P���\u0017��n\u0014����C��\u000b�Y\u0012�YD�$'\u0011�Dd\u001c\u0011�$��h���\u001f ��\"[؍\f�~\u0019���P��k���H_�@�\u0007�-��/p��\u0001\f�p(�Zi:�����Y\u001f��[_ώ�>��5��S_�^��'���ӣ���~\u0001���_��#�\u001b��\u0004PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]\u001b!c��\u0001\u0000\u00007\u0004\u0000\u0000\u0018\u0000\u0000\u0000xl/worksheets/sheet2.xml��M��0\u0010���\u0015��\u0013\u0016�\u0012%Y��U+�R�nճq��Z�c�\u0006���NLA��a9D��x�������h��>(�5�'\u0019%�\nh��k����\u0010�m�\u0006+kz��>6\u001f�=��0H\u0019\t\u0002l��\u0010�+\u0019\u000bb���\t8i1ҁ7<��{\u0016���MIF�i�-����#���a@�)!� �F�x�x�yD�aP.�hF�\u0007g�ٺ;\u0001�!b����\u0004�Ĉ�so��Ʋ_�\u0019\u0017'v2���\u0012\u001e\u0002tq���B�ּdK���j\u0015V0v�x��t������Jw���o����[\u001d����T�\u0010qDsJ`\u001b����I���f��>�N�$�l\u000fk\u0019\u0004������\u0017k\u001eySy�\u0013l|�Cv|\u001cc^�W��t���xw5^F\u0014%\u0018\b��5�횊\t�\u0010x���B���-��\u0016��\u0016\u0017��:���W\\�\u001e�㱋�:�˯���\u0006�e�0���K�\b.���\u001b�\u0011��\u001apW�\u001f-�F\u0007\u0010O\u0006;rȸu\u0004�Byi�k��G�U�d��\u0006\f�S5�M��墘.���;*q%\u0010Љ۝g�,����K�qH����ҍ\n���7\u0000PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�DuD�\u0001\u0000\u0000�\u0003\u0000\u0000\u0014\u0000\u0000\u0000xl/sharedStrings.xml}S�n�0\u0010��+\u0016:%����\u0006�+)(�>\u000eE[\u0014�G�ZI�)R�R�u�G�\u000b�%]=\u001c\u001b.�\u0013A�pvf��n\u000f��'t��Ƀu�\u0004�F�R�:\u000f~�\f7\u0001�\u0017�\u0014�\u001ã\u0001)�-^eD\u001e���<h��qL��VPd;4\\��k�筫c�\u001c��\u001aD��8M���\u0015�\u0004 mo|\u001e�\t�7����}��*2_�\t�Y�,\u001e���g�U)\u0006�*�jwHҩγ\u001b���*��%�[U)��\u001f�'4�w\tL�&�M�N�4�����\u0003��=��Æ�\u0001|��\u0007!=\u0018�\b�x;�-�\t�$`ߠ\u0001\u0001�bGjK�b�\u001e�,�[x��M�����׌�14\u0002A��d\u0013�_Gp�\u001a8|�cwW}\u0007�n��F�y\f�#8��\u0018�\u0011�n\u0012F|A�pL�A\u000b�\u0003~o@\u001e�a�\u001d]���0������=�s\bØ�\u0014\u001ay�ܖ5��\u001cU;��u�P<}S~}��(�v����[��05#��WP������ff\u0010�%lE�V�\u000f\u001c���\u0004��c�\r���\b>LnX���;�^)G~\u000b�bΗ��YS��X��YD�]�!��ا���?\b�\u001b���,��U�\u0017PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000xl/theme/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]v�0�!\u0006\u0000\u0000\u0019\u001f\u0000\u0000\u0013\u0000\u0000\u0000xl/theme/theme1.xml�YMo�6\u0018��W\u0010���R'�SĎ�nm� q;�HK�Ć\u0012\u0005�N���\u001e\u0007\f\u0018�\r�\f�m�a[�\u0016إ�5�:l\u001dп�Wև)�j�&�P 98\"�<�\u0017��%i_�q\u001c2tH��<�X��5\u000b���\u001e���u8�Ҷ�T8�0�\u0011�XS\"�\u001b�\u001f]�\u001b* !A@��\u0006�X�R�mK\u0017����c\u0012��1\u0017!V0\u0014��\t|\u0004bCf7j�5;�4�P�C�zo<�.A�D���r�}\u0006\u001f���\u0019��}w�S�h�>�/���\u0004:Ĭc�.�\u001f\rɱ�\u0010�R���U��Y6��9��*�F\u001d��rjN�\u000e\u001a)U���[\u001f�֯mϵ42-\u0006h�����s�)\u0004�.�]_��\u0006�z�����g��^ͩ�\u0016(���2e���:�eJS���)��Zk�Q��4�c��뭕)�FY[�\f����\u0016(),`4:X&$�=_�9h��-3�\r�v�!\u001a��R0�\u0011�ʌ\f�#.\u0006�H�\u001e+\u001a!5��\u0018����p$(�i�\u001b\u0004k��9W.�%\n�t\u0005�U��$�P>s̛�?�y�\u001c�y����ǿ�<yr��\u0017\u0013�\u0016�|����/���3����_?��� u�\u001f?��o_U ��|�ͳ?_<{��\u0017��Ԅ�\u0012x��4$\u0012�%Gh����I\u0005\u0019�3R�\u0001�%\n\u000e\u0000jB�UPBޝbf\u0004vI9�\u000f\u0004�\u000b#���Q���@L\u00145!o\u0007a\t��9�ra��v�N�i\u0012�\u0015��D\u0007�a|hT�[X��$�ܦF����L�e���'\u0011Q(y�\u000f\b1�\u001eRZ��\u000eu\u0005�|��C����\u00033�#efݢ!,��h#�z)B;\u000fP�3��mrX�B�`f\u0014JX)�7�D��l5\u000e�\u000e��U`4t*�RूE�\t��\u0011)��{bZ2�6�6e΀\u001d6\r�P��\u0011z\u0007s�C��A/�al��F�\u000e�X\u001e@�b�˕�\u000e^��d\f\u000b���@�:c�ߧ~`N���D\u0018k��r�N�\u0018�(�\u0004ʽ<��[;;���/;�Bg߂��XQ���\u0012��v�m<�v\tT�e\u0013�l�M�m\u0015�>Z�֬m�ȞJ\n�\u000f�c�ؾ�2rG��^���\u0000f�ьW�\u001a�\u0000\u001es�e�/�l�\u0004W�R\u0015�\u00078\u0006]�T�/s��D1�pe��\u0015�Wc\n��&��2\u000bx�v���7K��BR:�eI]3\u0011����󫬧ؕu֝\n��i:m=�P[\b'_k��\u001a�\u0005�E�\u0011/Y�LH�X�{��5}�\u0002�\u0011Ӽ�k�����і��{�\u0010w�P{,Z\u0018�����4\u001c\u000b�8�Xc8��c\u0018�L�4(���c�*�u��]�~�\"��5�����XH��e�\u0012g�/z\"͑��J�rQ�\u0018�Ъ�4����\u0016{i��xL\\U5���|���\u000f�#4b\u0013����V�z\u001e��m4��oeYY.�\u0016�N�+\u000b�8�YA���H\t頰#\u001d�F�U>��O�\u000b�ɹ�)��]8\u00137�ٳ\u000b\u0007\u0005�Q��\u001d�\u000b\u0015ph]q@݁��E�\u0011�CP:�i�%_�'6�C�ݥR���\u0007j��HPh�*\u0010�������\u001b�]7\u0017�����2�\u001eF䐰aR�kI0,\u0014��'�J�\\ZH�X�#�\u0001\u001c�Z／�յζ����C�T��o�j����Q�~�y�N����p�A�\u0007�\u0000T�L;'\u000f�\u001ed\u0006*�\u0012\br�J;+�br\u0004��u?\u0013a����]�\t\u0017~z��߬���J�\u0013�\u0010~���ۆ����R:\\�q��\u001e�\u0005�p\t��lJ�0̞vE���{���ɴ�d�)6\b\u0016�1��q��\u000bQ�~��\u001f\u0019�2=I(\nns\u0015n��6���X�_p6�i���<�2��?ed\u00190o��ر��Q\\ɓ�(��|�(����\u0014Eu|j\u0014�����$�J�^��\u001e���%��PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�w|��\u0002\u0000\u0000�\b\u0000\u0000\r\u0000\u0000\u0000xl/styles.xml�V]o�0\u0014}߯@~�\u0006\u0002\f���I�T��&5��j�\u0010��@�tɦ���|$Dm�.�C�{|����&��=��\u0013�\r\u0011<\u0001�\u0003,�sQ\u0010^%��6�#`5\n�\u0002Q�q\u0002\u000e�\u0001��O�F\u001d(~�a�,���\u0004씪�\u00106�\u000e3�\\�\u001as�R\nɐҦ�`SK���\u00041\n=�\t!C���a����0$\u001f���\u0005��\"\u0019�D\u001d:.`�|~Wq!QF�ҽ��ڻ���\f\u001d�,\t#�\u0014�(Օ&��,I��k�a\fQ~bҴ�1�\u0001t����\u0014\\5V.Z�\u0012�kv�p���O��%}$��r�\u000b*��t*l`�q�\b=XO�&�3@'\u0004�\u0000#z+:�W\u000f�]\fG��\u001aQ�Ib@�g��gp�%�,\u0001������'���8���_$\u001e�nh�\u0002��X�\f��r��Va�SmX�|{�u�\\7a�����]Itp���\u0001���0*���8���ͦ���\u001eI�A\u0017�\tY�4�cN���\u000b�K��%�vfT��fQ)�'�EAP%8�&�\u00181L4m�)}0��Gyƽ/-޲���\"\u0001�ޚ-\u001d�Z�0�iz��O�z�\tmx\u0011��/���E�oG[�������������5X:�d�PRq���D�i\u001eCEr���6qw��|]�������v�'�ڲ\f˴{\u0019�د�\u0005\u0002��\u0019��;k�#j�\u0007%\u0001_�\u0010:!�ZB\u0015�/4��,����V�y�ϳh�\u0002���j{\\L�i�\u0005\u0017�e���\u001by\u0012j�:��͍sC�\u0003��}���j%I�����xs�zv�\"۟������\u000e��j�Ic�s�&\u001f�\u000f|:��^��\u001b���P� ��%`b���Ӳ��c/tn\u0002ױә��~�\";\ng��\u0006��\t��m�\u0006\u0013���\u001f+\u0007��I|0W�aJ8>���������\"�x\u0012��+b�\u0017PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000docProps/PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�].�mg�\u0001\u0000\u0000C\u0003\u0000\u0000\u0010\u0000\u0000\u0000docProps/app.xml�S�n�0\f��+\f�\u001b�iQ\f��bH[��b���gN�c��d�����';�봇\u0001�=>><?����7.�0�\r�\u0010��\\d�M(��\u0015�y�p�]d��Kp�c!\u000eH�VS�\u0018Z�l����\u00105s���L�\r�,�}�T!6���;\u0019��\u001a�\u000b�A�r��7\u0012�����\u001d\r��q���������e{h��V?��Y\u0003�\u001e�����B���ޠSr�T�h��=Z>�\\�i�6\u0006\u001c.����\u0011*�A�\u0015B?�5�HZu���p�\u0019�?ijs��\u0006�>N!:�\u0016<���X\fص�Q���F5\"��#9��v����\u000f�\u0004΅r\f��yĭe���ZC�%\u001e2�I�Up���Y�\u0011��\nc:\"�����ӷ��i��\u0001�\u0011=��\u001d��\u0011=Z�F��6�\u0001�i\u0003���\u0010�LK\u001b74\u0012j��\u0012]�_��wX�4_\u001b���\u001c�\t}y3˯�|8�\u0013�����PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]���ac\u0001\u0000\u0000�\u0002\u0000\u0000\u0011\u0000\u0000\u0000docProps/core.xml�R�n�0\u0010��+\"߃� �6\nAj+NE�TP��\\{\u0001�Ķ�!��:\u000f\u0002T�z�ٙ\u001d����P\u0016�7X'���x\u0014�\u0000\u0014�B�͔�����\u0004\u000e�\u0012��\n��\u0006Gf�M�Mʵ�\u0017�\rX��\u0002o�\\�͔l\u0011MJ��[(�\u001by���Zے��vC\r�;�\u0001�Dф��L0d�1\f��HzK�\u0007K��Ek 8�\u0002JP�h<��I�`Kw��eΔ����U�\u001c�\u0007'\u0007aUU�j�J}�1}_<����R5��@�L�[`�m>\u0007�#1�g��F�\u0005�m�\u000f}���_��K\u000f��\u0002\u001c�Ҡ?SG^$�5vPW�\n��\u000b�\u001c�!l��;�<(�Å��Z�x���)]�V�����v3�\b�J�n�G�m�����<��I\u0018'a\u0012-��4J���G��E�ɰ�\u001f���Ѡ���[�PK\u0003\u0004\n\u0000\u0000\u0000\b\u0000S8�]�6Zjm\u0001\u0000\u0000�\u0002\u0000\u0000\u000f\u0000\u0000\u0000xl/workbook.xml���n�0\u0010E��\n�{H³E\u0004���ʦB\u0015���\u0013b�l\u0007��w\u0012\bU�T��=cϙ{mϗ'��\u0001|���4맔��VH������HI��\b�����\u0010�r�0?Z��Z�'XoBN�\u0018�,I\u0002/A�з\u000e\f�\u0014�k\u00161��$8\u000fL�\u0012 j�\f�t�h&\r=\u0013f�\u001e�-\n����J��g�\u0007�\"�\u000f�t��i~\u000fN3��\\�[�\u0010��Jƺ�R��l�3ֳ�Bקlܑqy�֒{\u001bl\u0011������I��-/�T�}�u�`��(Q,�W!#��bOe��'�+�\\I���0\u001d�dq}��'\u0002\nV��AU\u001d\u001d�t2J��\u0012l\u0019���<0^c��mՅ�L�q%�=bZE�VI��������\f\u0012o\u0004u�$\u001e�+1�r~�\u0007]�'\u0014��?�?�q\u0003H:%�)�N��U2����=��\\�\u0000PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]o)�Ah\u0001\u0000\u0000�\u0005\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Content_Types].xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0001\u0000\u0000_rels/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�I��\u0000\u0000\u0000K\u0002\u0000\u0000\u000b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0001\u0000\u0000_rels/.relsPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0002\u0000\u0000xl/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0002\u0000\u0000xl/_rels/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�����\u0000\u0000\u0000F\u0003\u0000\u0000\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0017\u0003\u0000\u0000xl/_rels/workbook.xml.relsPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u000e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000@\u0004\u0000\u0000xl/worksheets/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]���F�\u0005\u0000\u0000�%\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000l\u0004\u0000\u0000xl/worksheets/sheet1.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000m\n\u0000\u0000xl/worksheets/_rels/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]��\u001f�\u0000\u0000\u0000�\u0001\u0000\u0000#\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\n\u0000\u0000xl/worksheets/_rels/sheet1.xml.relsPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]\b�dڬ\u0001\u0000\u0000*\u0003\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u000b\u0000\u0000xl/comments1.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\r\u0000\u0000xl/drawings/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�3\rC�\u0002\u0000\u0000b\n\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\r\u0000\u0000xl/drawings/vmlDrawing1.vmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]\u001b!c��\u0001\u0000\u00007\u0004\u0000\u0000\u0018\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0010\u0000\u0000xl/worksheets/sheet2.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�DuD�\u0001\u0000\u0000�\u0003\u0000\u0000\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0012\u0000\u0000xl/sharedStrings.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000�\u0014\u0000\u0000xl/theme/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]v�0�!\u0006\u0000\u0000\u0019\u001f\u0000\u0000\u0013\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u0014\u0000\u0000xl/theme/theme1.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�w|��\u0002\u0000\u0000�\b\u0000\u0000\r\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000<\u001b\u0000\u0000xl/styles.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000S8�]\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u0000\u0000d\u001e\u0000\u0000docProps/PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�].�mg�\u0001\u0000\u0000C\u0003\u0000\u0000\u0010\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\u001e\u0000\u0000docProps/app.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]���ac\u0001\u0000\u0000�\u0002\u0000\u0000\u0011\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000C \u0000\u0000docProps/core.xmlPK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\b\u0000S8�]�6Zjm\u0001\u0000\u0000�\u0002\u0000\u0000\u000f\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�!\u0000\u0000xl/workbook.xmlPK\u0005\u0006\u0000\u0000\u0000\u0000\u0016\u0000\u0016\u0000`\u0005\u0000\u0000o#\u0000\u0000\u0000\u0000"
+  },
+  "pending_admin_header_member_list_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": []
+  },
+  "viewer_overview_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "year": "2026",
+      "holidays": [],
+      "offices": [
+        {
+          "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "name": "TestOffice",
+          "staffCount": 2
+        }
+      ],
+      "unassignedCount": 0,
+      "weeklyOffDefaults": [
+        {
+          "valid": "[2026-10-21,)",
+          "days": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "viewer_impact_GET": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "date": "2026-12-20",
+      "affectedEmployees": [
+        {
+          "employeeId": "8ae90f76-0298-4611-8d1d-ca744701ad5e",
+          "employeeName": "Test Employee",
+          "avatarUrl": null
+        }
+      ],
+      "holiday": null,
+      "approvedLeaveCount": 1,
+      "trackedCount": 2,
+      "perOffice": [
+        {
+          "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "name": "TestOffice",
+          "staffCount": 2,
+          "closed": false
+        }
+      ],
+      "unassignedCount": 0
+    }
+  },
+  "viewer_template_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "employee_overview_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "employee_impact_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "employee_template_GET": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "unauth_template_GET": {
+    "status": 401,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 401,
+      "error_code": "UNAUTHORIZED",
+      "message": "Missing or malformed Authorization header"
+    }
+  },
+  "viewer_POST_denied": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "employee_POST_denied": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "viewer_POST_bulk_denied": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "testtech_DELETE_unknown_denied": {
+    "status": 403,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 403,
+      "error_code": "FORBIDDEN",
+      "message": "Insufficient permissions"
+    }
+  },
+  "unauth_POST_denied": {
+    "status": 401,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 401,
+      "error_code": "UNAUTHORIZED",
+      "message": "Missing or malformed Authorization header"
+    }
+  },
+  "overview_missing_year": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "year must match /^\\d{4}$/ regular expression"
+      ]
+    }
+  },
+  "overview_year26": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "year must match /^\\d{4}$/ regular expression"
+      ]
+    }
+  },
+  "overview_year_abcd": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "year must match /^\\d{4}$/ regular expression"
+      ]
+    }
+  },
+  "overview_year_0000": {
+    "status": 400,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 400,
+      "error_code": "VALIDATION_ERROR",
+      "message": "Year must be 0001 or later."
+    }
+  },
+  "overview_year_0001": {
+    "status": 500,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 500,
+      "error_code": "INTERNAL_SERVER_ERROR",
+      "message": "Something went wrong. Please try again."
+    }
+  },
+  "overview_year_9999": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "year": "9999",
+      "holidays": [],
+      "offices": [
+        {
+          "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "name": "TestOffice",
+          "staffCount": 2
+        }
+      ],
+      "unassignedCount": 0,
+      "weeklyOffDefaults": [
+        {
+          "valid": "[2026-10-21,)",
+          "days": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "overview_year_repeated": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "year must match /^\\d{4}$/ regular expression"
+      ]
+    }
+  },
+  "overview_extra_param": {
+    "status": 200,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "year": "2026",
+      "holidays": [],
+      "offices": [
+        {
+          "officeId": "a2021b0d-b3ce-4098-bd90-443547f75c6e",
+          "name": "TestOffice",
+          "staffCount": 2
+        }
+      ],
+      "unassignedCount": 0,
+      "weeklyOffDefaults": [
+        {
+          "valid": "[2026-10-21,)",
+          "days": [
+            1,
+            7
+          ]
+        }
+      ]
+    }
+  },
+  "impact_missing_date": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "impact_bad_feb30": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "impact_bad_month13": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "impact_bad_format": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "impact_bad_nopad": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "impact_date_repeated": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format"
+      ]
+    }
+  },
+  "admin_PATCH_badid": {
+    "status": 400,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 400,
+      "error_code": "VALIDATION_ERROR",
+      "message": "Invalid holiday id"
+    }
+  },
+  "admin_DELETE_badid": {
+    "status": 400,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 400,
+      "error_code": "VALIDATION_ERROR",
+      "message": "Invalid holiday id"
+    }
+  },
+  "admin_PATCH_unknown_uuid": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND",
+      "message": "Holiday not found"
+    }
+  },
+  "admin_DELETE_unknown_uuid": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND",
+      "message": "Holiday not found"
+    }
+  },
+  "admin_PATCH_foreign_holiday": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND",
+      "message": "Holiday not found"
+    }
+  },
+  "admin_DELETE_foreign_holiday": {
+    "status": 404,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 404,
+      "error_code": "ATTENDANCE_HOLIDAY_NOT_FOUND",
+      "message": "Holiday not found"
+    }
+  },
+  "admin_PATCH_badid_invalidbody": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "name should not be empty"
+      ]
+    }
+  },
+  "admin_PATCH_badid_unauth": {
+    "status": 401,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 401,
+      "error_code": "UNAUTHORIZED",
+      "message": "Missing or malformed Authorization header"
+    }
+  },
+  "admin_POST_empty_body": {
+    "status": 422,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 422,
+      "error_code": "VALIDATION_ERROR",
+      "message": [
+        "date must be a valid calendar date in YYYY-MM-DD format",
+        "name must be shorter than or equal to 80 characters",
+        "name should not be empty",
+        "name must be a string"
+      ]
+    }
+  },
+  "admin_POST_bulk_json": {
+    "status": 400,
+    "ct": "application/json; charset=utf-8",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "statusCode": 400,
+      "error_code": "VALIDATION_ERROR",
+      "message": "Upload the filled .xlsx sheet to add holidays."
+    }
+  }
+}

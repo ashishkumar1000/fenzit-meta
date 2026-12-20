@@ -1,0 +1,44 @@
+{
+  "created": {
+    "id": "9e116d80-3203-4b03-b855-36567446f58c",
+    "date": "2026-12-09",
+    "name": "QA HOLIDAY — ICS\r\nLine2",
+    "description": "desc line1\r\nline2; comma, semi\\",
+    "scope": "all",
+    "officeIds": []
+  },
+  "suggestedFilename": "fenzit-holidays-2026.ics",
+  "bytes": 2657,
+  "snippetJson": "\"TAMP:20261220T074717Z\\r\\nDTSTART;VALUE=DATE:20261209\\r\\nDTEND;VALUE=DATE:20261210\\r\\nSUMMARY:QA HOLIDAY — ICS\\r\\\\nLine2\\r\\nDESCRIPTION:desc line1\\r\\\\nline2\\\\; comma\\\\, semi\\\\\\\\\\r\\nEND:VEVENT\\r\\nBEGIN:VEVENT\\r\\nUID:3f37d003-e374-4955-88f6-7a360780eebd@holidays.fenzit.com\\r\\nDTSTAMP:20261220T074717Z\\r\\nDTSTART;VALUE=DATE:20261210\\r\\nDTEND;VALUE=DATE:20261211\\r\\nSUMMARY:QA HOLIDAY — Training Day\\r\\nDESCRIPTION:Annual learning day\\r\\nEND:VEVENT\\r\\nBEGIN:VEVENT\\r\\nUID:51aa256d-f595-4ff4-8048-72386feecf6a@holidays.fenzit.com\\r\\nDTSTAMP:20261220T074717Z\\r\\nDTSTART;VALUE=DATE:20261216\\r\\nDTEND;VALUE=DATE:20261217\\r\\nSUMMARY:QA HOLIDAY — Founder's Day\\r\\nDESCRIPTION:Company foundation celebration\\r\\nEND:VEVENT\\r\\nBEGIN:VEVENT\\r\\nUID:1f8d0925-600e-42b3-8886-9327aac85d7f@holidays.fenzit.com\\r\\nDTSTAMP:20261220T074717Z\\r\\nDTSTART;VALUE=DATE:20261217\\r\\nDTEND;V\"",
+  "hasRawCRInLine": true,
+  "linesContainingCR": [
+    "\"SUMMARY:QA HOLIDAY — ICS\\r\\\\nLine2\"",
+    "\"DESCRIPTION:desc line1\\r\\\\nline2\\\\; comma\\\\, semi\\\\\\\\\""
+  ],
+  "summaryLines": [
+    "\"SUMMARY:QA HOLIDAY — Republic Day\"",
+    "\"DESCRIPTION:National holiday — flags and parade\"",
+    "\"SUMMARY:QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\"",
+    "\"DESCRIPTION:This is a deliberately long description for clipping and wrapping verification. SupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidociousSupercalifragilisticexpialidocious More words here to reach the limit. More words here to reach th\"",
+    "\"SUMMARY:QA HOLIDAY — Diwali QA\"",
+    "\"DESCRIPTION:Festival of lights\"",
+    "\"SUMMARY:QA HOLIDAY — ICS\\r\\\\nLine2\"",
+    "\"DESCRIPTION:desc line1\\r\\\\nline2\\\\; comma\\\\, semi\\\\\\\\\"",
+    "\"SUMMARY:QA HOLIDAY — Training Day\"",
+    "\"DESCRIPTION:Annual learning day\"",
+    "\"SUMMARY:QA HOLIDAY — Founder's Day\"",
+    "\"DESCRIPTION:Company foundation celebration\"",
+    "\"SUMMARY:QA HOLIDAY — Team Offsite\"",
+    "\"DESCRIPTION:Annual team outing\"",
+    "\"SUMMARY:QA HOLIDAY — Long Weekend Saturday\"",
+    "\"DESCRIPTION:Bridges Sunday and Monday weekly offs\"",
+    "\"SUMMARY:QA HOLIDAY — Today Celebration\"",
+    "\"DESCRIPTION:Today's holiday with approved leave overlap\""
+  ],
+  "totalEvents": 9,
+  "hasEscapedSemicolon": true,
+  "hasEscapedComma": true,
+  "hasEscapedBackslash": true,
+  "hasEscapedNewline": true,
+  "consoleErrors": []
+}

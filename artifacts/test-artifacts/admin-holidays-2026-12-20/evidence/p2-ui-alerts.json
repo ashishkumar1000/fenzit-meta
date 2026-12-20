@@ -1,0 +1,92 @@
+{
+  "editAllScope": {
+    "snap": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n● QA HOLIDAY — Training Day\n11\n12\n13\n14\n15\n16\n● QA HOLIDAY — Founder's Day\n17\n● QA HOLIDAY — Team Offsite\n18\n19\n● QA HOLIDAY — Long Weekend Saturday\n20\n● QA HOLIDAY — Today Celebration\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n11 official holidays · all 1 office\n\n11 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n1 Long Weekend in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\n● QA HOLIDAY — Long Weekend Saturday + QA HOLIDAY — Today Celebration · Sat, Dec 19 – Dec 21\n3 Days Off\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\n UPCOMING HOLIDAY\n\nQA HOLIDAY — Today Celebration\n\nSunday, 20 Dec 2026\n\nIN\n0\nDAYS\nUpcoming in 20261 Holiday\nSee Full List →\nDEC\n20\nQA HOLIDAY — Today Celebration\nSunday · 2 get the day off\nAll Offices\nEdit\nPast Holidays This Year\n10 Passed\n✓\n19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday\n✓\n17 Dec 2026 · QA HOLIDAY — Team Offsite\n✓\n16 Dec 2026 · QA HOLIDAY — Founder's Day\n✓\n10 Dec 2026 · QA HOLIDAY — Training Day\n✓\n15 Nov 2026 · QA HOLIDAY — Diwali QA\n✓\n05 Oct 2026 · QA HOLIDAY — Bulk UI 3\n✓\n02 Oct 2026 · QA HOLIDAY — Bulk UI 2\n✓\n01 Oct 2026 · QA HOLIDAY — Bulk UI 1\n✓\n05 Sep 2026 · QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n✓\n26 Jan 2026 · QA HOLIDAY — Republic Day\nEdit Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nWednesday\nFull Day Off\n\nFull day holiday for employees\n\nPlease correct the highlighted details and try again.\n\nCancel\nSaving…\nLoading…",
+      "dialogs": [
+        {
+          "text": "Edit Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nWednesday\nFull Day Off\n\nFull day holiday for employees\n\nPlease correct the highlighted details and try again.\n\nCancel\nSaving…",
+          "label": "_r_1_"
+        }
+      ],
+      "inspector": [],
+      "activeElement": {
+        "tag": "BODY",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmpl"
+      }
+    },
+    "nets": [
+      {
+        "phase": "req",
+        "method": "PATCH",
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays/51aa256d-f595-4ff4-8048-72386feecf6a",
+        "body": "{\"date\":\"2026-12-16\",\"name\":\"QA HOLIDAY — Should not save\",\"description\":\"Company foundation celebration\",\"officeIds\":[],\"scope\":\"all\"}"
+      },
+      {
+        "phase": "res",
+        "method": "PATCH",
+        "status": 400,
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays/51aa256d-f595-4ff4-8048-72386feecf6a",
+        "body": {
+          "statusCode": 400,
+          "error_code": "VALIDATION_ERROR",
+          "message": "officeIds only apply when the scope is offices."
+        }
+      }
+    ]
+  },
+  "duplicate409": {
+    "snap": {
+      "url": "https://console.fenzit.com/admin/company/holidays",
+      "text": "Skip to content\nFenzit\nPRO\nT\nTestOwnerWorks\nOverview\n\nBUSINESS\n\nCustomers\nJobs\n\nTEAM\n\nEmployees\nLeave\nAttendance\nHolidays\n\nPAYROLL\n\nSalary\n\nPREFERENCES\n\nSettings\nHelp & Support\nTest Admin\nCompany Owner\nLog Out\nWorkspace\n›\nSettings\n›\nHolidays & Time-off\nHello, Test Admin\n\nOfficial holidays for all 1 office · TestOffice\n\n+ Add Holiday\nCalendar\nFull List\nBulk Upload\n2025\n2026\nCurrent\n2027\nDecember 2026\n‹\nToday\n›\nSUN\nMON\nTUE\nWED\nTHU\nFRI\nSAT\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n● QA HOLIDAY — Training Day\n11\n12\n13\n14\n15\n16\n● QA HOLIDAY — Founder's Day\n17\n● QA HOLIDAY — Team Offsite\n18\n19\n● QA HOLIDAY — Long Weekend Saturday\n20\n● QA HOLIDAY — Today Celebration\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n● Holiday (offices it covers are closed)\nAll times in Indian Standard Time (IST)\n\nTOTAL PAID HOLIDAYS 2026\n\n11 official holidays · all 1 office\n\n11 Days Off\n\nLONG WEEKEND BREAKS\n\nExtended time off\n\n3+ Day Breaks\nⓘ How?\n1 Long Weekend in 2026\n\nA long weekend is a stretch of 3 or more consecutive days off — a holiday joining your weekly off days (and any neighbouring holidays) into one uninterrupted break.\n\n● QA HOLIDAY — Long Weekend Saturday + QA HOLIDAY — Today Celebration · Sat, Dec 19 – Dec 21\n3 Days Off\n\n★ Tip: great time for team vacation planning without affecting leave balance.\n\n UPCOMING HOLIDAY\n\nQA HOLIDAY — Today Celebration\n\nSunday, 20 Dec 2026\n\nIN\n0\nDAYS\nUpcoming in 20261 Holiday\nSee Full List →\nDEC\n20\nQA HOLIDAY — Today Celebration\nSunday · 2 get the day off\nAll Offices\nEdit\nPast Holidays This Year\n10 Passed\n✓\n19 Dec 2026 · QA HOLIDAY — Long Weekend Saturday\n✓\n17 Dec 2026 · QA HOLIDAY — Team Offsite\n✓\n16 Dec 2026 · QA HOLIDAY — Founder's Day\n✓\n10 Dec 2026 · QA HOLIDAY — Training Day\n✓\n15 Nov 2026 · QA HOLIDAY — Diwali QA\n✓\n05 Oct 2026 · QA HOLIDAY — Bulk UI 3\n✓\n02 Oct 2026 · QA HOLIDAY — Bulk UI 2\n✓\n01 Oct 2026 · QA HOLIDAY — Bulk UI 1\n✓\n05 Sep 2026 · QA HOLIDAY — LongName WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\n✓\n26 Jan 2026 · QA HOLIDAY — Republic Day\nAdd New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nWednesday\nFull Day Off\n\nFull day holiday for employees\n\nA holiday on this date already exists. Pick another date or edit the existing one.\n\nCancel\nSaving…\nLoading…",
+      "dialogs": [
+        {
+          "text": "Add New Holiday\n\nSet up the holiday date and pick which offices it closes\n\n×\nHoliday Name *\nDescription optional — the schedule's one-liner\nHoliday Date & Timing *\nSelect Date\n\nFalls on\nWednesday\nFull Day Off\n\nFull day holiday for employees\n\nA holiday on this date already exists. Pick another date or edit the existing one.\n\nCancel\nSaving…",
+          "label": "_r_4_"
+        }
+      ],
+      "inspector": [],
+      "activeElement": {
+        "tag": "BODY",
+        "text": "Skip to contentFenzitPROMenuTTestOwnerWorksOverviewBusinessCustomersJobsTeamEmpl"
+      }
+    },
+    "nets": [
+      {
+        "phase": "req",
+        "method": "POST",
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+        "body": "{\"date\":\"2026-12-16\",\"name\":\"QA HOLIDAY — Duplicate UI attempt\",\"officeIds\":[],\"scope\":\"all\"}"
+      },
+      {
+        "phase": "res",
+        "method": "POST",
+        "status": 409,
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+        "body": {
+          "statusCode": 409,
+          "error_code": "ATTENDANCE_HOLIDAY_TAKEN",
+          "message": "A holiday on this date already exists"
+        }
+      }
+    ]
+  },
+  "logs": {
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 400 ()",
+      "Failed to load resource: the server responded with a status of 409 ()"
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "responses": [
+      {
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays/51aa256d-f595-4ff4-8048-72386feecf6a",
+        "status": 400
+      },
+      {
+        "url": "https://api.fenzit.com/api/v1/attendance/holidays",
+        "status": 409
+      }
+    ]
+  }
+}
