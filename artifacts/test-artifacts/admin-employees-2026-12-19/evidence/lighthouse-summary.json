@@ -1,0 +1,28 @@
+{
+  "tool": "built-in browser lighthouse (via OpenCode browser tool)",
+  "date": "2026-12-19",
+  "pages": {
+    "employees_list": {
+      "url": "https://console.fenzit.com/admin/company/employees",
+      "scores": { "accessibility": 1, "best-practices": 1, "seo": 1 },
+      "failures": 0,
+      "reportBytes": 114481
+    },
+    "employee_profile_app_access": {
+      "url": "https://console.fenzit.com/admin/company/employees/6d420a9c-f3ed-4a63-b8da-ed3720a045bb?tab=app-access",
+      "scores": { "accessibility": 1, "best-practices": 1, "seo": 1 },
+      "failures": 0,
+      "reportBytes": 116116
+    },
+    "employee_import": {
+      "url": "https://console.fenzit.com/admin/company/employees/import",
+      "scores": { "accessibility": 1, "best-practices": 1, "seo": 1 },
+      "failures": 0,
+      "reportBytes": 114025
+    }
+  },
+  "limitations": [
+    "No viewport/resize/emulation control was available in the built-in browser; 360/390/768/1280 and 200% zoom/forced-colors checks remain BLOCKED for a follow-up.",
+    "Lighthouse returned no performance score for these authenticated console pages."
+  ]
+}

@@ -1,0 +1,4 @@
+Full name *,Mobile number *,Access type,Work skills,Employee ID,Job title,Department,Office
+QA Import One,9999900061,Employee,,QAIMP001,Field Technician,Service,
+QA Import Two,9999900062,Viewer,,QAIMP002,Coordinator,Operations,
+QA Import Bad,12345,Employee,,QAIMP003,Helper,Service,
