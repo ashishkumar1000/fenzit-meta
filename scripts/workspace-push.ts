@@ -12,9 +12,9 @@
 
 import { spawnSync } from "node:child_process";
 import {
+	GIT_NO_PROMPT_ENV,
 	REPO_ROOT,
 	gitCapture,
-	gitStatus,
 	loadCatalog,
 	repoAbsolutePath,
 	type RepoCatalogEntry,
@@ -25,6 +25,7 @@ import {
 	type PushDecision,
 	type RepoReview,
 } from "./lib/push-triage.tsx";
+import { fetchRepo, reviewRepo, type PushTarget } from "./lib/push-review.ts";
 
 interface CliArgs {
 	help: boolean;
@@ -33,12 +34,6 @@ interface CliArgs {
 	only: string | null;
 	except: string | null;
 }
-
-type PushTarget = {
-	id: string;
-	path: string;
-	absolutePath: string;
-};
 
 type PushOutcome = "pushed" | "skipped" | "failed";
 
@@ -148,179 +143,25 @@ function buildTargets(catalog: ReturnType<typeof loadCatalog>, args: CliArgs): P
 	return targets;
 }
 
-/** Fetch so ahead/behind reflects the remote, not the last fetch. Returns
- *  false when the fetch failed (offline, unreachable remote) — the caller
- *  must then warn that the classification may be stale. */
-function fetchRepo(target: PushTarget): boolean {
-	const result = spawnSync("git", ["fetch", "--quiet"], {
-		cwd: target.absolutePath,
-		stdio: "ignore",
-	});
-	return result.status === 0;
-}
-
-/** Classifies a repo and gathers everything the triage UI and applier need.
- *  No git-mutating command runs here (fetch is best-effort and read-only). */
-function reviewRepo(target: PushTarget, fetchFailed: boolean): RepoReview {
-	const status = gitStatus(target.absolutePath);
-
-	// For the detail view: local-only commits (empty when in sync) and the
-	// working-tree summary. Both reads are best-effort. A failed log must not
-	// read as "nothing to push" — say so instead.
-	const unpushedCommits =
-		status.state === "ahead" || status.state === "behind" || status.state === "diverged"
-			? (() => {
-					const log = gitCapture(target.absolutePath, ["log", "--oneline", "@{u}.."]);
-					if (log === null) {
-						return ["⚠ could not list unpushed commits — git log failed"];
-					}
-					return log.split("\n").filter(Boolean);
-				})()
-			: [];
-	const statusLines =
-		status.dirtyCount + status.untrackedCount > 0
-			? (gitCapture(target.absolutePath, ["status", "--short"]) ?? "").split("\n").filter(Boolean)
-			: [];
-
-	const base = {
-		id: target.id,
-		path: target.path,
-		absolutePath: target.absolutePath,
-		branch: status.branch,
-		ahead: status.ahead,
-		behind: status.behind,
-		dirtyCount: status.dirtyCount,
-		untrackedCount: status.untrackedCount,
-		unpushedCommits,
-		statusLines,
-		fetchFailed,
-		note: null,
-		advice: [],
-	};
-
-	switch (status.state) {
-		case "no-commits":
-			return {
-				...base,
-				state: "no-commits",
-				options: ["skip"],
-				defaultDecision: "skip",
-				note: "fresh repo with no commits yet — nothing to push",
-			};
-		case "not-a-repo":
-			return {
-				...base,
-				state: "not-a-repo",
-				options: ["skip"],
-				defaultDecision: "skip",
-				note: "not cloned — run `bun run workspace:setup`",
-			};
-		case "git-error":
-			return {
-				...base,
-				state: "git-error",
-				options: ["skip"],
-				defaultDecision: "skip",
-				note: "git status failed in this repo — check it manually before pushing",
-			};
-		case "detached":
-			return {
-				...base,
-				state: "detached",
-				options: ["skip"],
-				defaultDecision: "skip",
-				note: "repo is on a detached HEAD — nothing to push; check out a branch first",
-			};
-		case "no-upstream":
-		case "upstream-gone":
-			return {
-				...base,
-				state: status.state,
-				options: ["skip", "push-upstream"],
-				defaultDecision: "skip",
-				note:
-					status.state === "no-upstream"
-						? "branch has no upstream — can push -u origin to publish it"
-						: "upstream branch was deleted on the remote — can re-link it with push -u origin",
-				advice: status.branch
-					? [`git -C ${target.absolutePath} push -u origin ${status.branch}`]
-					: [],
-			};
-		case "in-sync":
-			return {
-				...base,
-				state: "in-sync",
-				options: ["skip"],
-				defaultDecision: "skip",
-			};
-		case "behind":
-		case "diverged":
-			return {
-				...base,
-				state: status.state,
-				options: ["skip"],
-				defaultDecision: "skip",
-				note: "local branch is behind origin — pull/rebase first, then re-run",
-				advice: [`git -C ${target.absolutePath} pull --rebase`],
-			};
-		case "ahead":
-			return {
-				...base,
-				state: "ahead",
-				options: ["skip", "push"],
-				defaultDecision: status.dirtyCount > 0 ? "skip" : "push",
-				note:
-					status.dirtyCount > 0
-						? "has uncommitted tracked changes — pushing anyway is safe (a push never touches the working tree), but committing first is cleaner"
-						: null,
-			};
-	}
-}
-
-function describeReview(review: RepoReview): string {
-	// Same labels as the Ink UI — one source of truth in push-triage.tsx.
-	return stateNote(review);
-}
-
 /** Runs the decision the triage made for one repo. Returns its outcome. */
 function applyDecision(review: RepoReview, decision: PushDecision, dryRun: boolean): PushOutcome {
-	console.log(`\n${review.path} (${review.id})  ${describeReview(review)}`);
+	console.log(`\n${review.path} (${review.id})  ${stateNote(review)}`);
 	if (review.fetchFailed) {
 		console.log("  ⚠ git fetch failed (offline?) — ahead/behind may be based on stale refs");
 	}
 
-	switch (review.state) {
-		case "no-commits":
-			console.log("  ✓ fresh repo with no commits yet — nothing to push");
-			return "skipped";
-		case "not-a-repo":
-			console.log("  ⚠ not cloned — run `bun run workspace:setup`");
-			return "skipped";
-		case "git-error":
-			console.log("  ⚠ git status failed in this repo — check it manually before pushing");
-			return "skipped";
-		case "detached":
-			console.log("  ⚠ repo is on a detached HEAD — nothing to push; check out a branch first");
-			return "skipped";
-		case "behind":
-		case "diverged":
-			console.log("  ⚠ local branch is behind origin — pull/rebase first, then re-run.");
-			console.log(`    git -C ${review.absolutePath} pull --rebase`);
-			return "skipped";
-		case "in-sync":
-			console.log("  ✓ nothing to push");
-			return "skipped";
+	// Only "skip" is possible: the review already says why and how to fix it.
+	if (review.options.length === 1) {
+		console.log(review.note ? `  ⚠ ${review.note}` : "  ✓ nothing to push");
+		for (const command of review.advice) console.log(`    ${command}`);
+		return "skipped";
 	}
 
-	// From here on the repo is ahead: push, push-upstream, or skip are all real.
+	// From here on push, push-upstream and skip are real choices.
 	if (decision === "skip") {
-		if (review.state === "no-upstream" || review.state === "upstream-gone") {
-			console.log(
-				`  ⚠ ${review.state === "no-upstream" ? "branch has no upstream" : "upstream branch was deleted on the remote"} — skipped.`,
-			);
-			if (review.branch) {
-				console.log(`    git -C ${review.absolutePath} push -u origin ${review.branch}`);
-			}
+		if (review.state !== "ahead") {
+			console.log(`  ⚠ skipped: ${review.note}`);
+			for (const command of review.advice) console.log(`    ${command}`);
 		} else if (review.dirtyCount > 0) {
 			console.log("  ⚠ has uncommitted tracked changes — commit them first; not pushing anything.");
 		} else {
@@ -341,6 +182,11 @@ function applyDecision(review: RepoReview, decision: PushDecision, dryRun: boole
 	}
 
 	if (dryRun) {
+		// A branch with no upstream has nothing to compare against.
+		if (decision === "push-upstream") {
+			console.log(`  would publish  ${review.branch} (push -u origin)`);
+			return "pushed";
+		}
 		const commits = gitCapture(review.absolutePath, ["log", "--oneline", "@{u}.."]);
 		if (commits === null) {
 			console.log("  ⚠ could not list unpushed commits — dry run incomplete for this repo");
@@ -356,7 +202,11 @@ function applyDecision(review: RepoReview, decision: PushDecision, dryRun: boole
 		decision === "push-upstream" && review.branch
 			? ["push", "-u", "origin", review.branch]
 			: ["push"];
-	const result = spawnSync("git", gitArgs, { cwd: review.absolutePath, stdio: "inherit" });
+	const result = spawnSync("git", gitArgs, {
+		cwd: review.absolutePath,
+		stdio: "inherit",
+		env: GIT_NO_PROMPT_ENV,
+	});
 	return result.status === 0 ? "pushed" : "failed";
 }
 

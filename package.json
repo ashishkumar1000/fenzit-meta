@@ -13,6 +13,8 @@
 		"workspace:setup": "bun scripts/setup-workspace.ts",
 		"workspace:status": "bun scripts/workspace-status.ts",
 		"workspace:push": "bun scripts/workspace-push.ts",
+		"workspace:pull": "bun scripts/workspace-pull.ts",
+		"test": "bun test ./scripts/",
 		"typecheck": "tsc --noEmit",
 		"lint": "bun lint --no-script scripts",
 		"format": "bun fmt scripts",

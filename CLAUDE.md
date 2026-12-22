@@ -1,9 +1,10 @@
 # Fenzit Meta — Agent Operating Rules
 
-Control-plane meta-repo. Two child repos, each with its own git history and remote:
+Control-plane meta-repo. Three child repos, each with its own git history and remote:
 
 - `workspace/core/frontend/fenzit-app` → https://github.com/ashishkumar1000/fenzit-app.git
 - `workspace/core/backend/fenzit-be` → https://github.com/ashishkumar1000/fenzit-be.git
+- `workspace/core/frontend/fenzit-web` → https://github.com/ashishkumar1000/fenzit-web.git
 
 ## Key working rules
 
@@ -38,9 +39,9 @@ Control-plane meta-repo. Two child repos, each with its own git history and remo
 
 ## Commit in the repo the change belongs to — never here
 
-- Files under `workspace/core/frontend/fenzit-app/` → run git with that directory as cwd (or `git -C workspace/core/frontend/fenzit-app ...`), push to its own remote. Same for `workspace/core/backend/fenzit-be/`.
+- Files under `workspace/core/frontend/fenzit-app/` → run git with that directory as cwd (or `git -C workspace/core/frontend/fenzit-app ...`), push to its own remote. Same for `workspace/core/frontend/fenzit-web/` and `workspace/core/backend/fenzit-be/`.
 - Files under `docs/`, `artifacts/`, `_bmad/custom/`, or other meta-repo-only paths → commit here in `fenzit-meta`.
-- Never `git add -A && git commit` from the meta-repo root — `workspace/core/*` is gitignored here on purpose. A change spanning both repos = two commits in two repos (optionally noted together under `docs/initiatives/`).
+- Never `git add -A && git commit` from the meta-repo root — `workspace/core/*` is gitignored here on purpose. A change spanning repos = one commit in each repo (optionally noted together under `docs/initiatives/`).
 
 <!-- Why: each child repo has its own .git, so a root-level add/commit can never capture their changes. -->
 
@@ -48,7 +49,7 @@ Control-plane meta-repo. Two child repos, each with its own git history and remo
 
 ## Bun only
 
-This repo and both child repos use **bun** — never npm, yarn, or pnpm (enforced by the `preinstall` check in `package.json`). Use `bun install`, `bun run <script>`, `bunx <pkg>`. Never generate or commit `package-lock.json`, `yarn.lock`, or `pnpm-lock.yaml`. `fenzit-be` has no lockfile — never commit `bun.lock` there. On `fenzit-app`, run tests via `bun run test` — bare `bun test` breaks on RN Flow types.
+This repo and all child repos use **bun** — never npm, yarn, or pnpm (enforced by the `preinstall` check in `package.json`). Use `bun install`, `bun run <script>`, `bunx <pkg>`. Never generate or commit `package-lock.json`, `yarn.lock`, or `pnpm-lock.yaml`. `fenzit-be` has no lockfile — never commit `bun.lock` there. On `fenzit-app`, run tests via `bun run test` — bare `bun test` breaks on RN Flow types.
 
 ## Context7 — hard rule for library docs
 

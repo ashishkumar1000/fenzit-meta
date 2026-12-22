@@ -62,7 +62,7 @@ try {
 	const catalog = loadCatalog();
 	ensureWorkspaceRoots(catalog);
 
-	for (const repo of catalog.repos) {
+	for (const repo of catalog.repos.filter((entry) => entry.status === "active")) {
 		cloneOrSkipRepo(repo);
 	}
 

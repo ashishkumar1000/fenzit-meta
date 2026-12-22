@@ -4,7 +4,7 @@ import { gitCapture, isGitRepo, loadCatalog, repoAbsolutePath } from "./lib/work
 
 const catalog = loadCatalog();
 
-for (const repo of catalog.repos) {
+for (const repo of catalog.repos.filter((entry) => entry.status === "active")) {
 	const targetPath = repoAbsolutePath(repo);
 	console.log(`\n${repo.path} (${repo.id})`);
 
@@ -13,7 +13,11 @@ for (const repo of catalog.repos) {
 		continue;
 	}
 
-	const status = gitCapture(targetPath, ["status", "--short", "--branch"]) ?? "";
+	const status = gitCapture(targetPath, ["status", "--short", "--branch"]);
+	if (status === null) {
+		console.log("  ✗ git status failed — check this repo manually");
+		continue;
+	}
 	for (const line of status.split("\n").filter(Boolean)) {
 		console.log(`  ${line}`);
 	}

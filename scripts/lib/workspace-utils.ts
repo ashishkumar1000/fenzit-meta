@@ -111,6 +111,9 @@ export function runCommand(command: string, args: string[], options: object = {}
  */
 export const GIT_PARSE_ENV = { ...process.env, LC_ALL: "C" };
 
+/** For fetch/push/merge: fail instead of waiting at a password prompt. */
+export const GIT_NO_PROMPT_ENV = { ...process.env, GIT_TERMINAL_PROMPT: "0" };
+
 /** Run a git command in a repo directory and return trimmed stdout, or null if git failed. */
 export function gitCapture(repoDir: string, args: string[]): string | null {
 	const result = spawnSync("git", args, { cwd: repoDir, encoding: "utf8", env: GIT_PARSE_ENV });

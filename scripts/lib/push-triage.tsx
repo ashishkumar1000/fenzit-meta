@@ -136,9 +136,8 @@ function TriageApp({
 		} else if (input === "v") {
 			setShowDetails((shown) => !shown);
 		} else if (key.ctrl && input === "c") {
-			// Handled here because exitOnCtrlC is off: Ctrl+C quits with defaults
-			// instead of leaving the caller's promise unresolved.
-			onDone(Object.fromEntries(reviews.map((review) => [review.id, review.defaultDecision])));
+			// Handled here because exitOnCtrlC is off. Ctrl+C means cancel: push nothing.
+			onDone(Object.fromEntries(reviews.map((review) => [review.id, "skip" as const])));
 		} else if (key.return) {
 			onDone(decisions);
 		} else if (input === "q") {
@@ -151,7 +150,8 @@ function TriageApp({
 		<Box flexDirection="column" paddingY={1}>
 			<Text bold>Review repos before pushing</Text>
 			<Text dimColor>
-				↑/↓ move · ←/→ change action · v details · enter continue · q keep defaults
+				↑/↓ move · ←/→ change action · v details · enter continue · q keep defaults · ctrl+c push
+				nothing
 			</Text>
 			{reviews.map((review, i) => (
 				<Box key={review.id} flexDirection="column">
@@ -192,7 +192,7 @@ export function runPushTriage(reviews: RepoReview[]): Promise<Record<string, Pus
 			/>,
 			// Ink's default Ctrl+C behavior unmounts without calling our callback,
 			// which would leave the caller's promise hanging — so it is off, and
-			// the Ctrl+C key is handled in TriageApp instead (quit with defaults).
+			// the Ctrl+C key is handled in TriageApp instead (quit and push nothing).
 			{ exitOnCtrlC: false },
 		);
 	});
